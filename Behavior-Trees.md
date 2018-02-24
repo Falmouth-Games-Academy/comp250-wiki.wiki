@@ -1,1 +1,1 @@
-WIP
+A Behavior tree is a tree of hierarchical nodes that control the flow of a program, making it an AI entity. Each leaf of the tree is the commands that are executed whereas the branches are the various conditions which walk the AI down the tree to reach the best suited sequence of commands for each given situation.
