@@ -7,4 +7,4 @@ Welcome to the comp250-wiki wiki!
 
 ## Artificial Intelligence
 * [[Behavior Trees]]
-* [[Game Design & AI Design Considerations]]
+* [[Game Design and AI Design Considerations]]
