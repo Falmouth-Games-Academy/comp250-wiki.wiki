@@ -1,1 +1,1 @@
-Fill me with dat info.
+Short for Artificial Intelligence, AI in video games is used for interactivity alongside human players to further emphasise the illusion of a living, breathing world by adapting and responding to the player's actions. 
