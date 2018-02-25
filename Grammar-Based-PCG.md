@@ -1,4 +1,4 @@
-**What is Grammar-Based Procedural Content Generation:**
+# **What is Grammar-Based Procedural Content Generation:**
 
 Grammar-Based PCG is a method of procedural generation which follows a set of rules and difficulty curves given by designers. This allows a procedurally generated level to be created while still giving designers control over the 'feel' of the level and control of tension at certain points within each level. 
 
@@ -18,7 +18,7 @@ These would then be into the procedural generation algorithm and would change ho
 
 This form of PCG is often used to produce plants, such as trees. Because this method of mapping out procedural generation works very well for mapping out the growth of organic systems (plants, algae, cellular reproduction).
 
-**Grammar -**
+### **Grammar -**
 
 "In formal language theory, a grammar is a set of production rules for strings in a formal language." - https://en.wikipedia.org/wiki/Formal_grammar . In other words a grammar is a set of rules for changing one string into another. Example rule: A -> AB . Therefore the string "A A b" would become "AB AB b".
 
