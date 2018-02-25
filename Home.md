@@ -6,6 +6,7 @@ Welcome to the comp250-wiki wiki!
 * [[Search Based PCG]]
 * [[Grammar-Based PCG]]
 * [[Best-first search]]
+* [[Noise-and-Fractals]]
 
 ## Artificial Intelligence
 * [[Behavior Trees]]
