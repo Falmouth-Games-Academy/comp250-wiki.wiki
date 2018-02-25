@@ -11,9 +11,10 @@ Another project which moves in the direction of PCG for multiple aspects of game
 
 ### _Deep Machine Learning for Procedural Content Generation_
 
-Another direction for the future of PCG in games is the use of Deep Machine Learning to create content generation systems. Many PCG systems currently use predetermined algorithms, parameters, constraints and objectives. This means that any system that is created cannot be run autonomously. By using Machine Learning to create PCG systems we can create completely independent systems for many aspects of game development, such as Level Design, Soundscaping or Designing a player goal. While these systems may take time to learn these aspects and become good at them they will act as a huge stepping stone in the direction to creating games without any form of human input.
+Another direction for the future of PCG in games is the use of Deep Machine Learning to create content generation systems. Many PCG systems currently use predetermined algorithms, parameters, constraints and objectives[(4)](https://arxiv.org/pdf/1702.00539.pdf). This means that any system that is created cannot be run autonomously. By using Machine Learning to create PCG systems we can create completely independent systems for many aspects of game development, such as Level Design, Soundscaping or Designing a player goal. While these systems may take time to learn these aspects and become good at them they will act as a huge stepping stone in the direction to creating games without any form of human input.
 
 ### **References:**
 1) http://www.gvgai.net/index.php
 2) http://www.diego-perez.net/papers/GVGLG.pdf
 3) http://www.autogamedesign.eu/sonancia 
+4) https://arxiv.org/pdf/1702.00539.pdf
