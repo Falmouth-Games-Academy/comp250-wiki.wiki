@@ -12,3 +12,5 @@ Welcome to the comp250-wiki wiki!
 * [[Game Design and AI Design Considerations]]
 * [[Why use AI to play games?]]
 * [[Minimax]]
+
+## The Future of Artificial Intelligence in Games
