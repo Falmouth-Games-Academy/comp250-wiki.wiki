@@ -1,1 +1,3 @@
-Blank for now.
+search based procedural content generation, is a method of generating content as specified by an algorithm which can be very simple or very complex depending on the desired results you which to achieve. This means that a method for measuring the quality or fitness of the generated content.
+
+Measuring the fitness can be done in a couple of ways from simulating how long agents take to complete a level to how much time it takes from them to kill other agents in an FPS game. Another method is to have users interact with the game and to measure how they play, one example used in the recommended reading is with the use of evolutionary weapons that will change based on how and for how long a player uses a weapon.
