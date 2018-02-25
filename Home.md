@@ -12,6 +12,7 @@ Welcome to the comp250-wiki wiki!
 * [[Game Design and AI Design Considerations]]
 * [[Why use AI to play games?]]
 * [[Minimax]]
+* [[Unsupervised Learning]]
 
 ## The Future of Artificial Intelligence in Games
 * [[The future of PCG in Games]]
