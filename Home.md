@@ -11,3 +11,4 @@ Welcome to the comp250-wiki wiki!
 * [[Behavior Trees]]
 * [[Game Design and AI Design Considerations]]
 * [[Why use AI to play games?]]
+* [[Minimax]]
