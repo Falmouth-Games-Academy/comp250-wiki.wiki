@@ -15,3 +15,14 @@ A designer would then give
 4) the general mission rules. 
 
 These would then be into the procedural generation algorithm and would change how each element is procedurally generated.
+
+This form of PCG is often used to produce plants, such as trees. Because this method of mapping out procedural generation works very well for mapping out the growth of organic systems (plants, algae, cellular reproduction).
+
+**Grammar -**
+
+"In formal language theory, a grammar is a set of production rules for strings in a formal language." - https://en.wikipedia.org/wiki/Formal_grammar . In other words a grammar is a set of rules for changing one string into another. Example rule: A -> AB . Therefore the string "A A b" would become "AB AB b".
+
+**References:**
+Grammar-based Procedural Content Generation from Designer-provided Difficulty
+Curves, URL: https://pure.uva.nl/ws/files/2588068/168447_paper_20fdg2015_20mircea_short_1_.pdf
+
