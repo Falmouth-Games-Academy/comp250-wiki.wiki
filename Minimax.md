@@ -12,3 +12,4 @@ Minimax is a basic adversarial search algorithm for games where there are two pl
 
 
 **References** 
+[1] Yannakakis, G.N. and Togelius, J., 2017. Artificial Intelligence and Games. Springer.
