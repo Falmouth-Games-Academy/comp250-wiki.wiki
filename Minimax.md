@@ -1,4 +1,4 @@
-**Introduction**
+# **Introduction**
 Minimax is a basic adversarial search algorithm for games where there are two players, where the core algorithm loops between the 2 players, such as the black and white pieces in a game of chess [1]. The algorithm gains it's name from the way that the players are named, "min" and "max" Thus, from the standpoint of the max player, it tries to maximise its score, whereas min tries to minimise the score of max; hence, the name Minimax.[1] The normal application for the Minimax algorithm is ZERO-SUM games, where the lose of one player equals the gain of the other[2]
 
 # **The Principals**
@@ -27,6 +27,6 @@ limit.[2]
 
 
 # **References** 
-[1] Yannakakis, G.N. and Togelius, J., 2017. Artificial Intelligence and Games. Springer.
-[2] Pinto, P., 2002. Introducing the Min-Max Algorithm. Submitted to the AI Depot article contest, pp.1-10.
-[3] du Plessis, M.C., 2009, October. A hybrid neural network and Minimax algorithm for zero-sum games. In Proceedings of the 2009 Annual Research Conference of the South African Institute of Computer Scientists and Information Technologists (pp. 54-59). ACM.
+* [1] Yannakakis, G.N. and Togelius, J., 2017. Artificial Intelligence and Games. Springer.
+* [2] Pinto, P., 2002. Introducing the Min-Max Algorithm. Submitted to the AI Depot article contest, pp.1-10.
+* [3] du Plessis, M.C., 2009, October. A hybrid neural network and Minimax algorithm for zero-sum games. In Proceedings of the 2009 Annual Research Conference of the South African Institute of Computer Scientists and Information Technologists (pp. 54-59). ACM.
