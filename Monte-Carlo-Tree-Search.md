@@ -11,7 +11,7 @@ At the end of the simulation, the result of the game is backpropagated up the tr
 This algorithm is best used for games with a high branching factor so the number of moves that can be made from one position. It can also be used for games with imperfect information like Poker or Battleship.
 
 [Heres a video on youtube going into depth on MCTS](https://www.youtube.com/watch?v=hmQogtp6-fs)  
-[wikipedia image of the four stages](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/MCTS_%28English%29_-_Updated_2017-11-19.svg/808px-MCTS_%28English%29_-_Updated_2017-11-19.svg.png)
+![img](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/MCTS_%28English%29_-_Updated_2017-11-19.svg/808px-MCTS_%28English%29_-_Updated_2017-11-19.svg.png)
 
 ## Uses
 The most notable use of the algorithm has been with the recent AlphaGo AI where it beat the best GO player  
