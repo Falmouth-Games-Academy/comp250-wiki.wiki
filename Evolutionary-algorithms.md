@@ -1,6 +1,5 @@
-Evolutionary algorithms follow similar 
 
-The algorithms are optimized through “breeding” throw away the bad solutions and keep the good ones then use the good ones to create new solutions. The same kind of principles as Darwinian evolution by natural selection.
+These algorithms are optimized through “breeding” throw away the bad solutions and keep the good ones then use the good ones to create new solutions. The same kind of principles as Darwinian evolution by natural selection.
 
 Two or more solutions called parents produce an offspring by combining elements of themselves. The idea is that two good solutions when combined have a good chance to great an even greater solution.
 
