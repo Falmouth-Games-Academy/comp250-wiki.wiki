@@ -10,6 +10,7 @@ Welcome to the comp250-wiki wiki!
 
 ## Artificial Intelligence
 * [[Behavior Trees]]
+* [[Evolutionary algorithms]]
 * [[Game Design and AI Design Considerations]]
 * [[Why use AI to play games?]]
 * [[Minimax]]
