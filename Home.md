@@ -15,6 +15,7 @@ Welcome to the comp250-wiki wiki!
 * [[Minimax]]
 * [[Unsupervised Learning]]
 * [[Monte Carlo Tree Search]]
+* [[Neuroevolution]]
 
 ## The Future of Artificial Intelligence in Games
 * [[The future of PCG in Games]]
