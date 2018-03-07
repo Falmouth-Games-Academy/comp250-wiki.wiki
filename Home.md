@@ -3,13 +3,14 @@ Welcome to the comp250-wiki wiki!
 ## Procedural Content Generation
 * [[Best-first search]]
 * [[Grammar-Based PCG]]
+* [[Noise-and-Fractals]]
 * [[Roles of PCG in Games]]
 * [[Search Based PCG]]
 * [[Solver Based PCG]]
 
 
 
-* [[Noise-and-Fractals]]
+
 
 ## Artificial Intelligence
 * [[Behavior Trees]]
