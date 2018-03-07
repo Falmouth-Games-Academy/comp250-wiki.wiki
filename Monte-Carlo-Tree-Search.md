@@ -20,3 +20,7 @@ It was also used by Creative Assembly campaign AI in their game "TOTAL WAR: ROME
 [Monte-Carlo Tree Search in TOTAL WAR: ROME II’s Campaign AI](http://aigamedev.com/open/coverage/mcts-rome-ii/)  
 Here is a paper adding the algorithm to Ms Pac man  
 [Real-Time Monte Carlo Tree Search in Ms Pac-Man](http://ieeexplore.ieee.org/document/6731713/?reload=true)
+
+### Referances
+[1] Memory bounded Monte Carlo Tree Search. http://metamakersinstitute.com/home/wp-content/uploads/2016/10/powley_aiide17.pdf  
+[2] Emergent bluffing and inference with Monte Carlo Tree Search. http://nemog.org/sites/default/files/TCIAIG-Player%20Preference%20and%20Style%20in%20a%20Leading%20Mobile%20Card%20Game.pdf  
