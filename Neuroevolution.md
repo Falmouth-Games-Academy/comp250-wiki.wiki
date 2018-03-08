@@ -2,7 +2,9 @@
 
 ***
 
-![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?format=jpg&zoom=2&quality=70&anchor=middlecenter&mode=pad)
+An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Or not, if that is the neuron's function's purpose. The function can learn by adjusting it's 'weight' as a result of previous input, resulting in a 'lean' towards a result from subsequent signals. There can be many 'hidden layers' between the input and the output.
+
+![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?format=jpg&zoom=1&quality=70&anchor=middlecenter&mode=pad)
 
 Evolutionary algorithms provide an interesting alternative, or complement, to the commonly used learning algorithms, such as back-propagation. They are a class of population-based, stochastic search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1].
 
