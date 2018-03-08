@@ -2,18 +2,28 @@
 
 ***
 
-An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Or not, if that is the neuron's function's purpose. The function can learn by adjusting it's 'weight' as a result of previous input, resulting in a 'lean' towards a result from subsequent signals. There can be many 'hidden layers' between the input and the output.
+An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Or not, if that is the neuron's function's purpose. Each node can learn by adjusting it's 'weight' as a result of previous input, resulting in a 'lean' towards a result from subsequent signals.
 
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?format=jpg&zoom=1&quality=70&anchor=middlecenter&mode=pad)
 
-Evolutionary algorithms provide an interesting alternative, or complement, to the commonly used learning algorithms, such as back-propagation. They are a class of population-based, stochastic search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1].
+Evolutionary algorithms provide an interesting alternative, or complement, to the commonly used learning algorithms, such as back-propagation. They are a class of population-based, stochastic search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1]. 
+
+They can use random symbiotic, adaptive neuroevolution (SANE) [2]
+
+it is no longer desirable to converge the population to the best solution, since convergence will hinder adaptation of the population in dynamic environments.
+
+To find the best combination of genetic building blocks, evolutionary algorithms continually select and breed the best individuals in the population. Through this process, populations normally lose diversity and eventually converge around a single \type" of individual (Goldberg, 1989). Such convergence is undesirable for two reasons: 
+(1) populations often converge on suboptimal peaks
+(2) converged populations cannot adapt well to changes in the task environment.[2]
 
 ***
 
 [1] Floreano, Dario, Peter Dürr, and Claudio Mattiussi. ["Neuroevolution: from architectures to learning."](https://infoscience.epfl.ch/record/112676/files/FloreanoDuerrMattiussi2008.pdf) Evolutionary Intelligence 1.1 (2008): 47-62.
 
-[2] Stanley, Kenneth O., Bobby D. Bryant, and Risto Miikkulainen. ["Real-time neuroevolution in the NERO video game."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.196&rep=rep1&type=pdf) IEEE transactions on evolutionary computation 9.6 (2005): 653-668.
+[2] Moriarty, David E., and Risto Miikkulainen. ["Forming neural networks through efficient and adaptive coevolution."](ftp://www.cs.utexas.edu/pub/neural-nets/papers/moriarty.ec98.pdf) Evolutionary Computation 5.4 (1997): 373-399.
 
-[3] Hausknecht, Matthew, et al. ["A neuroevolution approach to general atari game playing."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.494.7479&rep=rep1&type=pdf) IEEE Transactions on Computational Intelligence and AI in Games 6.4 (2014): 355-366.
+[3] Stanley, Kenneth O., Bobby D. Bryant, and Risto Miikkulainen. ["Real-time neuroevolution in the NERO video game."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.196&rep=rep1&type=pdf) IEEE transactions on evolutionary computation 9.6 (2005): 653-668.
+
+[4] Hausknecht, Matthew, et al. ["A neuroevolution approach to general atari game playing."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.494.7479&rep=rep1&type=pdf) IEEE Transactions on Computational Intelligence and AI in Games 6.4 (2014): 355-366.
 
 * [[Home]]
