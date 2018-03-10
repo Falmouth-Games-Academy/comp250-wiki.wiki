@@ -6,15 +6,17 @@ An artificial neural network (ANN) attempts to simulate a biological neural netw
 
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?format=jpg&zoom=1&quality=70&anchor=middlecenter&mode=pad)
 
-Evolutionary algorithms provide an interesting alternative, or complement, to the commonly used learning algorithms, such as back-propagation. They are a class of population-based, stochastic search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1]. 
+Evolutionary algorithms provide an interesting alternative, or complement, to the commonly used learning algorithms, such as back-propagation. They are a class of population-based, stochastic search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1].
+
+To find the best combination of genetic building blocks, evolutionary algorithms continually select and breed the best individuals in the population. Through this process, populations normally lose diversity and eventually converge around a single "type" of individual (Goldberg, 1989). Such convergence is undesirable for two reasons: 
+(1) populations often converge on suboptimal peaks
+(2) converged populations cannot adapt well to changes in the task environment.[2]
+
 
 They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 
 it is no longer desirable to converge the population to the best solution, since convergence will hinder adaptation of the population in dynamic environments.
 
-To find the best combination of genetic building blocks, evolutionary algorithms continually select and breed the best individuals in the population. Through this process, populations normally lose diversity and eventually converge around a single \type" of individual (Goldberg, 1989). Such convergence is undesirable for two reasons: 
-(1) populations often converge on suboptimal peaks
-(2) converged populations cannot adapt well to changes in the task environment.[2]
 
 ***
 
