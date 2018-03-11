@@ -2,7 +2,7 @@
 
 ***
 
-An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Or not, if that is the neuron's function's purpose. Each node can learn by adjusting it's 'weight' as a result of previous input, resulting in a 'lean' towards a result from subsequent signals. 
+An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Or not, if that is the neuron's function's purpose. Each node can learn by adjusting it's 'weight' as a result of previous input, resulting in a 'lean' towards a result from subsequent signals. These weights and connections form what is known as a topology.
 
 Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
