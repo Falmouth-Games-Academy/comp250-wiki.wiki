@@ -8,7 +8,7 @@ An artificial neural network (ANN) attempts to simulate a biological neural netw
 
 Evolutionary algorithms provide an interesting alternative, or complement, to the commonly used learning algorithms, such as back-propagation. They are a class of population-based, stochastic search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1].
 
-To find the best combination of genetic building blocks, evolutionary algorithms continually select and breed the best individuals in the population. Through this process, populations normally lose diversity and eventually converge around a single "type" of individual (Goldberg, 1989). Such convergence is undesirable for two reasons: 
+To find the best combination of genetic building blocks, evolutionary algorithms continually select and breed the best individuals in the population. Through this process, populations normally lose diversity and eventually converge around a single "type" of individual [5]. Such convergence is undesirable for two reasons: 
 (1) populations often converge on suboptimal peaks
 (2) converged populations cannot adapt well to changes in the task environment.[2]
 
@@ -27,5 +27,7 @@ it is no longer desirable to converge the population to the best solution, since
 [3] Stanley, Kenneth O., Bobby D. Bryant, and Risto Miikkulainen. ["Real-time neuroevolution in the NERO video game."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.196&rep=rep1&type=pdf) IEEE transactions on evolutionary computation 9.6 (2005): 653-668.
 
 [4] Hausknecht, Matthew, et al. ["A neuroevolution approach to general atari game playing."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.494.7479&rep=rep1&type=pdf) IEEE Transactions on Computational Intelligence and AI in Games 6.4 (2014): 355-366.
+
+[5] Goldberg, David E., and John H. Holland. ["Genetic algorithms and machine learning."](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/46947/10994_2005_Article_422926.pdf?sequence=1&isAllowed=y) Machine learning 3.2 (1988): 95-99.
 
 * [[Home]]
