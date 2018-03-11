@@ -16,6 +16,9 @@ To find the best combination of genetic building blocks, evolutionary algorithm
 
 
 They can use random symbiotic, adaptive neuroevolution (SANE) [2]
+Neat[6]
+HyperNEAT [7]
+
 
 it is no longer desirable to converge the population to the best solution, since convergence will hinder adaptation of the population in dynamic environments.
 
@@ -31,5 +34,9 @@ it is no longer desirable to converge the population to the best solution, since
 [4] Hausknecht, Matthew, et al. ["A neuroevolution approach to general atari game playing."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.494.7479&rep=rep1&type=pdf) IEEE Transactions on Computational Intelligence and AI in Games 6.4 (2014): 355-366.
 
 [5] Goldberg, David E., and John H. Holland. ["Genetic algorithms and machine learning."](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/46947/10994_2005_Article_422926.pdf?sequence=1&isAllowed=y) Machine learning 3.2 (1988): 95-99.
+
+[6] Stanley, Kenneth O., and Risto Miikkulainen. ["Evolving neural networks through augmenting topologies."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.28.5457&rep=rep1&type=pdf) Evolutionary computation 10.2 (2002): 99-127.
+
+[7] Gauci, Jason, and Kenneth O. Stanley. ["A case study on the critical role of geometric regularity in machine learning."](http://www.aaai.org/Papers/AAAI/2008/AAAI08-100.pdf) AAAI. 2008.
 
 * [[Home]]
