@@ -10,9 +10,7 @@ Finally and from the players perspective most importantly, you'll also need an e
 
 ## How does one get the Fitness
 
-There are three methods proposed by Georgios N. Yannakakis and Julian Togelius, they are direct, simulation-based and interactive.
-
-Direct
+The fitness score as mentioned above is how you keep track of how useful or good something is once it's been generated. A great example of this is the work done by Lucas Ferreira and Claudio Toledo. They used a search-based approach to generating levels for an Angry Birds style game, which they made. The approach they took is for their fitness algorithm to check the structures generated are stable and that there is at least one pig. This doesn't have any method for measuring difficulty beyond how structurally sound something is at creation.
 
 
 
@@ -20,3 +18,4 @@ Direct
 ## Sources
 
 [Artificial Intelligence and Games - Georgios N. Yannakakis and Julian Togelius](http://gameaibook.org/book.pdf)
+[A search-based approach for generating Angry Birds levels - Lucas Ferreira and Claudio Toledo](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/6932912/)
