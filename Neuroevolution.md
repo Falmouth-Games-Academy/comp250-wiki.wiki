@@ -4,9 +4,7 @@
 
 ***
 
-An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Or not, if that is the neuron's function's purpose. Each node can learn by adjusting it's _weight_ as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. These weights and connections form what is known as a topology.
-
-Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
+An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Or not, if that is the neuron's function's purpose. Each node can learn by adjusting it's _weight_ as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. These weights and connections form what is referred to as a `topology`.
 
 ***
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?)
@@ -30,6 +28,7 @@ They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 
 `HyperNEAT [7]`
 
+Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
 it is no longer desirable to converge the population to the best solution, since convergence will hinder adaptation of the population in dynamic environments.
 
