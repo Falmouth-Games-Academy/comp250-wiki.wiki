@@ -1,4 +1,6 @@
-## Neuroevolution
+# Neuroevolution
+
+## Artificial neural networks
 
 ***
 
