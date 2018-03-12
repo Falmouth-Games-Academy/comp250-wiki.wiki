@@ -1,8 +1,8 @@
 # Introduction
-Procedural content generation in games usually occurs during the run time allowing every run of the game to feel new and different. In doing so increases the replayability of the game.
+Procedural content generation in games usually occurs during the runtime allowing every run of the game to feel new and different. In doing so increases the replayability of the game.
 
 # Types of PCG
-Yannakakis, G.N. and Togelius discuss four types of PCG in games in their book Artificial Intelligence and Games [4], chapter 4.4 Roles of PCG in Games. Autonomous generation, mixed-initiative generation, experience driven and experience agnostic.
+Yannakakis, G.N. and Togelius discuss four types of PCG in games in their book Artificial Intelligence and Games [4], chapter 4.4.
 
 # Map generation
 Level design can be a tedious cycle of designing and playtesting to achieve the perfect level. As the design of the level should aim to be challenging enough for the player to enjoy, but not too challenging it discourages the player[1]. This process is not only time-consuming for the game designer(s) but also expensive for the company employing the game designer(s). One way to achieve a well-designed level is by automating this process through the use of PCG. Not only will this save the resources spent in the design of the map but also may keep the players engaged for longer if done correctly.
