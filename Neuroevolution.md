@@ -20,9 +20,13 @@ To find the best combination of genetic building blocks, evolutionary algorithm
 
 They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 
-`Neat[6]`
+`Conventional Neuro-evolution (CNE)`
 
-> HyperNEAT [7]
+`CMA-ES`
+
+`Neat [6]`
+
+`HyperNEAT [7]`
 
 
 it is no longer desirable to converge the population to the best solution, since convergence will hinder adaptation of the population in dynamic environments.
