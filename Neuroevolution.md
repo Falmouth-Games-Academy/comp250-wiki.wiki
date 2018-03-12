@@ -4,7 +4,7 @@
 
 ***
 
-An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Or not, if that is the neuron's function's purpose. Each node can learn by adjusting it's 'weight' as a result of previous input, resulting in a 'lean' towards a result from subsequent signals. These weights and connections form what is known as a topology.
+An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Or not, if that is the neuron's function's purpose. Each node can learn by adjusting it's _weight_ as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. These weights and connections form what is known as a topology.
 
 Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
@@ -12,9 +12,10 @@ Inherent 'gracefulness' is intended, where the system can operate incrementally,
 
 Evolutionary algorithms provide an interesting alternative, or complement, to the commonly used learning algorithms, such as back-propagation. They are a class of population-based, stochastic search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1].
 
-To find the best combination of genetic building blocks, evolutionary algorithms continually select and breed the best individuals in the population. Through this process, populations normally lose diversity and eventually converge around a single 'type' of individual. Such convergence is undesirable for two reasons: 
-(1) populations often converge on suboptimal peaks
-(2) converged populations cannot adapt well to changes in the task environment.[2]
+To find the best combination of genetic building blocks, evolutionary algorithms continually select and breed the best individuals in the population. Through this process, populations normally lose diversity and eventually converge around a single _type_ of individual. Such convergence is undesirable for two reasons: 
+
+1. populations often converge on suboptimal peaks
+2. converged populations cannot adapt well to changes in the task environment.[2]
 
 
 They can use random symbiotic, adaptive neuroevolution (SANE) [2]
