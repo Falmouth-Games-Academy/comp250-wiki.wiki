@@ -8,7 +8,7 @@ An artificial neural network (ANN) attempts to simulate a biological neural netw
 
 Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
-![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg=100x)
+![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?=100x)
 
 Evolutionary algorithms provide an interesting alternative, or complement, to the commonly used learning algorithms, such as back-propagation. They are a class of population-based, stochastic search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1].
 
