@@ -17,7 +17,7 @@ To find the best combination of genetic building blocks, evolutionary algorithm
 
 They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 
-'Neat[6]'
+`Neat[6]`
 
 > HyperNEAT [7]
 
