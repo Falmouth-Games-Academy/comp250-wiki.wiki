@@ -12,4 +12,5 @@ Reinforcement learning is a machine learning strategy that is meant to emulate t
 # References
 [1]Richard S. Sutton and Andrew G. Barto. Reinforcement learning: An introduction. MIT
 Press, 1998.
+
 [2] Yannakakis, G.N. and Togelius, J., 2017. Artificial Intelligence and Games. Springer
