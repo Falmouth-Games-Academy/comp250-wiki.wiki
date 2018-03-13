@@ -38,4 +38,4 @@ limit.[2]
 * [1] Yannakakis, G.N. and Togelius, J., 2017. Artificial Intelligence and Games. Springer.
 * [2] Pinto, P., 2002. Introducing the Min-Max Algorithm. Submitted to the AI Depot article contest, pp.1-10.
 * [3] du Plessis, M.C., 2009, October. A hybrid neural network and Minimax algorithm for zero-sum games. In Proceedings of the 2009 Annual Research Conference of the South African Institute of Computer Scientists and Information Technologists (pp. 54-59). ACM.
-* [4] Turing, A.M., 1953. Digital computers applied to games. Faster than thought.
+* [4] Turing, A.M., 1953. [Digital computers applied to games. Faster than thought](http://www.turingarchive.org/browse.php/b/7).
