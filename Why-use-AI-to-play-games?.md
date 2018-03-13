@@ -1,1 +1,2 @@
-Short for Artificial Intelligence, AI in video games is used for interactivity alongside human players to further emphasise the illusion of a living, breathing world by responding and adapting to the player's actions. 
+Short for Artificial Intelligence, AI in video games is used for interactivity alongside human players to further emphasise the illusion of a living, breathing world by responding and adapting to the player's actions. Another reason is to provide a challenge to the player. AI that plays to win in games like noughts and crosses can be extremely unfair advantage when using techinques such as * [[Minmaxing]]
+
