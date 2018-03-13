@@ -27,6 +27,7 @@ This happens because the algorithm wasn’t able to see that a few game moves ah
 a move that will bring him a great outcome. The algorithm missed that fatal move because it was blinded by the depth
 limit.[2]
 
+Another inherit flaw of the Minimax algorithm within it's application to games is that created algorithm can only play with as much skill as the original creator of the program, as states Alan Turing way back in 1953 "the better the standard of play required,-The more ingenious the designer"[4]
 
 
 
