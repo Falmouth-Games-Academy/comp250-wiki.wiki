@@ -1,7 +1,3 @@
-### Georgios N.Yannakakis and Julian Togelius - Artificial Intelligence and Games
+Procedural content generation (PCG) that is programmed to take into account game rules or constraints is referred to as the solver - based method PCG[1]. Tanagras platform level design tool algorithm created by Smith and Whitehead takes into account character constraints such as how far or high a character can jump when generating the platform level design.
 
-* Solver-based methods for procedural content generation use constraint solvers (like those used in logic programming).
-
-* Constraint solvers allow the programmer to specify a few rules or constraints in which the content generated has to take into account.
-
-* Smith and Whitehead's - Tanagras platform level design tool algorithm takes into account constraints like maximum jump length/ height and the distance from the jump to enemies.
+[1] Georgios N.Yannakakis and Julian Togelius - Artificial Intelligence and Games
