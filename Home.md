@@ -19,6 +19,7 @@ Welcome to the comp250-wiki wiki!
 * [[Minimax]]
 * [[Monte Carlo Tree Search]]
 * [[Neuroevolution]]
+* [[Supervised Learning]]
 * [[Unsupervised Learning]]
 * [[Utility based AI]]
 * [[Why use AI to play games?]]
