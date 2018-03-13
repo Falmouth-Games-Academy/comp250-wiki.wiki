@@ -7,6 +7,6 @@ There are three parts to a behavior tree:
 * **Decorator**
 
 <br/><br/>
-1 [Game AI Book - Subsection 2.2.2](http://gameaibook.org/book.pdf)<br/>
-2 [Behavior Trees for AI and How They Work](https://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php)<br/>
-3 [Are Behavior Trees a Thing of the Past](https://www.gamasutra.com/blogs/JakobRasmussen/20160427/271188/Are_Behavior_Trees_a_Thing_of_the_Past.php)
+[1] [Game AI Book - Subsection 2.2.2](http://gameaibook.org/book.pdf)<br/>
+[2] [Behavior Trees for AI and How They Work](https://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php)<br/>
+[3] [Are Behavior Trees a Thing of the Past](https://www.gamasutra.com/blogs/JakobRasmussen/20160427/271188/Are_Behavior_Trees_a_Thing_of_the_Past.php)
