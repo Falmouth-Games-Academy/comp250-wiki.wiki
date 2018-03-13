@@ -17,7 +17,7 @@ Centroids are the centers (mean points) of the clusters.
 4. Stop when the assignment does not change; otherwise go to step 2.
 
 ## Hierarchical Clustering
-Hierarchical clustering is when a cluster tree is built using a multilevel hierarchy of clusters.
+Hierarchical clustering is when a cluster tree is built using a multilevel hierarchy of clusters. It merges data as it builds clusters
 
 ## Frequent Pattern Mining 
 This is a set of techniques that attempt to derive frequent patterns and structure in data. 
