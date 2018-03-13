@@ -1,9 +1,9 @@
 # **Introduction**
 Minimax is a basic adversarial search algorithm for games where there are two players, where the core algorithm loops between the 2 players, such as the black and white pieces in a game of chess [1]. The algorithm gains it's name from the way that the players are named, "min" and "max" Thus, from the standpoint of the max player, it tries to maximise its score, whereas min tries to minimise the score of max; hence, the name Minimax.[1] The normal application for the Minimax algorithm is ZERO-SUM games, where the lose of one player equals the gain of the other[2]
 
-***
+<p align="center">
 ![img](https://qph.fs.quoracdn.net/main-qimg-e264823c6798f7aa740bd874a735f2b2?)
-***
+</p>
 
 
 # **The Principals**
