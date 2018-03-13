@@ -5,7 +5,8 @@ Minimax is a basic adversarial search algorithm for games where there are two pl
   <img width="420" height="523" src="https://qph.fs.quoracdn.net/main-qimg-e264823c6798f7aa740bd874a735f2b2">
   
   <em>A simple Minimax search tree</em>
-  <em>Source:https://qph.fs.quoracdn.net/main-qimg-e264823c6798f7aa740bd874a735f2b2</em>
+  
+<em>Source:https://qph.fs.quoracdn.net/main-qimg-e264823c6798f7aa740bd874a735f2b2</em>
 </p>
 
 # **The Principals**
