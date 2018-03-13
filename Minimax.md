@@ -1,6 +1,11 @@
 # **Introduction**
 Minimax is a basic adversarial search algorithm for games where there are two players, where the core algorithm loops between the 2 players, such as the black and white pieces in a game of chess [1]. The algorithm gains it's name from the way that the players are named, "min" and "max" Thus, from the standpoint of the max player, it tries to maximise its score, whereas min tries to minimise the score of max; hence, the name Minimax.[1] The normal application for the Minimax algorithm is ZERO-SUM games, where the lose of one player equals the gain of the other[2]
 
+***
+![img](https://qph.fs.quoracdn.net/main-qimg-e264823c6798f7aa740bd874a735f2b2)
+***
+
+
 # **The Principals**
 For each player, all possible moves are explored. For each of the resulting states, all possible moves by the other player are also explored, and so on until all the possible combinations of moves have been explored to the point where the game ends (e.g., with a win, a loss or a draw). The result of this process is the generation of the whole game tree from the root node down to the leaves. The outcome of the game informs the utility function which is applied onto the leaf nodes. The utility function estimates how good the current game configuration is for a player. Then, the algorithm traverses up the search tree to determine what action each player would have taken at any given state by backing-up values from leaves through the branch nodes.[1]
 
