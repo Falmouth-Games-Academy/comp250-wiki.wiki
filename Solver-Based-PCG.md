@@ -1,3 +1,4 @@
+## What is Solver Based PCG?
 Procedural content generation (PCG) that is programmed to take into account game rules or constraints is referred to as the solver - based method PCG[1]. Tanagras platform level design tool algorithm created by Smith and Whitehead takes into account character constraints such as how far or high a character can jump when generating the platform level design.
 
 [1] Georgios N.Yannakakis and Julian Togelius - Artificial Intelligence and Games
