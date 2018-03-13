@@ -4,6 +4,7 @@ Unsupervised learning is a type of machine learning algorithm which attempts to 
 ## Clustering
 Clustering is a way of unsupervised learning. It explores data to find hidden patterns that humans couldn't find or would take too long. You get different types of clustering eg K-Means clustering & hierarchical clustering.
 
+## K-Means Clustering
 K-Means clustering is the most popular method of clustering, it uses a vector quantization method which has a good balance between simplicity & effectiveness. It splits the data down into k clusters based on the distance to the centriod of a cluster. 
 Unfortunately there are a few drawbacks. First it means it is only applicable to use this method with data objects, second you must define k yourself, it won't calculate it for you, third it only works with hyper-spherical cluster and  last numbers too small or large will effect the outcome . 
 
@@ -15,7 +16,7 @@ Centroids are the centers (mean points) of the clusters.
 3. Assign each data point to the cluster with the nearest centroid.
 4. Stop when the assignment does not change; otherwise go to step 2.
 
-
+## Hierarchical Clustering
 Hierarchical clustering is when a cluster tree is built using a multilevel hierarchy of clusters.
 
 ## Frequent Pattern Mining 
