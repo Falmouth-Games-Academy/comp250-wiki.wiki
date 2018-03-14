@@ -24,3 +24,7 @@ Firstly we would set up our neural network to take 4 inputs (each binary digit E
 
 Example datasheet: 
 ![](https://i.imgur.com/i9jUOcO.png)
+
+The Vanishing gradient problem - 
+This is a potential problem with using Backpropagation for deep learning.
+The problem being that when updating the weights of the network the gradient calculated using the error amount may be extremely small which will prevent the ability to change the weight. This may in turn completely stop the neural networks training from progressing any further.
