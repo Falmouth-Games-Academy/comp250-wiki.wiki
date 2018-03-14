@@ -1,7 +1,6 @@
 Welcome to the comp250-wiki wiki!
 
 ## Procedural Content Generation
-* [[Best-first search]]
 * [[Grammar-Based PCG]]
 * [[Noise-and-Fractals]]
 * [[Roles of PCG in Games]]
@@ -14,6 +13,7 @@ Welcome to the comp250-wiki wiki!
 
 ## Artificial Intelligence
 * [[Behavior Trees]]
+* [[Best-first search]]
 * [[Evolutionary algorithms]]
 * [[Game Design and AI Design Considerations]]
 * [[Minimax]]
