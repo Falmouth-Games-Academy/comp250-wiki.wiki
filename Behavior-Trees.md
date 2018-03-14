@@ -2,9 +2,9 @@ A Behavior tree is a tree of hierarchical nodes that control the flow of a progr
 
 There are three parts to a behavior tree:
 
-* **Sequence** consists of a set of tasks. If each task is successfully completed then it will move onto the next task in the sequence until all tasks are successfully completed. If at any point one of the tasks fails the sequence will fail.
-* **Selector** There are two types of selectors, however regardless of which is used, if the task succeeds the selector succeeds, if it fails then the next selector in the sequence is selected or a fail is called. The two types of selector are probability and priority. With probability selectors tasks are selected based on probabilities set by the Designer. With priority selectors tasks are in a list and if one fails it moves through the list.
-* **Decorator** allows more possibilities to child nodes such as the ability to loop tasks or giving tasks time limits.
+* **Sequence** consists of a set of tasks. If each task is successfully completed then it will move onto the next task in the sequence until all tasks are successfully completed. If at any point one of the tasks fails the sequence will fail.<br/><br/>
+* **Selector** There are two types of selectors, however regardless of which is used, if the task succeeds the selector succeeds, if it fails then the next selector in the sequence is selected or a fail is called. The two types of selector are probability and priority. With probability selectors tasks are selected based on probabilities set by the Designer. With priority selectors tasks are in a list and if one fails it moves through the list.<br/><br/>
+* **Decorator** allows more possibilities to child nodes such as the ability to loop tasks or giving tasks time limits.<br/><br/>
 
 <br/><br/>
 [1] [Game AI Book - Subsection 2.2.2](http://gameaibook.org/book.pdf)<br/>
