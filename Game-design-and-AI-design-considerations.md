@@ -10,6 +10,7 @@ The player count is probably the simplest yet highly useful characteristic to lo
 
 * **Single player** games work very well with standard single agent tree search algorithms such as breadth-first, depth-first and A*. This is because the state of the game is always determined by the actions of a single player and therefore it is very easy to work around them.
 * **Two Player Zero-Sum** games have only two players and always have a winner or a loser, with the exception of naughts and crosses. Both players don't know what actions the other player will take, however if they act under the assumption that they will do anything they can to win or tie, they suddenly become very predictable. The [[Minimax]] algorithm is incredibly useful here and can compete against even professional level players.
+* **Multiplayer** most commonly treat the game as if it were a single player game but have systems in place to do this for each and every player. This is even easier if the multiple players are always against each other as they can use Observed or random behavior models.
 
 
 # **References** 
