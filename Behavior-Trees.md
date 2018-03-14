@@ -8,7 +8,7 @@ There are three parts to a behavior tree[1]:
 
 ![](https://takinginitiative.files.wordpress.com/2014/02/1.png)<br/>
 
-In Fig 1 we can see a behavior tree which uses selectors, sequences and decorators as well as the code equivalent, which helps us to visualize and better understand BT's. The BT starts with a selector which picks a sequence based on a condition set out by the decorator, so as you can see if the AI is doesn't have a target it will select the closest target and move to the next task in the sequence which is to check if the target is in melee range and melee. Finally if the target is not in melee range there is a series of selectors to choose a fire rate based on the target's distance to the AI.
+In **_Fig 1_** we can see a behavior tree which uses selectors, sequences and decorators as well as the code equivalent, which helps us to visualize and better understand BT's. The BT starts with a selector which picks a sequence based on a condition set out by the decorator, so as you can see if the AI is doesn't have a target it will select the closest target and move to the next task in the sequence which is to check if the target is in melee range and melee. Finally if the target is not in melee range there is a series of selectors to choose a fire rate based on the target's distance to the AI.
 
 <br/><br/>
 [1] [Game AI Book - Subsection 2.2.2](http://gameaibook.org/book.pdf)<br/>
