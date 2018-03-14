@@ -23,4 +23,4 @@ Lets say we want to teach an AI to count in binary up to the number.
 Firstly we would set up our neural network to take 4 inputs (each binary digit E.G (1,0,1,0)). We would then put that input through the network and do some math to each input based on weights. This would then produce a number between 0 and 1 (E.G (0.6, 0.2, 0.4, 0.8)). This output is then compared to the expected output (In this case(1,0,1,1)). The AI will then judge how far away from the correct answer the output is and adjust the weights so that the output is closer to the expected output.
 
 Example datasheet: 
-![](https://files.slack.com/files-pri/T0AKNGYLA-F9PTZUM6W/dataset.png)
+![](https://i.imgur.com/i9jUOcO.png)
