@@ -13,14 +13,13 @@ Minimax is a basic adversarial search algorithm for games where there are two pl
 For each player, all possible moves are explored. For each of the resulting states, all possible moves by the other player are also explored, and so on until all the possible combinations of moves have been explored to the point where the game ends (e.g., with a win, a loss or a draw). The result of this process is the generation of the whole game tree from the root node down to the leaves. The outcome of the game informs the utility function which is applied onto the leaf nodes. The utility function estimates how good the current game configuration is for a player. Then, the algorithm traverses up the search tree to determine what action each player would have taken at any given state by backing-up values from leaves through the branch nodes.[1]
 
 # **Optimisation**
-Only very basic games can have the tree be generated ina  short time, most other games will take a decade. 
+Only very basic games can have the tree be generated in a short period of time, most other games will take a decade. 
 One basic optimisation method is to limit the depth of the search tree. This helps because generating the full tree could
 take ages.[2]
 The Minimax algorithm can be adapted to provide further strategic information, for example returning the branch that results in a win within the fewest possible moves, or a draw in the most possible moves[3].
 
 # **Drawbacks**
-One of flaws is that if the game is too complex the answer will always take too long even with a depth limit. One
-solution it limit the time for search. If the time runs out choose the best move found until the moment[2]
+One of flaws is that if the game is too complex the answer will always take too long even with a depth limit, with Plessis stating that "The standard Minimax algorithm requires too much processing time to be useful in all but the simplest games"[3] One solution it limit the time for search. If the time runs out choose the best move found until the moment[2]
 
 A big flaw is the limited horizon problem. A game position that appears to be very good might turn out very bad.
 This happens because the algorithm wasn’t able to see that a few game moves ahead the adversary will be able to make
