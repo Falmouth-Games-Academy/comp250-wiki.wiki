@@ -25,7 +25,11 @@ loss of data [3]
 
 Common coupling is where methods are coupled by the data they accsess[2]
 
-Before using a PCG algorithm one must first check for any of the types of coupling described above. The result of a map containing coupling may show undesired behaviour or not work at all depending on the type of coupling present in the system.
+Before using a PCG algorithm one must first check for any of the types of coupling described above. The result of a map containing coupling may show undesired behavior or not work at all depending on the type of coupling present in the system.
+
+# Mixed-Initiative PCG
+Mixed-Initiative Procedural Generation is AI-assisted game design. Its is a set of tools made for the designers that suggests, produces, evaluates, modifies, and selects creative outputs in response to the other.[5] There are two types of mixed-initiative design one where the humans think of an idea and use a computer to help with the idea, and the second where the computer generates the content and humans curate it. This solution is often times the best of both worlds where you get the quick iterative design that comes with procedural generation but you do not get the most common criticism of procedurally generated levels that being "This doesn't feel fun to play, this feels bland[6]". Since the designer is the one in control of what makes it into the game, it ends up being the best of what a randomly generated level ,piece of art or character can offer, instead of the hundreds of bland and uninteresting levels that could be created if a PCG is left unchecked.
+
 
 # References
 [1] F. Kayali and J. Schuh, “Retro evolved: Level design practice exemplified by
@@ -40,4 +44,8 @@ Engineering, vol. 25, no. 1, pp. 91–121, 1999.
 programs,” in Industrial Informatics (INDIN), 2016 IEEE 14th International
 Conference on. IEEE, 2016, pp. 397–404.
 
-[4] Yannakakis, G.N. and Togelius, J., 2017. Artificial Intelligence and Games. Springer
+[4] Yannakakis, G.N. and Togelius, J., 2017. Artificial Intelligence and Games. Springer  
+
+[5] Deterding, Christoph Sebastian, et al. "Mixed-Initiative Creative Interfaces." CHI EA'17: Proceedings of the 2016 CHI Conference Extended Abstracts on Human Factors in Computing Systems. ACM, 2017.
+
+[6] [Reddit rant on PCG](https://www.reddit.com/r/Games/comments/13v58v/is_anyone_else_tired_of_seeing_procedurally/)
