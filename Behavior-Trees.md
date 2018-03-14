@@ -6,8 +6,7 @@ There are three parts to a behavior tree[1]:
 * **Selector** There are two types of selectors, however regardless of which is used, if the task succeeds the selector succeeds, if it fails then the next selector in the sequence is selected or a fail is called. The two types of selector are probability and priority. With probability selectors tasks are selected based on probabilities set by the Designer. With priority selectors tasks are in a list and if one fails it moves through the list.<br/><br/>
 * **Decorator** allows more possibilities to child nodes such as the ability to loop tasks or giving tasks time limits.<br/><br/>
 
-![](https://takinginitiative.files.wordpress.com/2014/02/1.png)
-Fig 1 A simple behavior tree [4].
+![](https://takinginitiative.files.wordpress.com/2014/02/1.png)<br/>
 
 In Fig 1 we can see a behavior tree which uses selectors, sequences and decorators as well as the code equivalent, which helps us to visualize and better understand BT's. The BT starts with a selector which picks a sequence based on a condition set out by the decorator, so as you can see if the AI is doesn't have a target it will select the closest target and move to the next task in the sequence which is to check if the target is in melee range and melee. Finally if the target is not in melee range there is a series of selectors to choose a fire rate based on the target's distance to the AI.
 
