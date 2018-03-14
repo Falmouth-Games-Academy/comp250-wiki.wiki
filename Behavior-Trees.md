@@ -16,7 +16,7 @@ In **_Fig 1_** we can see a behavior tree which uses selectors, sequences and de
 
 ![Halo 2](https://www.gamasutra.com/db_area/images/feature/130663/figure02.jpg)<br/>
 **_Fig 2 behavior tree used in Halo 2 [5]_**<br/><br/>
-**_Figure 2_** shows one of many behavior trees used within Halo 2. From this you can see a more hands on approach in video games, they use several different states to determine the AI's next moves and each state has its own  set of unique tasks.
+**_Figure 2_** shows one of many behavior trees used within Halo 2. From this you can see a more hands on approach in video games, they use several different states to determine the AI's next moves and each state has its own  set of unique tasks. Ms Pacman also used similar if not a little simpler trees to this one[1].
 
 The whole idea behind BT's is that everything is customizable and therefore we can break this down even further, from **_Fig 2_** we are able to see several different decision schemes:
 
