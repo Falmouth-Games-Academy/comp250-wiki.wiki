@@ -1,32 +1,32 @@
 #  Behavior Trees
 **_[[Home]]_**
 
-A Behavior tree is a tree of hierarchical nodes that control the flow of a program, making it an AI entity. Each leaf of the tree is the commands that are executed whereas the branches are the various conditions which walk the AI down the tree to reach the best suited sequence of commands for each given situation [3]. After being successfully used in games like Halo 2 & Bioshock 2 developers realized they were easy to design, test and implement and therefore became incredibly popular in the games industry[2]. <br/><br/>
+A Behavior tree is a tree of hierarchical nodes that control the flow of a program, making it an AI entity. Each leaf of the tree is the commands that are executed whereas the branches are the various conditions which walk the AI down the tree to reach the best-suited sequence of commands for each given situation [3]. After being successfully used in games like Halo 2 & Bioshock 2 developers realized they were easy to design, test and implement and therefore became incredibly popular in the games industry[2]. <br/><br/>
 
-There are three parts to a behavior tree[1]:
+There are three parts to a behaviour tree[1]:
 
 * **Sequence** consists of a set of tasks. If each task is successfully completed then it will move onto the next task in the sequence until all tasks are successfully completed. If at any point one of the tasks fails the sequence will fail.<br/><br/>
-* **Selector** There are two types of selectors, however regardless of which is used, if the task succeeds the selector succeeds, if it fails then the next selector in the sequence is selected or a fail is called. The two types of selector are probability and priority. With probability selectors tasks are selected based on probabilities set by the Designer. With priority selectors tasks are in a list and if one fails it moves through the list.<br/><br/>
+* **Selector** There are two types of selectors, however regardless of which is used, if the task succeeds the selector succeeds, if it fails then the next selector in the sequence is selected or a fail is called. The two types of selector are probability and priority. With probability selectors, tasks are selected based on probabilities set by the Designer. With priority selectors tasks are in a list and if one fails it moves through the list.<br/><br/>
 * **Decorator** allows more possibilities to child nodes such as the ability to loop tasks or giving tasks time limits.<br/><br/>
 
 ![Standard Behavior Tree](https://takinginitiative.files.wordpress.com/2014/02/1.png)<br/>
 **_Fig 1 Simple Behavior Tree [4]_**<br/><br/>
 
-In **_Fig 1_** we can see a behavior tree which uses selectors, sequences and decorators as well as the code equivalent, which helps us to visualize and better understand BT's. The BT starts with a selector which picks a sequence based on a condition set out by the decorator, so as you can see if the AI is doesn't have a target it will select the closest target and move to the next task in the sequence which is to check if the target is in melee range and melee. Finally if the target is not in melee range there is a series of selectors to choose a fire rate based on the target's distance to the AI.<br/><br/>
+In **_Fig 1_** we can see a behaviour tree which uses selectors, sequences and decorators as well as the code equivalent, which helps us to visualize and better understand BT's. The BT starts with a selector which picks a sequence based on a condition set out by the decorator, so as you can see if the AI doesn't have a target it will select the closest target and move to the next task in the sequence which is to check if the target is in melee range and melee. Finally, if the target is not in melee range there is a series of selectors to choose a fire rate based on the target's distance to the AI.<br/><br/>
 
 ![Halo 2](https://www.gamasutra.com/db_area/images/feature/130663/figure02.jpg)<br/>
 **_Fig 2 behavior tree used in Halo 2 [5]_**<br/><br/>
-**_Figure 2_** shows one of many behavior trees used within Halo 2. From this you can see a more hands on approach in video games, they use several different states to determine the AI's next moves and each state has its own  set of unique tasks. Ms Pacman also used similar if not a little simpler trees to this one[1].
+**_Figure 2_** shows one of many behaviour trees used within Halo 2. From this you can see a more hands-on approach in video games, they use several different states to determine the AI's next moves and each state has its own set of unique tasks. Ms Pacman also used similar if not a little simpler trees to this one[1].
 
 The whole idea behind BT's is that everything is customizable and therefore we can break this down even further, from **_Fig 2_** we are able to see several different decision schemes:
 
 * **Prioritized Lists** The first task in the list that can complete is run, however a task higher up in the list can always interrupt and take control. 
-* **Sequential Lists** Each task is ran in order, ignoring all irrelevant tasks completely. When all tasks are completed the parent node is considered successful and completes.
+* **Sequential Lists** Each task is run in order, ignoring all irrelevant tasks completely. When all tasks are completed the parent node is considered successful and completes.
 * **Sequential Looping** This is similar to a sequential list however when the list of tasks finishes it loops back round to the first task.
 * **Probabilistic** A random task is selected from any relevant child nodes.
 * **One-Off** A random task is selected but will never be reselected.
 
-However we can quickly notice a key problem here, what if there a tasks priority isn't fixed? For example Task 1 has priority over Task 2 but under certain circumstances we want Task 2 to take priority. To resolve this problem we use Behavior Impulses which is a free-floating trigger which is merely a reference to another behavior. The key here is to separate out the condition that affects both tasks desirability into an impulse therefore redirecting the current behavior to a different section of the tree.
+However, we can quickly notice a key problem here, what if the priority of a task isn't fixed? For example, Task 1 has priority over Task 2 but under certain circumstances we want Task 2 to take priority. To resolve this problem we use Behavior Impulses which is a free-floating trigger which is merely a reference to another behaviour. The key here is to separate out the condition that affects both tasks desirability into an impulse, therefore, redirecting the current behaviour to a different section of the tree.
 
 ## History
 
