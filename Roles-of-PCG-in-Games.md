@@ -2,8 +2,6 @@
 Procedural content generation in games usually occurs during the runtime allowing every run of the game to feel new and different. In doing so increases the replayability of the game.
 
 # Types of PCG
-Yannakakis, G.N. and Togelius discuss four types of PCG in games in their book Artificial Intelligence and Games [4], chapter 4.4.  
-
 
 _**The four types being:**_  
 * Mixed-Initiative
@@ -25,12 +23,12 @@ loss of data [3]
 
 Common coupling is where methods are coupled by the data they accsess[2]
 
-Before using a PCG algorithm one must first check for any of the types of coupling described above. The result of a map containing coupling may show undesired behavior or not work at all depending on the type of coupling present in the system.
+Before using a PCG algorithm one must first check for any of the types of coupling described above. The result of a map containing coupling may show undesired behaviour or not work at all depending on the type of coupling present in the system.
 
 # Mixed-Initiative PCG
-Mixed-Initiative Procedural Generation is AI-assisted game design. Its is a set of tools made for the designers that suggests, produces, evaluates, modifies, and selects creative outputs in response to the other.[5]  
+Mixed-Initiative Procedural Generation is AI-assisted game design. It is a set of tools made for the designers that suggests, produces, evaluates, modifies, and selects creative outputs in response to the other.[5]  
 There are two types of mixed-initiative design one where the humans think of an idea and use a computer to help with the idea, and the second where the computer generates the content and humans curate it. This solution is often times the best of both worlds where you get the quick iterative design that comes with procedural generation but you do not get the most common criticism of procedurally generated levels that being "This doesn't feel fun to play, this feels bland[6]".  
-Since the designer is the one in control of what makes it into the game, it ends up being the best of what a randomly generated level ,piece of art or character can offer, instead of the hundreds of bland and uninteresting levels that could be created if a PCG is left unchecked.
+Since the designer is the one in control of what makes it into the game, it ends up being the best of what a randomly generated level, a piece of art or character can offer, instead of the hundreds of bland and uninteresting levels that could be created if a PCG is left unchecked.
 This also appeals to artists and designers, since this model still requires human interaction it does not put them out of a job. As Yannakakis and Togelius stated in their book: "content generation, especially embedded in intelligent design
 tools, can augment the creativity of individual human creators"[4].
 
