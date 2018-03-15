@@ -6,7 +6,7 @@ An artificial neural network (ANN) attempts to simulate a biological neural netw
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?)
 ***
 
-## Neuroevolution
+## Evolving ANNs
 
 To improve an ANN's efficiency we look to evolve the weights of the topology as the simulation progresses. 
 
