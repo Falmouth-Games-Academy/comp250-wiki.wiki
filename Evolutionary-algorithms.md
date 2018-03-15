@@ -3,13 +3,13 @@ These algorithms are optimized through “breeding” throw away the bad solutio
 
 Two or more solutions called parents produce an offspring by combining elements of themselves. The idea is that two good solutions when combined have a good chance to great an even greater solution.
 
-Fitness is a value given to each of the solutions to gauge how good the solution is. For exaple an evolutionary algorithm designed to play a game will often use the score as the fitness value.
+Fitness is a value given to each of the solutions to gauge how good the solution is. For example, an evolutionary algorithm designed to play a game will often use the score as the fitness value.
 
 Parents selection is done via fitness results, then reproduction occurs creating offspring through crossover from parents.
 
 ## Applications of Genetic Algorithms
 ### Snake [1]
-* Fitness is directly determined by score
+* Fitness is directly determined by the score.
 * Evolves heuristics to determine how much to value points over risk.
 * Risk is evaluated based on space and smoothness.
 * Space rating is based on how much space there is in a direction.
