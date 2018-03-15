@@ -1,7 +1,7 @@
 Backpropagation which is short for "backward propagation of errors" is a supervised learning algorithm using artificial neural networks and a gradient descent.
 
 What do we need for this:
-1. Data set, containing inputs and outputs.
+1. Dataset, containing inputs and outputs.
 2. Some starting weights
 
 The method consists of two main parts: propagation, where we go through the network and receive an output() and weight updating, where we change the weights so that the network will do the process better on the next run. 
@@ -27,4 +27,4 @@ Example datasheet:
 
 The Vanishing gradient problem - 
 This is a potential problem with using Backpropagation for deep learning.
-The problem being that when updating the weights of the network the gradient calculated using the error amount may be extremely small which will prevent the ability to change the weight. This may in turn completely stop the neural networks training from progressing any further.
+The problem is that when updating the weights of the network the gradient calculated using the error amount may be extremely small which will prevent the ability to change the weight. This may in turn completely stop the neural networks training from progressing any further.
