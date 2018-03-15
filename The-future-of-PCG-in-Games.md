@@ -1,6 +1,6 @@
 # **Current state of Procedural Content Generation in games**
 
-PCG solutions for games currently are mostly limited to the games they are made for. For example a First-Person Shooter game that incorporates a method for PCG may work well for one First-Person Shooter game but not for another. Similarly PCGs that attempt to generate games and rules for games are often only capable of creating games within a certain genre. 
+PCG solutions for games currently are mostly limited to the games they are made for. For example, a First-Person Shooter game that incorporates a method for PCG may work well for one First-Person Shooter game but not for another. Similarly, PCGs that attempt to generate games and rules for games are often only capable of creating games within a certain genre. 
 
 ## **Potential futures for Procedural Content Generation**
 ### _Orchestrating the many Aspects of Game Design_
