@@ -8,6 +8,8 @@ An artificial neural network (ANN) attempts to simulate a biological neural netw
 
 ## Neuroevolution
 
+To improve an ANN's efficiency we look to evolve the weights of the topology as the simulation progresses. 
+
 Evolutionary algorithms provide an interesting alternative, or complement, to the commonly used learning algorithms, such as back-propagation. They are a class of population-based, stochastic search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1].
 
 To find the best combination of genetic building blocks, evolutionary algorithms continually select and breed the best individuals in the population. Through this process, populations normally lose diversity and eventually converge around a single _type_ of individual. Such convergence is undesirable for two reasons: 
@@ -23,6 +25,9 @@ They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 `CMA-ES`
 
 `Neat [6]`
+In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity. By dividing the population into _species_, new innovations can be protected from the evolution of other population portions in a now diverse topology. [7] [8]
+
+
 
 `HyperNEAT [7]`
 
@@ -46,5 +51,7 @@ It is no longer desirable to converge the population to the best solution, since
 [6] Stanley, Kenneth O., and Risto Miikkulainen. ["Evolving neural networks through augmenting topologies."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.28.5457&rep=rep1&type=pdf) Evolutionary computation 10.2 (2002): 99-127.
 
 [7] Gauci, Jason, and Kenneth O. Stanley. ["A case study on the critical role of geometric regularity in machine learning."](http://www.aaai.org/Papers/AAAI/2008/AAAI08-100.pdf) AAAI. 2008.
+
+[8] Stanley, Kenneth O., and Risto Miikkulainen. ["Competitive coevolution through evolutionary complexification."](https://www.jair.org/media/1338/live-1338-2278-jair.pdf) (2004): 63-100.
 
 * [[Home]]
