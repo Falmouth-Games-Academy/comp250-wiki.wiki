@@ -1,20 +1,20 @@
 ## What Is Unsupervised Learning?
-Unsupervised learning is a type of machine learning algorithm which attempts to discover associations of inputs by searching for patterns among the input data. Instead of attempting to imitate or predict target values it focus' on intrinsic structure and association in the data. They mainly use clustering and frequent pattern mining for unsupervised learning and their pair them with algorithms. 
+Unsupervised learning is a type of machine learning algorithm which attempts to discover associations of inputs by searching for patterns among the input data. Instead of attempting to imitate or predict target values it focuses on intrinsic structure and association in the data. They mainly use clustering and frequent pattern mining for unsupervised learning and their pair them with algorithms. 
 
 ## Clustering
 Clustering is a way of unsupervised learning. It explores data to find hidden patterns that humans couldn't find or would take too long. You get different types of clustering eg K-Means clustering & hierarchical clustering.
 
 ## K-Means Clustering
-K-Means clustering is the most popular method of clustering, it uses a vector quantization method which has a good balance between simplicity & effectiveness. It splits the data down into k clusters based on the distance to the centriod of a cluster. 
-Unfortunately there are a few drawbacks. First it means it is only applicable to use this method with data objects, second you must define k yourself, it won't calculate it for you, third it only works with hyper-spherical cluster and  last numbers too small or large will effect the outcome . 
+K-Means clustering is the most popular method of clustering, it uses a vector quantization method which has a good balance between simplicity & effectiveness. It splits the data down into k clusters based on the distance to the centre of a cluster. 
+Unfortunately, there are a few drawbacks. First, it means it is only applicable to use this method with data objects, second you must define k yourself, it won't calculate it for you, third it only works with hyper-spherical cluster and last numbers too small or large will affect the outcome. 
 
 ## From Paper
 Given k
 1. Randomly partition the data points into k nonempty clusters.
 2. Compute the position of the centroids of the clusters of the current partitioning.
-Centroids are the centers (mean points) of the clusters.
+Centroids are the centres (mean points) of the clusters.
 3. Assign each data point to the cluster with the nearest centroid.
-4. Stop when the assignment does not change; otherwise go to step 2.
+4. Stop when the assignment does not change; otherwise, go to step 2.
 
 ## Hierarchical Clustering
 Hierarchical clustering is when a cluster tree is built using a multilevel hierarchy of clusters. It merges data as it builds clusters
