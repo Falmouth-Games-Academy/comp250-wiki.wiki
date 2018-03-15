@@ -2,11 +2,11 @@
 
 Supervised learning is the "algorithmic process of approximating the underlying
 function between labelled data and their corresponding attributes or features" [1].
-A common example of supervised learning is the use of fruit or other multiple kinds of labelled data, where the machine is given the features or attributes of an object. The machine then 'learns' to classify apples and pairs by seeing a number of fruit with their attributes and corresponding names. It should then, in theory, be able to see unknown fruit and be able to categorise it's name based on it's attributes as either a pear or an apple.
+A common example of supervised learning is the use of fruit or other multiple kinds of labelled data, where the machine is given the features or attributes of an object. The machine then 'learns' to classify the two different fruit by seeing a number of fruit with their attributes and corresponding names. It should then, in theory, be able to see unknown fruit and be able to categorise it's name based on it's attributes as either of the two learnt fruit.
 
 ## Supervised Learning in Computer Game AI
 
-Supervised learning can create a very 'life-like' AI agent in games. That is to say that they will exhibit far fewer 'odd' or unnatural behaviours than agents who have learnt in different ways. This is because they often learn from using "historical play data of human agents as training data"[2].
+Supervised learning can create a very 'life-like' AI agent in games. That is to say that they will exhibit far fewer 'odd' or unnatural behaviours than agents who have learnt in different ways. This is because the often learn from data created by human players as they play the game [2].
 
 
 
