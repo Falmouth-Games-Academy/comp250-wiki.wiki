@@ -1,14 +1,14 @@
 # Noise and Fractals
 
-Noise algorithms are a class of algorithm used to generate heightmaps and textures, fractal algorithms are a branch of noise algorithms[1].
+Noise algorithms are a class of algorithm used to generate height maps and textures, fractal algorithms are a branch of noise algorithms[1].
 
-Noise algorithms are usually fast and easy to use, but have a lack of control[1].
+Noise algorithms are usually fast and easy to use but have a lack of control[1].
 
 Textures and aspects of terrains can be represented as 2D matrices of real numbers.
 The width and height map to x and y of a rectangular surface.
-For textures this is an intensity map, and the values of cells correspond to the brightness of the associated pixels[1].
+For textures, this is an intensity map, and the values of cells correspond to the brightness of the associated pixels[1].
 
-For terrains the value of each cell corresponds to the height of the terrain (above a base) at that point[1].
+For terrains, the value of each cell corresponds to the height of the terrain (above a base) at that point[1].
 This is called a heightmap.
 If the resolution of the rendered terrain is greater than the resolution of the heightmap, intermediate points on the ground can be interpolated between the specified heights.
 Any technique used to generate noise could be used to generate terrains, and vice versa, though the suitability may vary[1].
@@ -16,15 +16,15 @@ Any technique used to generate noise could be used to generate terrains, and vic
 ## Representing terrain with voxels
 Terrain can be represented in three dimensions by dividing the space into voxels and computing this voxel grid. Minecraft is an example of this using larger voxels than usual. Voxels allow representations of structures that heightmaps can't represent, such as caves and overhanging cliffs, but they require much larger storage[1].
 
-## Fractals for real time map generation
-Fractals such as midpoint displacement algorithms are commonly used for real time map generation. This is a simple algorithm used for generating two dimensional landscapes from a side view by repeatedly dividing a line[1].
+## Fractals for real-time map generation
+Fractals such as midpoint displacement algorithms are commonly used for real-time map generation. This is a simple algorithm used for generating two-dimensional landscapes from a side view by repeatedly dividing a line[1].
 ### How midpoint displacement is done[1]
 - Start with a horizontal Line.
 - Find the midpoint and move up or down by a random amount.
-- Repeat for both resulting lines, with a reduced range for random number.
+- Repeat for both resulting lines, with a reduced range for a random number.
 Continue until a sufficient resolution is reached.
 
-## Diamond square algorithm
+## Diamond-square algorithm
 The diamond square algorithm, a.k.a "the cloud fractal", or "the plasma fractal", is like midpoint displacement but for 3D landscapes[1].
 ### How the diamond square algorithm is done[1]
 - Start with a square 2D matrix is used with a width and height of (2^n)+1.
