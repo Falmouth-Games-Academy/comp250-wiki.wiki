@@ -25,11 +25,16 @@ They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 `CMA-ES`
 
 `Neat [6]`
-In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity. By dividing the population into _species_, new innovations can be protected from the evolution of other population portions in a now diverse topology. [7] [8]
+In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity. By dividing the population into _species_, new innovations can be protected from the evolution of other population portions in a now diverse topology. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations. [6] [7] [8]
 
+`CPPN`
 
+`HyperNEAT`
+Instead of storing local relationships in topological geometry, for instance as found in a chess board, NEAT rediscovers these multiple times. To learn the geometric regularities as a pattern of connectivity across the entire neural structure an indirect relationship representation can be encoded that just describes the pattern of values in the solution space, rather than the connection weights of the ANN itself.
 
-`HyperNEAT [7]`
+To recognise a 
+Hypercube-based NEAT (HyperNEAT) is an extension of NEAT
+[7] [9]
 
 Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
@@ -53,5 +58,7 @@ It is no longer desirable to converge the population to the best solution, since
 [7] Gauci, Jason, and Kenneth O. Stanley. ["A case study on the critical role of geometric regularity in machine learning."](http://www.aaai.org/Papers/AAAI/2008/AAAI08-100.pdf) AAAI. 2008.
 
 [8] Stanley, Kenneth O., and Risto Miikkulainen. ["Competitive coevolution through evolutionary complexification."](https://www.jair.org/media/1338/live-1338-2278-jair.pdf) (2004): 63-100.
+
+[9] D'Ambrosio, David B., and Kenneth O. Stanley. ["A novel generative encoding for exploiting neural network sensor and output geometry."](http://eplex.cs.ucf.edu/papers/dambrosio_gecco07.pdf) Proceedings of the 9th annual conference on Genetic and evolutionary computation. ACM, 2007.
 
 * [[Home]]
