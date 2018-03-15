@@ -26,7 +26,7 @@ The whole idea behind BT's is that everything is customizable and therefore we c
 * **Probabilistic** A random task is selected from any relevant child nodes.
 * **One-Off** A random task is selected but will never be reselected.
 
-However, we can quickly notice a key problem here, what if the priority of a task isn't fixed? For example, Task 1 has priority over Task 2 but under certain circumstances we want Task 2 to take priority. To resolve this problem we use Behavior Impulses which is a free-floating trigger which is merely a reference to another behaviour. The key here is to separate out the condition that affects both tasks desirability into an impulse, therefore, redirecting the current behaviour to a different section of the tree.
+However, we can quickly notice a key problem here, what if the priority of a task isn't fixed? For example, Task 1 has priority over Task 2 but under certain circumstances we want Task 2 to take priority. To resolve this problem we use Behavior Impulses which is a free-floating trigger which acts as a reference to another behaviour. The key here is to separate out the condition that affects both tasks desirability into an impulse, therefore, redirecting the current behavior to a different section of the tree.
 
 ## History
 
