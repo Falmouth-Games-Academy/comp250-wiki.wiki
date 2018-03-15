@@ -28,7 +28,7 @@ They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 
 Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
-it is no longer desirable to converge the population to the best solution, since convergence will hinder adaptation of the population in dynamic environments.
+It is no longer desirable to converge the population to the best solution, since convergence will hinder adaptation of the population in dynamic environments.
 
 
 ***
