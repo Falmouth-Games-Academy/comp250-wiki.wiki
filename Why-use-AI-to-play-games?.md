@@ -2,7 +2,7 @@ Short for Artificial Intelligence, AI in video games is used for interactivity a
 
 Another reason is to provide a challenge to the player. When used to create a challenge, the implementation of the AI is very important. Consider, A [[Minimax]] algorithm that controls a bot in a game of noughts and crosses. Players that face this AI will always either lose or draw. That in this kind of game a [[Minimax]] algorithm will always play the perfect game. This is no fun, it is not a challenge, it is futile. Instead, consider the same AI algorithm but once every so often it will make an imperfect move. Now the player may win occasionally making the game possible but still a challenge. 
 
-Similar to game physics, game AI is a source of behaviour actions within a game. It operates as the interface between the desired behaviour and the technical implementation defining a _design space_ of opportunities and constraints for a representation of a behaviour. [1]
+Similar to game physics, game AI is a source of behaviour actions within a game. It operates as the interface between the desired behaviour and the technical implementation defining a _design space_ of opportunities and constraints for a representation of a behaviour. [1] How a designer defines the intentional behaviour strongly influences the game.
 
 ***
 
