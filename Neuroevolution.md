@@ -1,6 +1,6 @@
 ## Artificial neural networks
 
-An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Each node can learn by adjusting it's _weight_ as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. These weights and connections form what is referred to as a _topology_.
+An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Each node can learn by adjusting it's _weight_ as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. These weights and connections form what is referred to as a _topology_. Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
 ***
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?)
@@ -41,7 +41,7 @@ Finally, by dividing the population into _species_, new innovations can be prote
 
 ### Application to games
 
-While the simple network start state (which will only expand the search space when beneficial) suits complex tasks such as video games, NEAT will swap in a new population per generation once the whole old population has been tested. As this sudden behaviour change would appear unnatural to a player, a method called _real time_ NEAT (rtNEAT) has been developed which instead will replace one of the individuals with the worst _adjusted fitness_ (i.e. not a newly created topology agent), and that has played for more than a set minimum amount of time (giving it a chance to execute substantial behaviour), every few game ticks, and replace it with a child of parents chosen from among the best. [3]
+While the simple network start state (which will only expand the search space when beneficial) suits complex tasks such as video games, NEAT will swap in a new population per generation once the whole old population has been tested. As this sudden behaviour change would appear unnatural to a player, a method called _real time_ NEAT (rtNEAT) has been developed which instead will replace one of the individuals with the worst _adjusted fitness_ (i.e. not a newly created topology agent), and that has played for more than a set minimum amount of time (giving it a chance to execute substantial behaviour), every few game ticks, and replace it with a child of parents chosen from among the best. [3] This allows players to interact with agents as they evolve over a gradual population giving a more interactive experience.
 
 `CPPN`
 
@@ -52,7 +52,7 @@ To recognise a
 Hypercube-based NEAT (HyperNEAT) is an extension of NEAT
 [7] [9]
 
-Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
+
 
 It is no longer desirable to converge the population to the best solution, since convergence will hinder adaptation of the population in dynamic environments.
 
