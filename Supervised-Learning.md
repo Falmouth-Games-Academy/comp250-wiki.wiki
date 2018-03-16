@@ -13,7 +13,7 @@ Supervised learning involves taking a set of data and linking them to a certain 
 
 ### Generalisation
 
-Generalisation is the idea that rather than creating an AI agent that merely uses input and output pairs to learn unseen pairs of data, supervised learning should create an agent that has a function to predict and/or approximate the relationship between new unseen pairs of data[1]. Generalisation would allow the agent to make informed decisions based on it's past experiences with the situation it is involved with. That is to say it could receive a completely new set of data it's never seen for the given output, and will be able to decide the best output for that data.
+Generalisation is the idea that rather than creating an AI agent that merely uses input and output pairs to learn unseen pairs of data, supervised learning should create an agent that has a function to predict and/or approximate the relationship between new unseen pairs of data[1]. Generalisation would allow the agent to make informed decisions based on it's past experiences with the situation it is involved with. That is to say it could receive a completely new set of data it's never seen for the given output, and will be able to decide the best output for that data based on it's learnt patterns [3].
 
 ## Supervised Learning in Computer Game AI
 
@@ -30,7 +30,9 @@ _**Note:**_
 Although we won't be going into immense detail on the inner workings of ANNs (the [[Neuroevolution]] page does that) we will be going into detail on how ANNs use supervised learning. 
 ***
 
-Artificial Neural Networks (ANNs) are a very exciting area of development for supervised learning and Artificial Intelligence in general. They have many 'real-world' applications such as drones [5], robotics, mobile and IoT (Internet of Things) devices [6]. However, a major problem that stops ANNs from being used is the immense amount of computation that needs to take place [6].
+Artificial Neural Networks (ANNs) are a very exciting area of development for supervised learning and Artificial Intelligence in general. They have many 'real-world' applications such as drones [5], robotics, mobile and IoT (Internet of Things) devices [6]. ANNs have some major advantages when compared to other supervised learning approaches in areas that involve a large amount of input data, such as pattern recognition, speech and audio recognition and image recognition [1]. 
+
+## Support Vector Machines
 
 
 
