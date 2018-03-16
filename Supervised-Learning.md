@@ -14,6 +14,7 @@ Supervised learning involves taking a set of data and linking them to a certain 
 ### Generalisation
 
 Generalisation is the idea that rather than creating an AI agent that merely uses input and output pairs to learn unseen pairs of data, supervised learning should create an agent that has a function to predict and/or approximate the relationship between new unseen pairs of data[1]. Generalisation would allow the agent to make informed decisions based on it's past experiences with the situation it is involved with. That is to say it could receive a completely new set of data it's never seen for the given output, and will be able to decide the best output for that data based on it's learnt patterns [3].
+***
 
 ## Supervised Learning in Computer Game AI
 
@@ -22,6 +23,7 @@ Supervised learning can create a very 'life-like' AI agent in games. That is to 
  _**`(Health, PlayerHealth, myDamage, PlayerDamage) ---> (Behaviour (Shoot, Flee))`**_
 
 This would allow the agent to take into account the players health, it's own current health and the damage per attack of both, and then allow the agent to decide it's future course of action based on it's past experience of both choices.
+***
 
 ## Artificial Neural Networks (ANNs) and [[Neuroevolution]]
 
