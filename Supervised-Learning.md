@@ -1,7 +1,7 @@
 # Supervised Learning
 
-Supervised learning is the "> _algorithmic process of approximating the underlying_
-> _function between labelled data and their corresponding attributes or features_" [1].
+Supervised learning is the "_algorithmic process of approximating the underlying_
+ _function between labelled data and their corresponding attributes or features_" [1].
 A common example of supervised learning is the use of fruit or other multiple kinds of labelled data, where the machine is given the features or attributes of an object. The machine then 'learns' to classify the two different fruit by seeing a number of fruit with their attributes and corresponding names. It should then, in theory, be able to see unknown fruit and be able to categorise it's name based on its attributes as either of the two learnt fruit [1].
 
 ## Supervised Learning in Computer Game AI
