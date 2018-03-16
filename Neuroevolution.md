@@ -18,6 +18,8 @@ To find the best combination of genetic building blocks, evolutionary algorithm
 2. converged populations cannot adapt well to changes in the task environment.[2]
 
 
+
+
 They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 
 `Conventional Neuro-evolution (CNE)`
@@ -25,7 +27,14 @@ They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 `CMA-ES`
 
 `Neat [6]`
-In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity. By dividing the population into _species_, new innovations can be protected from the evolution of other population portions in a now diverse topology. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations. [6] [7] [8]
+In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity through mutation. In NEAT this mutation either adds a connection between two previously unconnected nodes, or adds a new node along an existing single connection.
+
+***
+![img]()
+[3]
+***
+
+Finally, by dividing the population into _species_, new innovations can be protected from the evolution of other population portions in a now diverse topology. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations. [3] [6] [7] [8]
 
 `CPPN`
 
