@@ -11,10 +11,10 @@ Generative Adversarial Nets and Variational Auto-Encoders have made good progres
 
 The main difference between PCG using machine learning and PCG that is search based (RESEARCH), is that the content is generated directly such as via sampling, from models that have been trained on game content. There are some search based PCG that have had their evaluation functions trained on game content such as Shaker et al where they looked at a data-driven approach to take patterns from existing games and then adopted by an algorithm or designer to then be applied to a new game.[2] or Liapis et al(RESEARCH) the actual content is actually generated based on the search.[1]
 
-N-Gram Models
+*N-Gram Models*
 The use of the n-gram model can be used for content that has many game levels. The way the n-gram model works is that you build conditional probability tables from strings and from the tables you take a sample when constructing new strings which are incredibly fast.[1]
 
-Dahlskog et al used an n-gram model to analyse the levels of Super Mario Bros (Nintendo, 1985) and based on the information that the n-gram model took from the levels it could then build new levels based on this data. N-gram models are fundamentally one dimensional, the levels needed to be converted into strings so that the n-grams can be applied. The way this was done is by diving the level up into vertical “slices” where most of the slices overlap multiple times in a level. This can really only work if the level has a high level of redundancy which most games do. The models were trained using varying levels of n and while n = 0 basically created a level of random structures while n = 1 created levels that could be played but not very well n = 2 and n = 3 created levels that were well shaped and could be completed. Insert fig 4.10 here.[1]
+Dahlskog et al [4] used an n-gram model to analyse the levels of Super Mario Bros (Nintendo, 1985) and based on the information that the n-gram model took from the levels it could then build new levels based on this data. N-gram models are fundamentally one dimensional, the levels needed to be converted into strings so that the n-grams can be applied. The way this was done is by diving the level up into vertical “slices” where most of the slices overlap multiple times in a level. This can really only work if the level has a high level of redundancy which most games do. The models were trained using varying levels of n and while n = 0 basically created a level of random structures while n = 1 created levels that could be played but not very well n = 2 and n = 3 created levels that were well shaped and could be completed. Insert fig 4.10 here.[1]
 
 These models were then extended with the use of Monte Carlo tree search by Summerville et al. Instead of just using the learned conditional probabilities, they used the probabilities during rollouts which are generations of whole levels, they were then given an objective and scored on how well that objective was carried out by a designer. This meant that they could make the levels more or less difficult if they wanted. Through the use of Monte Carlo tree search the designer would have more control over how the level could be set out. Other than just editing the input corpus. This method could be seen as a mix between search-based method and machine learning.[1]
 
@@ -28,4 +28,6 @@ Neural network architectures are highly useful in learning-based PCG. Hoover et 
 with music metaphors through functional scaffolding. In First Computational Creativity and
 Games Workshop, ICCC, 2015.
 
-[4]
+[4]Steve Dahlskog, Julian Togelius, and Mark J. Nelson. Linear levels through n-grams. In Proceedings
+of the 18th International Academic MindTrek Conference: Media Business, Management,
+Content & Services, pages 200–206. ACM, 2014.
