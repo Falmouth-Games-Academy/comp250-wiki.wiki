@@ -4,8 +4,8 @@ An artificial neural network (ANN) attempts to simulate a biological neural netw
 
 ***
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?)
-***
 [image source: digital trends website](https://www.digitaltrends.com/cool-tech/what-is-an-artificial-neural-network/)
+***
 
 ## Evolving ANNs
 
@@ -41,7 +41,7 @@ Finally, by dividing the population into _species_, new innovations can be prote
 
 ### Application to games
 
-While the simple network start state (which will only expand the search space when beneficial) suits complex tasks such as video games, NEAT will swap in a new population per generation once the whole old population has been tested. As this sudden behaviour change would appear unnatural to a player, a method called _real time_ NEAT (rtNEAT) has been developed which instead will replace one of the individuals with the worst adjusted (i.e. not a newly created topology agent) fitness, and that has played for more than a set minimum amount of time (giving it a chance to execute substantial behaviour), every few game ticks, and replace it with a child of parents chosen from among the best. [3]
+While the simple network start state (which will only expand the search space when beneficial) suits complex tasks such as video games, NEAT will swap in a new population per generation once the whole old population has been tested. As this sudden behaviour change would appear unnatural to a player, a method called _real time_ NEAT (rtNEAT) has been developed which instead will replace one of the individuals with the worst _adjusted fitness_ (i.e. not a newly created topology agent), and that has played for more than a set minimum amount of time (giving it a chance to execute substantial behaviour), every few game ticks, and replace it with a child of parents chosen from among the best. [3]
 
 `CPPN`
 
