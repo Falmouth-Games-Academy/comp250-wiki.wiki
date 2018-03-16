@@ -4,6 +4,11 @@ _" Supervised learning is the algorithmic process of approximating the underlyin
 
 Supervised learning involves taking a set of data and linking them to a certain object or attribute, then observing the outcome and adjusting there method based on the result. A method evident in all living organisms when interacting with their environment [4]. It is critical, therefore, that supervised learning requires a set of labelled training examples. A common example of these training examples is the use of fruit or other multiple kinds of labelled data, where the machine is given the features or attributes of an object. The machine then 'learns' to classify the two different fruit by seeing a number of fruit with their attributes and corresponding names. It should then, in theory, be able to see unknown fruit and be able to categorise it's name based on its attributes as either of the two learnt fruit [1].
 
+***
+![img](https://lucidworks.com/wp-content/uploads/2016/08/PastedGraphic-13.png?)
+[image source: Lucid Works website](https://lucidworks.com/2016/08/22/17382/)
+***
+
 ### Generalisation
 
 Generalisation is the idea that rather than creating an AI agent that merely uses input and output pairs to learn unseen pairs of data, supervised learning should create an agent that has a function to predict and/or approximate the relationship between new unseen pairs of data[1]. Generalisation would allow the agent to make informed decisions based on it's past experiences with the situation it is involved with. That is to say it could receive a completely new set of data it's never seen for the given output, and will be able to decide the best output for that data.
