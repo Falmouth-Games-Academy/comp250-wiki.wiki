@@ -30,7 +30,7 @@ They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity through mutation. In NEAT this mutation either adds a connection between two previously unconnected nodes, or adds a new node along an existing single connection.
 
 ***
-![img]()
+![img](https://github.com/Stompyy/ResearchJournalImages/blob/master/NEATMutation.png?raw=true)
 [3]
 ***
 
