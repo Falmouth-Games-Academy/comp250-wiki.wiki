@@ -36,6 +36,3 @@ AI in broad terms is a sub-field of computing that focuses on making computers p
 
 ## The Future of Artificial Intelligence in Games
 * [[The future of PCG in Games]]
-
-## Ways of Using AI in Games
-* [[Game Design and AI Design Considerations]]
