@@ -46,7 +46,8 @@ Binary classification is a method of classifying a set of data in to two separat
 
 ### Linear Classifiers
 ![img](https://www.researchgate.net/profile/Shruti_Upadhyaya2/publication/269987578/figure/fig1/AS:295033187127296@1447352801170/Optimal-Separating-Hyperplane-Hard-Margin-linear-SVM.png?)
-[Image SOurce: Researchgate Website](https://www.researchgate.net/figure/Optimal-Separating-Hyperplane-Hard-Margin-linear-SVM_fig1_269987578)
+
+[Image Source: Researchgate Website](https://www.researchgate.net/figure/Optimal-Separating-Hyperplane-Hard-Margin-linear-SVM_fig1_269987578)
 
 
 
