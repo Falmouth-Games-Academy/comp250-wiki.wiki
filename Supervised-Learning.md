@@ -32,7 +32,7 @@ Although we won't be going into immense detail on the inner workings of ANNs (th
 
 Artificial Neural Networks (ANNs) are a very exciting area of development for supervised learning and Artificial Intelligence in general. They have many 'real-world' applications such as drones [5], robotics, mobile and IoT (Internet of Things) devices [6]. ANNs have some major advantages when compared to other supervised learning approaches in areas that involve a large amount of input data, such as pattern recognition, speech and audio recognition and image recognition [1]. 
 
-## Support Vector Machines
+## Support Vector Machines (SVNs)
 
 Support Vector machines are another very common form of supervised learning. They are a **Binary Linear Classifier** which means they combine the methods of classification of both Binary and linear classification.
 
@@ -52,6 +52,8 @@ Binary classification is a method of classifying a set of data in to two separat
 
 Linear Classifiers use a linear combination of attributes in order to make a classification decision in order to sort different objects into categories. There are often many different kinds linear classifiers for any given pair of objects, however, the best linear classifier is the one with the greatest difference between each set of data [7]. The above image shows a few of the linear classifiers between the sets of data in blue. All of these are correct, however, the red line shows the linear classifier with the greatest distance between data, and is therefore the most correct linear classifier.
 ***
+
+Similarly to ANNs, SVNs create a hyperlane that divides the input space [1]. This acts much like the line in the above diagrams, splitting the input types.
 
 
 
