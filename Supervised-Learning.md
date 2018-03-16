@@ -49,7 +49,7 @@ Binary classification is a method of classifying a set of data in to two separat
 
 [Image Source: Researchgate Website](https://www.researchgate.net/figure/Optimal-Separating-Hyperplane-Hard-Margin-linear-SVM_fig1_269987578)
 
-Linear Classifiers use a linear combination of attributes in order to make a classification decision in order to sort different objects into categories. There are often many different kinds linear classifiers for any given pair of objects, however, the best linear classifier is the one with the greatest difference between each set of data. The above image shows a few of the linear classifiers between the sets of data in blue. All of these are correct, however, the red line shows the linear classifier with the greatest distance between data, and is therefore the most correct linear classifier.
+Linear Classifiers use a linear combination of attributes in order to make a classification decision in order to sort different objects into categories. There are often many different kinds linear classifiers for any given pair of objects, however, the best linear classifier is the one with the greatest difference between each set of data [7]. The above image shows a few of the linear classifiers between the sets of data in blue. All of these are correct, however, the red line shows the linear classifier with the greatest distance between data, and is therefore the most correct linear classifier.
 
 
 
