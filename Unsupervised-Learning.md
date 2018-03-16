@@ -8,7 +8,7 @@ Clustering is a way of unsupervised learning. It explores data to find hidden pa
 K-Means clustering is the most popular method of clustering, it uses a vector quantization method which has a good balance between simplicity & effectiveness. It splits the data down into k clusters based on the distance to the centre of a cluster. 
 Unfortunately, there are a few drawbacks. First, it means it is only applicable to use this method with data objects, second you must define k yourself, it won't calculate it for you, third it only works with hyper-spherical cluster and last numbers too small or large will affect the outcome. 
 
-## From Paper
+## Referenced From Paper Artificial Intelligence and Games
 Given k
 1. Randomly partition the data points into k nonempty clusters.
 2. Compute the position of the centroids of the clusters of the current partitioning.
@@ -22,7 +22,10 @@ Hierarchical clustering is when a cluster tree is built using a multilevel hiera
 ## Frequent Pattern Mining 
 This is a set of techniques that attempt to derive frequent patterns and structure in data. 
 
-http://gameaibook.org/book.pdf
+http://gameaibook.org/book.pdf - Artificial Intelligence and Games
+
+
+
 https://www.mathworks.com/discovery/unsupervised-learning.html
 
 * [[Home]]
