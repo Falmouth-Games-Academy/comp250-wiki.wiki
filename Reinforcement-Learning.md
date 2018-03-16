@@ -9,8 +9,7 @@ Reinforcement learning IS a machine learning strategy and its outcomes may seem 
 Agents have a directive, a goal. This allows them to perceive what is a successful response and what is not. Actions that produce a response that is deemed positive should be remembered so that they can be performed again. Some implementations of reinforcement learning quantify the actions based on their optimisation. Optimal based reinforcement learning mimics the way some organisms behave by trying to fulfil their directives in the least resource intensive manner.
 
 # Limitations
-In games, I see the use of reinforcement learning somewhat limited. 
-
+The behaviour of the agents created by RL is unpredictable. This limits RL as a tool to use in games. Game AI tends to be more structured so as to give the player set difficulty levels.
 
 
 
@@ -23,3 +22,5 @@ Press, 1998.
 [2] Yannakakis, G.N. and Togelius, J., 2017. Artificial Intelligence and Games. Springer
 
 [3]F. L. Lewis and D. Vrabie, "Reinforcement learning and adaptive dynamic programming for feedback control," in IEEE Circuits and Systems Magazine, vol. 9, no. 3, pp. 32-50, Third Quarter 2009.
+
+[4] Szita, István. "Reinforcement learning in games." Reinforcement Learning. Springer, Berlin, Heidelberg, 2012. 539-577.
