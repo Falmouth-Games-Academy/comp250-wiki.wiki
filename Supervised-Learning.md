@@ -7,7 +7,7 @@ Supervised learning involves taking a set of data and linking them to a certain 
 
 ***
 ![img](https://lucidworks.com/wp-content/uploads/2016/08/PastedGraphic-13.png?)
-[image source: Lucid Works website](https://lucidworks.com/2016/08/22/17382/)
+[Image source: Lucid Works website](https://lucidworks.com/2016/08/22/17382/)
 ***
 
 
@@ -37,10 +37,11 @@ Artificial Neural Networks (ANNs) are a very exciting area of development for su
 Support Vector machines are another very common form of supervised learning. They are a **Binary Linear Classifier** which means they combine the methods of classification of both Binary and linear classification.
 
 ### Binary Classification
-***
+
 ![img](http://malxo.com/wp-content/uploads/2017/08/Classifier.png?)
-[image source: malxo Website] (http://malxo.com/machine-learning-101/)
-***
+
+[Image source: malxo Website] (http://malxo.com/machine-learning-101/)
+
 Binary classification is a method of classifying a set of data in to two separate groups based on their attributes. An example of this would be splitting circles and crosses into two different sets by tracing a line down the middle like the above image. This is a form of binary classification. However, one downfall of binary classification is that it can only really be used to successfully categorise two different attributes.
 
 
