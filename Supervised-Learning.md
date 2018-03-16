@@ -7,7 +7,7 @@ Supervised learning involves taking a set of data and linking them to a certain 
 
 ### Generalisation
 
-Generalisation is the idea that rather than creating an AI agent that merely uses input and output pairs to learn unseen pairs of data, supervised learning should create an agent that has a function to predict and/or approximate the relationship between new unseen pairs of data[1]. 
+Generalisation is the idea that rather than creating an AI agent that merely uses input and output pairs to learn unseen pairs of data, supervised learning should create an agent that has a function to predict and/or approximate the relationship between new unseen pairs of data[1]. Generalisation would allow the agent to make informed decisions based on it's past experiences with the situation it is involved with. That is to say it could receive a completely new set of data it's never seen for the given output, and will be able to decide the best output for that data.
 
 ## Supervised Learning in Computer Game AI
 
@@ -16,6 +16,10 @@ Supervised learning can create a very 'life-like' AI agent in games. That is to 
  _**(Health, PlayerHealth, myDamage, PlayerDamage) --- (Behaviour (Shoot, Flee))**_
 
 This would allow the agent to take into account the players health, it's own current health and the damage per attack of both, and then allow the agent to decide it's future course of action based on it's past experience of both choices.
+
+## Artificial Neural Networks (ANNs)
+
+Artificial Neural Networks (ANNs) are a very exciting area of development for supervised learning and Artificial Intelligence in general. They have many 'real-world' applications such as drones [5], robotics, mobile and IoT (Internet of Things) devices [6]. However, a major problem that stops ANNs from being used is the immense amount of computation that needs to take place [6]. 
 
 
 
@@ -34,3 +38,7 @@ This would allow the agent to take into account the players health, it's own cur
 [3] Christopher, M.B., 2016. PATTERN RECOGNITION AND MACHINE LEARNING. Springer-Verlag New York.
 
 [4]F. L. Lewis and D. Vrabie, "Reinforcement learning and adaptive dynamic programming for feedback control," in IEEE Circuits and Systems Magazine, vol. 9, no. 3, pp. 32-50, Third Quarter 2009.
+
+[5] A. A. Zhilenkov and I. R. Epifantsev, "The use of convolution artificial neural networks for drones autonomous trajectory planning," 2018 IEEE Conference of Russian Young Researchers in Electrical and Electronic Engineering (EIConRus), Moscow and St. Petersburg, Russia, 2018, pp. 1044-1047.
+
+[6] Liu, T., Jiang, L., Jin, Y., Quan, G. and Wen, W., 2018, January. PT-spike: A precise-time-dependent single spike neuromorphic architecture with efficient supervised learning. In Design Automation Conference (ASP-DAC), 2018 23rd Asia and South Pacific (pp. 568-573). IEEE.
