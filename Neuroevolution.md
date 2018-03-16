@@ -1,22 +1,28 @@
 ## Artificial neural networks
 
-An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Each node can learn by adjusting it's _weight_ as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. These weights and connections form what is referred to as a _topology_. Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
+An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Each node is connected to others by a connection with a value or _weight_. Two strongly linked nodes are said to have a high weight. These weights and connections form what is referred to as a _topology_.
 
 ***
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?)
 [image source: digital trends website](https://www.digitaltrends.com/cool-tech/what-is-an-artificial-neural-network/)
 ***
 
-## Evolving ANNs
+## Topology and weight evolving ANNs (TWEANNs)
 
-To improve an ANN's efficiency we look to evolve the weights of the topology as the simulation progresses. 
+To improve an ANN's efficiency we look to evolve the weights of the topology as the simulation progresses. Evolutionary algorithms are not to confused with learning algorithms such as back-propagation [10], instead providing an interesting alternative, or complement. They are a class of population-based, stochastic (having a random probability distribution) search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1]. 
 
-Evolutionary algorithms are not to confused with learning algorithms such as back-propagation [10], instead providing an interesting alternative, or complement. They are a class of population-based, stochastic (having a random probability distribution) search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1].
+Neuroevolution specifically does not program an ANN to learn, it focuses on the architecture of the ANN, evolving the weights and connections, and sometimes even adding new neuron, or _agent_ into the topology. Each node can learn by adjusting it's weight as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
-To find the best combination of genetic building blocks, evolutionary algorithms continually select and breed the best individuals in the population. Through this process, populations normally lose diversity and eventually converge around a single _type_ of individual. Such convergence is undesirable for two reasons: 
+Evolutionary algorithms work by continually selecting and breeding the best individuals in an node subset, or _population_.  Although through this process, populations can lose diversity and eventually converge around a single _type_ of individual. However, such convergence is undesirable for two reasons: 
 
-1. populations often converge on suboptimal peaks
-2. converged populations cannot adapt well to changes in the task environment.[2]
+1. populations can often converge on sub optimal peaks
+2. once converged, even if on an optimal solution, populations cannot adapt well to a dynamic fast-changing environment [2]
+
+Eventually, by cooperating with neurons from other populations in _cooperative coevolution_ fully working networks are formed. Combining these is known as a _crossover_.
+
+There are tested and emerging methods to protect against convergence and encourage new behaviour testing 
+
+
 
 
 
@@ -43,18 +49,19 @@ Finally, by dividing the population into _species_, new innovations can be prote
 
 While the simple network start state (which will only expand the search space when beneficial) suits complex tasks such as video games, NEAT will swap in a new population per generation once the whole old population has been tested. As this sudden behaviour change would appear unnatural to a player, a method called _real time_ NEAT (rtNEAT) has been developed which instead will replace one of the individuals with the worst _adjusted fitness_ (i.e. not a newly created topology agent), and that has played for more than a set minimum amount of time (giving it a chance to execute substantial behaviour), every few game ticks, and replace it with a child of parents chosen from among the best. [3] This allows players to interact with agents as they evolve over a gradual population giving a more interactive experience.
 
-`CPPN`
+### HyperNEAT
 
-`HyperNEAT`
-Instead of storing local relationships in topological geometry, for instance as found in a chess board, NEAT rediscovers these multiple times. To learn the geometric regularities as a pattern of connectivity across the entire neural structure an indirect relationship representation can be encoded that just describes the pattern of values in the solution space, rather than the connection weights of the ANN itself.
+NEAT, while one of the most popular algorithms in neuroevolution, has difficulty in scaling well as it _directly encodes_ every connection in the ANN as a single gene in the genome. ANNs with trillions of connections require trillions of genes to describe them. Compositional pattern-producing networks (CPPNs) have subsequently been developed to _indirectly encode_ connectivity patterns of regularities and symmetries into a much smaller set of genes. The result is called hypercube-based NEAT (hyperNEAT).
 
-To recognise a 
-Hypercube-based NEAT (HyperNEAT) is an extension of NEAT
-[7] [9]
+Instead of storing local relationships in topological geometry, for instance as found in a checkers board where NEAT rediscovers these multiple times. To learn the geometric regularities as a pattern of connectivity across the entire neural structure an indirect relationship representation can be encoded that just describes the pattern of values in the solution space, rather than the connection weights of the ANN itself. [7] [9]
 
 
 
-It is no longer desirable to converge the population to the best solution, since convergence will hinder adaptation of the population in dynamic environments.
+
+
+
+
+
 
 
 ***
