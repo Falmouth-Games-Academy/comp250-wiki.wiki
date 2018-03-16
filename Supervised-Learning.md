@@ -34,7 +34,9 @@ Artificial Neural Networks (ANNs) are a very exciting area of development for su
 
 ## Support Vector Machines
 
+Support Vector machines are another very common form of supervised learning. They are a **Binary Linear Classifier** which means they combine the methods of classification of both Binary and linear classification.
 
+### Binary Classification
 
 
 
@@ -55,3 +57,5 @@ Artificial Neural Networks (ANNs) are a very exciting area of development for su
 [5] A. A. Zhilenkov and I. R. Epifantsev, "The use of convolution artificial neural networks for drones autonomous trajectory planning," 2018 IEEE Conference of Russian Young Researchers in Electrical and Electronic Engineering (EIConRus), Moscow and St. Petersburg, Russia, 2018, pp. 1044-1047.
 
 [6] Liu, T., Jiang, L., Jin, Y., Quan, G. and Wen, W., 2018, January. PT-spike: A precise-time-dependent single spike neuromorphic architecture with efficient supervised learning. In Design Automation Conference (ASP-DAC), 2018 23rd Asia and South Pacific (pp. 568-573). IEEE.
+
+[7] Smola, A and Vishwanathan, S.V.N., 2008, ["INTRODUCTION TO MACHINE LEARNING"] (http://alex.smola.org/drafts/thebook.pdf),  University Press, Cambridge
