@@ -40,9 +40,13 @@ Support Vector machines are another very common form of supervised learning. The
 
 ![img](http://malxo.com/wp-content/uploads/2017/08/Classifier.png?)
 
-[Image source: malxo Website](http://malxo.com/machine-learning-101/)
+[Image source: Malxo Website](http://malxo.com/machine-learning-101/)
 
 Binary classification is a method of classifying a set of data in to two separate groups based on their attributes. An example of this would be splitting circles and crosses into two different sets by tracing a line down the middle like the above image. This is a form of binary classification. However, one downfall of binary classification is that it can only really be used to successfully categorise two different attributes.
+
+### Linear Classifiers
+![img](https://www.researchgate.net/profile/Shruti_Upadhyaya2/publication/269987578/figure/fig1/AS:295033187127296@1447352801170/Optimal-Separating-Hyperplane-Hard-Margin-linear-SVM.png?)
+[Image SOurce: Researchgate Website](https://www.researchgate.net/figure/Optimal-Separating-Hyperplane-Hard-Margin-linear-SVM_fig1_269987578)
 
 
 
