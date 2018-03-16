@@ -13,7 +13,7 @@ Generalisation is the idea that rather than creating an AI agent that merely use
 
 Supervised learning can create a very 'life-like' AI agent in games. That is to say that they will exhibit far fewer 'odd' or unnatural behaviours than agents who have learnt in different ways. This is because they often learn from data created by human players as they play the game [2]. This may appear as life-like behaviour to the designer of the program. Some authors argue that true life-like AI agents should not have designer inputs, instead should learn from stimuli provided by the environment when acted upon by the agent[4]. An example of an input-output pair for an FPS game would be:
 
- (Health, PlayerHealth, myDamage, PlayerDamage) --- (Behaviour (Shoot, Flee
+ _**(Health, PlayerHealth, myDamage, PlayerDamage) --- (Behaviour (Shoot, Flee))**_
 
 This would allow the agent to take into account the players health, it's own current health and the damage per attack of both, and then allow the agent to decide it's future course of action based on it's past experience of both choices.
 
