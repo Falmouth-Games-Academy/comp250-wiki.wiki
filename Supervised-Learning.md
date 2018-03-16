@@ -19,7 +19,7 @@ This would allow the agent to take into account the players health, it's own cur
 ## Artificial Neural Networks (ANNs)
 * [[Neuroevolution]]
 
-Although the wiki page for Nueroevolution has been linked ahead for further reading, there is a very strong crossover, so we shall go into detail here. Artificial Neural Networks (ANNs) are a very exciting area of development for supervised learning and Artificial Intelligence in general. They have many 'real-world' applications such as drones [5], robotics, mobile and IoT (Internet of Things) devices [6]. However, a major problem that stops ANNs from being used is the immense amount of computation that needs to take place [6]. 
+Although the wiki page for Neuroevolution has been linked ahead for further reading, there is a very strong crossover, so we shall go into detail here. Artificial Neural Networks (ANNs) are a very exciting area of development for supervised learning and Artificial Intelligence in general. They have many 'real-world' applications such as drones [5], robotics, mobile and IoT (Internet of Things) devices [6]. However, a major problem that stops ANNs from being used is the immense amount of computation that needs to take place [6]. 
 
 
 
