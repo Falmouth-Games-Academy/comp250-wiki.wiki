@@ -5,6 +5,7 @@ An artificial neural network (ANN) attempts to simulate a biological neural netw
 ***
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?)
 ***
+[image source: digital trends website](https://www.digitaltrends.com/cool-tech/what-is-an-artificial-neural-network/)
 
 ## Evolving ANNs
 
@@ -26,7 +27,7 @@ They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 
 `CMA-ES`
 
-`Neat [6]`
+### Neat
 In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity through mutation. In NEAT this mutation either adds a connection between two previously unconnected nodes, or adds a new node along an existing single connection.
 
 ***
@@ -34,7 +35,13 @@ In addition to evolving weights of connections, NeuroEvolution of Augmenting Top
 [3]
 ***
 
-Finally, by dividing the population into _species_, new innovations can be protected from the evolution of other population portions in a now diverse topology. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations. [3] [6] [7] [8]
+The weights of newly created connections when adding a node are given the default value of one on the section towards the start, and the original weight on the section towards the end. This way, old encoded behaviours are not destroyed, and can now be elaborated upon. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations. 
+
+Finally, by dividing the population into _species_, new innovations can be protected from the evolution of other population niches until they have had time to optimise and reach their potential. [3] [6] [7] [8]
+
+### Application to games
+
+While the simple network start state (which will only expand the search space when beneficial) suits complex tasks such as video games, NEAT will swap in a new population per generation once the whole old population has been tested. As this sudden behaviour change would appear unnatural to a player, a method called _real time_ NEAT (rtNEAT) has been developed which instead will replace one of the individuals with the worst adjusted (i.e. not a newly created topology agent) fitness, and that has played for more than a set minimum amount of time (giving it a chance to execute substantial behaviour), every few game ticks, and replace it with a child of parents chosen from among the best. [3]
 
 `CPPN`
 
@@ -69,5 +76,7 @@ It is no longer desirable to converge the population to the best solution, since
 [8] Stanley, Kenneth O., and Risto Miikkulainen. ["Competitive coevolution through evolutionary complexification."](https://www.jair.org/media/1338/live-1338-2278-jair.pdf) (2004): 63-100.
 
 [9] D'Ambrosio, David B., and Kenneth O. Stanley. ["A novel generative encoding for exploiting neural network sensor and output geometry."](http://eplex.cs.ucf.edu/papers/dambrosio_gecco07.pdf) Proceedings of the 9th annual conference on Genetic and evolutionary computation. ACM, 2007.
+
+
 
 * [[Home]]
