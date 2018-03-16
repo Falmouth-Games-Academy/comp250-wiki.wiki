@@ -25,7 +25,7 @@ This would allow the agent to take into account the players health, it's own cur
 
 ## Artificial Neural Networks (ANNs) and [[Neuroevolution]]
 
-_Note:_
+_**Note:**_
 ***
 Although we won't be going into immense detail on the inner workings of ANNs (the [[Neuroevolution]] page does that) we will be going into detail on how ANNs use supervised learning. 
 ***
