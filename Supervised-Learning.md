@@ -5,10 +5,10 @@ _" Supervised learning is the algorithmic process of approximating the underlyin
 Supervised learning involves taking a set of data and linking them to a certain object or attribute, then observing the outcome and adjusting there method based on the result. A method evident in all living organisms when interacting with their environment [4]. It is critical, therefore, that supervised learning requires a set of labelled training examples. A common example of these training examples is the use of fruit or other multiple kinds of labelled data, where the machine is given the features or attributes of an object. The machine then 'learns' to classify the two different fruit by seeing a number of fruit with their attributes and corresponding names. It should then, in theory, be able to see unknown fruit and be able to categorise it's name based on its attributes as either of the two learnt fruit [1].
 
 
-***
+**
 ![img](https://lucidworks.com/wp-content/uploads/2016/08/PastedGraphic-13.png?)
 [Image source: Lucid Works website](https://lucidworks.com/2016/08/22/17382/)
-***
+**
 
 
 ### Generalisation
