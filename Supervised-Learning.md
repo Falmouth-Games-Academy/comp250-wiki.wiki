@@ -54,13 +54,13 @@ Linear Classifiers use a linear combination of attributes in order to make a cla
 ***
 
 Similarly to ANNs, SVNs create a hyperlane that divides the input space [1]. This acts much like the line in the above diagrams, splitting the input types.
+***
 
 
 
 
 
-
-
+***
 ### References
 
 [1] Yannakakis, G.N. and Togelius, J., 2017. Artificial Intelligence and Games. Springer.
