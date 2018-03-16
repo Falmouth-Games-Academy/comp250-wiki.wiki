@@ -13,7 +13,7 @@ Supervised learning involves taking a set of data and linking them to a certain 
 ### Generalisation
 
 Generalisation is the idea that rather than creating an AI agent that merely uses input and output pairs to learn unseen pairs of data, supervised learning should create an agent that has a function to predict and/or approximate the relationship between new unseen pairs of data[1]. Generalisation would allow the agent to make informed decisions based on it's past experiences with the situation it is involved with. That is to say it could receive a completely new set of data it's never seen for the given output, and will be able to decide the best output for that data based on it's learnt patterns [3].
-***
+****
 
 ## Supervised Learning in Computer Game AI
 
