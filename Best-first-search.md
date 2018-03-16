@@ -1,11 +1,11 @@
 ## Definition:
 
-Best-first search is an algorithm that explores a graph searching for one or more goal nodes, determining the best solution/path. The A* search algorithm is an example of best-first search, as is B*. These are often used for path finding in [combinatorial search](https://en.wikipedia.org/wiki/Combinatorial_search) (using these algorithms for solving instances of problems by exploring the large solution space of these instances, e.g. evaluating moves in chess). Neither A* nor B* is a [greedy best-first search](https://en.wikipedia.org/wiki/Greedy_algorithm) as they incorporate the distance from start in addition to estimated distances to the goal.
+Best-first search is an algorithm that explores a graph searching for one or more goal nodes, determining the best solution/path. The A* search algorithm is an example of a best-first search, as is B*. These are often used for pathfinding in [combinatorial search](https://en.wikipedia.org/wiki/Combinatorial_search) (using these algorithms for solving instances of problems by exploring the large solution space of these instances, e.g. evaluating moves in chess). Neither A* nor B* is a [greedy best-first search](https://en.wikipedia.org/wiki/Greedy_algorithm) as they incorporate the distance from the start in addition to estimated distances to the goal.
 
 ### Examples:
 
 ## A* Algorithm
-The A* algorithm is and example of a best first search. It is represented as the navigation of 2D or 3D spaces, and so it is commonly used for pathfinding in games. It can also be used to search game states as well as physical locations, meaning it can be used for planning.
+The A* algorithm is an example of a best first search. It is represented as the navigation of 2D or 3D spaces, and so it is commonly used for pathfinding in games. It can also be used to search game states as well as physical locations, meaning it can be used for planning.
 
 ## B* Algorithm
 B*, related to the A* search algorithm, is a search algorithm that finds the least-cost path from a given initial node to any goal node (out of one or more possible goals).
