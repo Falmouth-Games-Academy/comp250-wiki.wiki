@@ -7,6 +7,8 @@ Best-first search is an algorithm that explores a graph searching for one or mor
 ## A* Algorithm
 The A* algorithm is an example of a best first search. It is represented as the navigation of 2D or 3D spaces, and so it is commonly used for pathfinding in games. It can also be used to search game states as well as physical locations, meaning it can be used for planning.
 
+A previous research journal upon this topic can be found [here.](https://github.com/Stompyy/comp130-journal/blob/master/ResearchJournal.pdf) detailing optimisations and variations.
+
 ## B* Algorithm
 B*, related to the A* search algorithm, is a search algorithm that finds the least-cost path from a given initial node to any goal node (out of one or more possible goals).
 
