@@ -23,9 +23,10 @@ The game just may not suit it. Some games rely upon a reliably predictable agent
 
 ## Single-player games that don't require an internet connection or local multiplayer.
 
-Many games within the late 1990's and early 2000's required AI to immerse the player within their game world. Before online multiplayer was implemented within games there were primarily story-driven single-player games. Bethesda's game series 'The Elder Scrolls' relied heavily on AI rather than other players due to its lack of local multiplayer within the games up until their release of 'The Elder Scrolls Online'. In order for the player to immerse themselves within a single-player game they often have to feel an emotional connection to NPCs such as companions or quest essential NPCs that may assist the player in various quests, most if not all of these require AI to function in such a way. 
+## Single-player games that don't require an internet connection or local multiplayer.
 
-Although not all games that are single-player require AI, many visual novel games don't require any AI within their game because the player merely reads text on their screen and will often choose multiple options following a tree-branch like speech structure.
+Most games from the late 1970's and early 2000's required AI to immerse the player within their game world. Before online multiplayer was implemented within games there were primarily story-driven single-player, or adcade games. Pong 
+
 
 [1] Mateas, Michael. ["Expressive AI: Games and Artificial Intelligence."](http://steel.lcc.gatech.edu/~mateas/publications/MateasDIGRA2003.pdf) DiGRA Conference. 2003.
 
