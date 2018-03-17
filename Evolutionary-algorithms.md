@@ -3,13 +3,20 @@ Evolutionary algorithms are optimized through similar principles as Darwinians e
 ### Fitness
 Each solution is given a fitness value to gauge how good the solution is. The fitness value will be the value applied to the target of the solution. For example, an evolutionary algorithm designed to play a game will often use the score as the fitness value. The ones with the higher score will in turn have the highest fitness value.
 
-### Breeding
+### Reproduction
 Evolutionary algorithms use a “breeding” concept. The solutions with the higher fitness values will be kept while the others will be thrown away (survival of the fittest). From the ones that have been kept new solutions are made using crossover.
 
 ### Crossover
 Two or more solutions called parents produce an offspring by combining elements of themselves. The idea is that two good solutions when combined have a good chance to great an even greater solution. Crossover methods include:
 
-![Crossover](https://i.imgur.com/uhfYi3z.png "Crossover")
+![Crossover](https://i.imgur.com/uhfYi3z.png)
+
+### Generations and Population
+
+Each run through of the process increases the generation by one. The population is how many solutions will be used for each generation. Having a very small population for example five yields no good results yet having thousands will make the process too long. It is usually better to use a smaller population with more generations.
+
+![Generations](https://i.imgur.com/QKxmUqB.gif)
+
 
 image from https://www.tutorialspoint.com/genetic_algorithms/genetic_algorithms_crossover.htm
 ## Applications of Genetic Algorithms
@@ -76,3 +83,4 @@ Control System, Computing and Engineering, Nov 2013, pp. 487–492.
 mario behaviors through interactive evolution,” in 2016 IEEE Conference
 on Computational Intelligence and Games (CIG), Sept 2016, pp. 1–7
 * [7] Moriarty, David E., and Risto Miikkulainen. ["Forming neural networks through efficient and adaptive coevolution."](ftp://www.cs.utexas.edu/pub/neural-nets/papers/moriarty.ec98.pdf) Evolutionary Computation 5.4 (1997): 373-399.
+* [8] [Game AI Book - Subsection 2.4.2](http://gameaibook.org/book.pdf)<br/>
