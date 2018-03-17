@@ -9,9 +9,24 @@ Similar to game physics, game AI is a source of behaviour actions within a game.
 
 ***
 
+## Examples
+
+To better understand the role of AI in games, we can consider cases where AI has been used effectively or perhaps not so.
+
+#### Companion AI
+
+[The last of us](http://www.thelastofus.playstation.com/)
+
+[Alien: isolation](http://www.alienisolation.com/)
+
+[Skyrim](https://elderscrolls.bethesda.net/skyrim/) despite clearly having complex behaviour trees has been criticised for its companion AI, rushing into battle when the player is trying to be stealthy or challenging overly powerful enemies facing near certain death.
+
+***
+
 ## Research
 
 The use of AI in games has prompted many new and novel research questions. Deep learning challenges that once peaked at learning to master checkers [3] or Go [4], now have a large pool of scenarios with goal states and negative states to explore. Complex games such as _Starcraft_ [5] have become the new zenith of possible achievement. It is beneficial in research that these games are computer based with all of their rules and limits already encoded. The challenge becomes how to insert and inform an AI into a game and measure its success rather than painstakingly recreate a complex board game or real life scenario.
+
 ***
 
 ## Why __not__ to use AI to play games?
@@ -24,6 +39,8 @@ The game just may not suit it. Some games rely upon a reliably predictable agent
 ## Single-player games that don't require an internet connection or local multiplayer.
 
 Most games from the late 1970's and early 2000's required AI to immerse the player within their game world. Before online multiplayer was implemented within games there were primarily story-driven single-player, or adcade games. DOOM was played by an estimated 15–20 million people[6], it is also prime example of a game that relied on AI to immerse the player within the game world and to give them an objective throughout the game, fight through hordes of invading demons from Hell. Due to there being no local multiplayer or internet connection the player had to use their fast reaction times to dodge incoming grenades and fire from the enemy AI that would actively seek out the player throughout the level. 
+
+***
 
 [1] Mateas, Michael. ["Expressive AI: Games and Artificial Intelligence."](http://steel.lcc.gatech.edu/~mateas/publications/MateasDIGRA2003.pdf) DiGRA Conference. 2003.
 
