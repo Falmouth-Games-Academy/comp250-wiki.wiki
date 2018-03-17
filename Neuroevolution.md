@@ -1,6 +1,6 @@
 ## Artificial neural networks
 
-An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem-solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Each node is connected to others by a connection with a value or _weight_. Two strongly linked nodes are said to have a high weight. These weights and connections form what is referred to as a _topology_. However, the sheer size of the topology of many ANNs can limit their practical application to 'real-world' fields such as Drones, Robotics, Mobile and IoT (Internet of Things) devices [11].
+An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem-solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Each node is connected to others by a connection with a value or _weight_. These weights and connections form what is referred to as a _topology_. However, the sheer size of the topology of many ANNs can limit their practical application to 'real-world' fields such as Drones, Robotics, Mobile and IoT (Internet of Things) devices [11].
 
 ***
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?)
@@ -9,7 +9,7 @@ An artificial neural network (ANN) attempts to simulate a biological neural netw
 
 ## Topology and weight evolving ANNs (TWEANNs)
 
-To improve an ANN's efficiency we look to evolve the weights of the topology as the simulation progresses. Evolutionary algorithms are not to confused with learning algorithms such as back-propagation [10], instead providing an interesting alternative or complement. They are a class of population-based, stochastic (having a random probability distribution) search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1]. 
+To improve an ANN's efficiency we look to evolve the weights of the topology as the simulation progresses. Evolutionary algorithms are not to be confused with learning algorithms such as back-propagation [10], instead providing an interesting alternative or complement. They are a class of population-based, stochastic (having a random probability distribution) search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1]. 
 
 Neuroevolution specifically does not program an ANN to learn, it focuses on the architecture of the ANN, evolving the weights and connections, and sometimes even adding new neuron, or _agent_ into the topology. Each node can learn by adjusting it's weight as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
@@ -38,6 +38,7 @@ In addition to evolving weights of connections, NeuroEvolution of Augmenting Top
 
 ***
 ![img](https://github.com/Stompyy/ResearchJournalImages/blob/master/NEATMutation.png?raw=true)
+
 NEAT mutation adding a new connection, and adding a new node [3]
 ***
 
@@ -54,11 +55,12 @@ While the simple network start state (which will only expand the search space wh
 
 NEAT, while one of the most popular algorithms in neuroevolution, has difficulty in scaling well as it _directly encodes_ every connection in the ANN as a single gene in the genome. ANNs with trillions of connections require trillions of genes to describe them. Compositional pattern-producing networks (CPPNs) have subsequently been developed to _indirectly encode_ connectivity patterns of regularities and symmetries into a much smaller set of genes. The result is called hypercube-based NEAT (hyperNEAT).
 
-Instead of storing local relationships in topological geometry, for instance as found in a checkers board where NEAT rediscovers these multiple times. To learn the geometric regularities as a pattern of connectivity across the entire neural structure an indirect relationship representation can be encoded that just describes the pattern of values in the solution space, rather than the connection weights of the ANN itself. [7] [9]
+Consider local relationships in topological geometry, for instance as found in a checkers board. NEAT would rediscover these multiple times, whereas HyperNEAT will learn the geometric regularities as a pattern of connectivity across the entire neural structure. An indirect relationship representation can then be encoded that just describes the pattern of values in the solution space, rather than the connection weights of the ANN itself. [7] [9]
 
 ***
 ![img](https://github.com/Stompyy/ResearchJournalImages/blob/master/comp250_geometryGrouping.png?raw=true)
-Blondie24 ANN topology showing subsquares linked by geometry [7]
+
+Blondie24 checkers playing ANN topology showing subsquares linked by geometry [7]
 ***
 
 
@@ -88,7 +90,7 @@ Blondie24 ANN topology showing subsquares linked by geometry [7]
 
 [10] Nolfi, Stefano, and Domenico Parisi. ["Learning to adapt to changing environments in evolving neural networks."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.840.6832&rep=rep1&type=pdf) Adaptive behavior 5.1 (1996): 75-98.
 
-[11] Liu, T., Jiang, L., Jin, Y., Quan, G. and Wen, W., 2018, January. PT-spike: A precise-time-dependent single spike neuromorphic architecture with efficient supervised learning. In Design Automation Conference (ASP-DAC), 2018 23rd Asia and South Pacific (pp. 568-573). IEEE.
+[11] Liu, T., Jiang, L., Jin, Y., Quan, G. and Wen, W., 2018, January. PT-spike: [A precise-time-dependent single spike neuromorphic architecture with efficient supervised learning](http://ieeexplore.ieee.org/abstract/document/8297383/). In Design Automation Conference (ASP-DAC), 2018 23rd Asia and South Pacific (pp. 568-573). IEEE.
 
 
 
