@@ -35,6 +35,10 @@ Parents selection is done via fitness results, then reproduction occurs creating
 
 ### Tower Defence [6]
 
+***
+By continually selecting and breeding the best individuals in a _population_, replacing the worst fitness measured agent with the resulting child, populations can lose diversity and eventually converge around a single _type_. However, this may not be the optimum solution and once converged, populations cannot adapt well to a dynamic fast-changing environment [7]. To maintain diversity additional methods are needed to allow potential new mutations to flourish such as _speciation_ in NeuroEvolution of Augmenting Topologies (NEAT), or by only comparing fitness scores of individuals that have existed for a minimum set amount of time (see [[Neuroevolution]]).
+***
+
 ## Sources
 * [1] J. F. Yeh, P. H. Su, S. H. Huang, and T. C. Chiang, “Snake
 game ai: Movement rating functions and evolutionary algorithm-based
@@ -57,3 +61,4 @@ Control System, Computing and Engineering, Nov 2013, pp. 487–492.
 * [6] P. D. Srensen, J. M. Olsen, and S. Risi, “Breeding a diversity of super
 mario behaviors through interactive evolution,” in 2016 IEEE Conference
 on Computational Intelligence and Games (CIG), Sept 2016, pp. 1–7
+* [7] Moriarty, David E., and Risto Miikkulainen. ["Forming neural networks through efficient and adaptive coevolution."](ftp://www.cs.utexas.edu/pub/neural-nets/papers/moriarty.ec98.pdf) Evolutionary Computation 5.4 (1997): 373-399.
