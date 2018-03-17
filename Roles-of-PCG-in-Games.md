@@ -29,9 +29,11 @@ Before using a PCG algorithm one must first check for any of the types of coupli
 Mixed-Initiative Procedural Generation is AI-assisted game design. It is a set of tools made for the designers that suggests, produces, evaluates, modifies, and selects creative outputs in response to the other.[5]  
 There are two types of mixed-initiative design one where the humans think of an idea and use a computer to help with the idea, and the second where the computer generates the content and humans curate it. This solution is often times the best of both worlds where you get the quick iterative design that comes with procedural generation but you do not get the most common criticism of procedurally generated levels that being "This doesn't feel fun to play, this feels bland[6]".  
 Since the designer is the one in control of what makes it into the game, it ends up being the best of what a randomly generated level, a piece of art or character can offer, instead of the hundreds of bland and uninteresting levels that could be created if a PCG is left unchecked.
-This also appeals to artists and designers, since this model still requires human interaction it does not put them out of a job. As Yannakakis and Togelius stated in their book: "content generation, especially embedded in intelligent design
+This also appeals to artists and designers, since this model still requires human interaction it does not put them out of a job. As Yannakakis and Togelius stated in their book: "content generation, especially embedded in the intelligent design
 tools, can augment the creativity of individual human creators"[4].
 
+# Autonomous
+Autonomous PCG is arguably the most common type of. This is where the generation algorithm does not consider the designer during the creation process [4]. An interesting blend of Autonomous PCG and mixed-initiative would be to combine an autonomous system with a reinforcement-learning algorithm. By definition, mixed-initiative PCG requires some human input either at the beginning or the end of the generation process. This requires the designer to be more hands-on with the generation process. To my knowledge, Reinforcement-learning technique applied in conjunction with PCG is not seen in the game development industry. However, [7] suggests
 
 # References
 [1] F. Kayali and J. Schuh, “Retro evolved: Level design practice exemplified by
@@ -51,3 +53,7 @@ Conference on. IEEE, 2016, pp. 397–404.
 [5] Deterding, Christoph Sebastian, et al. "Mixed-Initiative Creative Interfaces." CHI EA'17: Proceedings of the 2016 CHI Conference Extended Abstracts on Human Factors in Computing Systems. ACM, 2017.
 
 [6] [Reddit rant on PCG](https://www.reddit.com/r/Games/comments/13v58v/is_anyone_else_tired_of_seeing_procedurally/)
+
+[7] A. Laskov, “Level generation system for platform games based on a
+reinforcement learning approach,” MSc Thesis, School of Informatics
+The University of Edinburgh, 2009
