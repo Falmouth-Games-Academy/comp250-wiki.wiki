@@ -1,12 +1,17 @@
+Evolutionary algorithms are optimized through similar principles as Darwinians evolution by natural selection. The same ideas and methods found in biological evolution can be applied to algorithms to produce superior solutions.
 
-These algorithms are optimized through “breeding” throw away the bad solutions and keep the good ones then use the good ones to create new solutions. The same kind of principles as Darwinian evolution by natural selection.
+### Fitness
+Each solution is given a fitness value to gauge how good the solution is. The fitness value will be the value applied to the target of the solution. For example, an evolutionary algorithm designed to play a game will often use the score as the fitness value. The ones with the higher score will in turn have the highest fitness value.
 
-Two or more solutions called parents produce an offspring by combining elements of themselves. The idea is that two good solutions when combined have a good chance to great an even greater solution.
+### Breeding
+Evolutionary algorithms use a “breeding” concept. The solutions with the higher fitness values will be kept while the others will be thrown away (survival of the fittest). From the ones that have been kept new solutions are made using crossover.
 
-Fitness is a value given to each of the solutions to gauge how good the solution is. For example, an evolutionary algorithm designed to play a game will often use the score as the fitness value.
+### Crossover
+Two or more solutions called parents produce an offspring by combining elements of themselves. The idea is that two good solutions when combined have a good chance to great an even greater solution. Crossover methods include:
 
-Parents selection is done via fitness results, then reproduction occurs creating offspring through crossover from parents.
+![Crossover](https://i.imgur.com/uhfYi3z.png "Crossover")
 
+image from https://www.tutorialspoint.com/genetic_algorithms/genetic_algorithms_crossover.htm
 ## Applications of Genetic Algorithms
 ### Snake [1]
 * Fitness is directly determined by the score.
