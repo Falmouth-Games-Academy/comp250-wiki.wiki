@@ -12,10 +12,11 @@ explore state move randomly and seek opponents[1].
 Due to their simplicity to implement, design and also debug they are often used in many other ways than designing AI for video games. A FSM are  significant in many different areas, including electrical engineering, linguistics, computer science, philosophy, biology, mathematics, and logic[2].
 
 The example below is for a basic enemy AI for a shooter:
+![alt text](https://cdn.tutsplus.com/gamedev/uploads/2013/10/fsm_enemy_brain.png) [3]
 
-
+The graph above represents the various states of an enemies AI. The AI will start off on wander, if the player is near it will then change it's state to attack the player. If the player is out of sight from the AI then it will go back to its previous state of being on wander. From its attack state and the player is attacking the enemy it will change its state to evade the player. If the player is idle then it will return to its state of attacking the player. If it was in it's state of evading and had lost a certain amount of health then it will change its state to find aid and will then finally change it's state back to wander and is able to complete the cycle again until either the player or enemy dies.
 
 <br/><br/>
 [1] [Game AI Book - Subsection 2.2.1](http://gameaibook.org/book.pdf)<br/>
 [2] [Finite-stare machine](https://en.wikipedia.org/wiki/Finite-state_machine)<br/>
-
+[3] [Finite-State Machines: Theory and Implementation](https://gamedevelopment.tutsplus.com/tutorials/finite-state-machines-theory-and-implementation--gamedev-11867)<br/>
