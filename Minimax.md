@@ -17,8 +17,11 @@ For each player, all possible moves are explored. For each of the resulting stat
 # **Optimisation**
 Only very basic games can have the tree be generated in a short period of time, most other games will take a decade. 
 One basic optimisation method is to limit the depth of the search tree. This helps because generating the full tree could
-take a long time.[2]
+take a long time.[2][PG.3]
 The Minimax algorithm can be adapted to provide further strategic information, for example returning the branch that results in a win within the fewest possible moves, or a draw in the possible moves[3].
+
+Minimax can be further adapted to provide important information, for example, the algorithm can be expanded to return the branch that will terminate in a win state[3][PG.1], this technique could be used to create an AI that can always play a perfect game, for example, with the earlier mention of how Minimax can be applied to Pac-Man in paper 1, the tree nodes would be assessed as to how the level could be completed in the quickest way possible taking into account factors such as the location of the pills and how they can be collected in the most efficient way 
+
 
 # **Drawbacks**
 One of the flaws is that if the game is too complex the answer it will always take too long even with a depth limit, with Plessis stating that "The standard Minimax algorithm requires too much processing time to be useful in all but the simplest games"[3]. One solution is to limit the time of the search. If the time runs out to choose the current best move found.[2]  Using the minimax only towards the end of a game when the number of branching trees becomes limited, is an approach often used. It is however limited, as the beginning of the game is not being perfectly computed the damage may already be done. Minimaxing in conjunction with other approaches has proven to be a success such as examples found in[5]. In these cases, they use a simplified minimax which averages values during backpropagation to get rough success rates for a given play. This is by no means perfect, instead of getting a route to success they get the route with the best minimax value built from values evaluated on lower subtrees. They then use this value (if it's not a terminal state) to act as a heuristic for their solver which implements a [[Monte Carlo Tree Search]] algorithm.
