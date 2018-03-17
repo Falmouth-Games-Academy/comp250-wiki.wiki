@@ -21,6 +21,8 @@ To better understand the role of AI in games, we can consider cases where AI has
 
 [Skyrim](https://elderscrolls.bethesda.net/skyrim/) despite clearly having complex behaviour trees has been criticised for its companion AI, rushing into battle when the player is trying to be stealthy or challenging overly powerful enemies facing near certain death.
 
+[Bioshock Infinite](https://bioshockinfinite.ghoststorygames.com/the-game)
+
 ***
 
 ## Research
