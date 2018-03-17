@@ -7,4 +7,5 @@ Procedural content generation (PCG) that is programmed to take into account game
 ## ASP
 
 [1] Georgios N.Yannakakis and Julian Togelius - Artificial Intelligence and Games
+
 [2] Smith, A.M. and Mateas, M., 2011. Answer set programming for procedural content generation: A design space approach. IEEE Transactions on Computational Intelligence and AI in Games, 3(3), pp.187-200.
