@@ -13,15 +13,20 @@ Similar to game physics, game AI is a source of behaviour actions within a game.
 
 To better understand the role of AI in games, we can consider cases where AI has been used effectively or perhaps not so.
 
-#### Companion AI
+### Companion AI
+Companion AI is regularly used in games as a NPC sidekick. Usually the companion's behaviour should reflect the player's actions; moving stealthily when the player does, or helping out in a battle etc. Often in these games the successful integration of a convincing AI is pivotal to the game's credibility, overriding any graphical prowess or engaging storyline.
 
 [The last of us](http://www.thelastofus.playstation.com/)
 
-[Alien: isolation](http://www.alienisolation.com/)
+[The last guardian](https://www.playstation.com/en-gb/games/the-last-guardian-ps4/)
 
-[Skyrim](https://elderscrolls.bethesda.net/skyrim/) despite clearly having complex behaviour trees has been criticised for its companion AI, rushing into battle when the player is trying to be stealthy or challenging overly powerful enemies facing near certain death.
+[Skyrim](https://elderscrolls.bethesda.net/skyrim/) and similarly [Fallout](https://fallout.bethesda.net/) despite clearly having complex behaviour trees has been criticised for its companion AI, rushing into battle when the player is trying to be stealthy or challenging overly powerful enemies facing near certain death.
 
 [Bioshock Infinite](https://bioshockinfinite.ghoststorygames.com/the-game): As seen in the game for a companion called "Elizabeth". In addition to leading and following the player, she was designed to immerse in other ways such as throwing useful items at the player, finding cover and generally reacting to the player's actions.
+
+### Enemy AI
+
+[Alien: isolation](http://www.alienisolation.com/)
 
 ***
 
