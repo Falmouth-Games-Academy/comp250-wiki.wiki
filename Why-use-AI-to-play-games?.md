@@ -6,4 +6,12 @@ Similar to game physics, game AI is a source of behaviour actions within a game.
 
 ***
 
+## Research
+
+The use of AI in games has prompted many new and novel research questions.
+
+
+
+***
+
 [1] Mateas, Michael. ["Expressive AI: Games and Artificial Intelligence."](http://steel.lcc.gatech.edu/~mateas/publications/MateasDIGRA2003.pdf) DiGRA Conference. 2003.
