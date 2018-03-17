@@ -24,7 +24,7 @@ Supervised learning can create a very 'life-like' AI agent in games. That is to 
 This would allow the agent to take into account the players health, it's own current health and the damage per attack of both, and then allow the agent to decide it's future course of action based on it's past experience of both choices.
 ***
 
-## Artificial Neural Networks (ANNs) and [[Neuroevolution]]
+## Artificial Neural Networks (ANNs)
 
 _**Note:**_
 ***
