@@ -30,10 +30,17 @@ Parents selection is done via fitness results, then reproduction occurs creating
 * Weapon preference, aggression and grenade use were the heuristics.
 
 ### Othello [4]
+* Similar weightings in nature to snake since this is also 2D.
+* Squares are weighted based on importance, differing due to strategic advantages.
 
 ### Character Controller Evolution [5]
+* Behaviours are presented to participants in the form of gifs.
+* The chosen behaviour becomes the parent for future iterations.
+* Participants didn't feel fully in control, but felt they had a high impact on the AI.
 
 ### Tower Defence [6]
+* Used to control the player placing towers.
+* Genetic algorithms were used to fine tune, but the bulk of the behaviour came from feed-forward neural networks (FFNN) and Elman recurrent neural networks (ERNN).
 
 ***
 ### Convergance
