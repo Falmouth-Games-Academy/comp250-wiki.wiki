@@ -46,11 +46,6 @@ The weights of newly created connections when adding a node are given the defaul
 
 Finally, by dividing the population into _species_, new innovations can be protected from the evolution of other population niches until they have had time to optimise and reach their potential. [3] [6] [7] [8]
 
-### Application to games
-
-While the simple network start state (which will only expand the search space when beneficial) suits complex tasks such as video games, NEAT will swap in a new population per generation once the whole old population has been tested. As this sudden behaviour change would appear unnatural to a player, a method called _real time_ NEAT (rtNEAT) has been developed which instead will replace one of the individuals with the worst _adjusted fitness_ (i.e. not a newly created topology agent), and that has played for more than a set minimum amount of time (giving it a chance to execute substantial behaviour), every few game ticks, and replace it with a child of parents chosen from among the best. [3] This allows players to interact with agents as they evolve over a gradual population giving a more interactive experience.
-
-
 ### HyperNEAT
 
 NEAT, while one of the most popular algorithms in neuroevolution, has difficulty in scaling well as it _directly encodes_ every connection in the ANN as a single gene in the genome. ANNs with trillions of connections require trillions of genes to describe them. Compositional pattern-producing networks (CPPNs) have subsequently been developed to _indirectly encode_ connectivity patterns of regularities and symmetries into a much smaller set of genes. The result is called hypercube-based NEAT (hyperNEAT).
@@ -63,10 +58,9 @@ Consider local relationships in topological geometry, for instance as found in a
 Blondie24 checkers playing ANN topology showing subsquares linked by geometry [7]
 ***
 
+### Application to games
 
-
-
-
+While the simple network start state (which will only expand the search space when beneficial) suits complex tasks such as video games, NEAT will swap in a new population per generation once the whole old population has been tested. As this sudden behaviour change would appear unnatural to a player, a method called _real time_ NEAT (rtNEAT) has been developed which instead will replace one of the individuals with the worst _adjusted fitness_ (i.e. not a newly created topology agent), and that has played for more than a set minimum amount of time (giving it a chance to execute substantial behaviour), every few game ticks, and replace it with a child of parents chosen from among the best. [3] This allows players to interact with agents as they evolve over a gradual population giving a more interactive experience.
 
 ***
 
