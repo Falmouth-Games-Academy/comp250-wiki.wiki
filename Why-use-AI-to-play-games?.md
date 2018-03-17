@@ -9,9 +9,15 @@ Similar to game physics, game AI is a source of behaviour actions within a game.
 ## Research
 
 The use of AI in games has prompted many new and novel research questions.
+***
 
+## Why not to use AI to play games?
+
+The game just may not suit it. Some games rely upon a reliably predictable agent behaviour such as stealth or puzzle games. With agents learning in a game it will become unpredictable and potentially unwinnable. The agents may become idiosyncratic, or find a state where they cannot learn at all [2].
 
 
 ***
 
 [1] Mateas, Michael. ["Expressive AI: Games and Artificial Intelligence."](http://steel.lcc.gatech.edu/~mateas/publications/MateasDIGRA2003.pdf) DiGRA Conference. 2003.
+
+[2] Stanley, Kenneth O., Bobby D. Bryant, and Risto Miikkulainen. ["Real-time neuroevolution in the NERO video game."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.196&rep=rep1&type=pdf) IEEE transactions on evolutionary computation 9.6 (2005): 653-668.
