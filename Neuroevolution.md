@@ -20,21 +20,12 @@ Evolutionary algorithms work by continually selecting and breeding the best indi
 
 Eventually, by cooperating with neurons from other populations in _cooperative coevolution_ fully working networks are formed.
 
-There are tested and emerging methods to protect against convergence and encourage new behaviour testing 
+## Conventional Neuroevolution (CNE)
 
-
-
-
-
-
-They can use random symbiotic, adaptive neuroevolution (SANE) [2]
-
-`Conventional Neuro-evolution (CNE)`
-
-`CMA-ES`
+The simplest form of neuroevolution, CNE deals with a fixed topology and evolves the weights of the connections. By dividing the population into _species_, new innovations can be protected from the evolution of other population niches until they have had time to optimise and reach their potential [4].
 
 ## NEAT
-In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build a structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity through mutation. In NEAT this mutation either adds a connection between two previously unconnected nodes or adds a new node along an existing single connection.
+Expanding on CNE, NeuroEvolution of Augmenting Topologies (NEAT) can build a structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity through mutation. In NEAT this mutation either adds a connection between two previously unconnected nodes or adds a new node along an existing single connection.
 
 ***
 ![img](https://github.com/Stompyy/ResearchJournalImages/blob/master/NEATMutation.png?raw=true)
@@ -42,9 +33,7 @@ In addition to evolving weights of connections, NeuroEvolution of Augmenting Top
 NEAT mutation adding a new connection, and adding a new node [3]
 ***
 
-The weights of newly created connections when adding a node are given the default value of one on the section towards the start and the original weight on the section towards the end. This way, old encoded behaviours are not destroyed, and can now be elaborated upon. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations. 
-
-Finally, by dividing the population into _species_, new innovations can be protected from the evolution of other population niches until they have had time to optimise and reach their potential. [3] [6] [7] [8]
+The weights of newly created connections when adding a node are given the default value of one on the section towards the start and the original weight on the section towards the end. This way, old encoded behaviours are not destroyed, and can now be elaborated upon. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations [3] [6] [7] [8].
 
 ### HyperNEAT
 
