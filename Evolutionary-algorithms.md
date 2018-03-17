@@ -17,8 +17,7 @@ image from https://www.tutorialspoint.com/genetic_algorithms/genetic_algorithms_
 
 Each run through of the process increases the generation by one. The population is how many solutions will be used for each generation. Having a very small population for example five yields no good results yet having thousands will make the process too long. It is usually better to use a smaller population with more generations.
 
-![Generations](https://i.imgur.com/QKxmUqB.gif)
-
+![](https://i.imgur.com/QKxmUqB.gif)
 
 ## Applications of Genetic Algorithms
 ### Snake [1]
