@@ -40,7 +40,7 @@ Parents selection is done via fitness results, then reproduction occurs creating
 
 ### Tower Defence [6]
 * Used to control the player placing towers.
-* Genetic algorithms were used to fine tune, but the bulk of the behaviour came from feed-forward neural networks (FFNN) and Elman recurrent neural networks (ERNN).
+* Genetic algorithms were used to fine tune, but the bulk of the behaviour came from feed-forward neural networks (FFNN) and Elman recurrent neural networks (ERNN), more info for artificial neural networks can be found on the [[Neuroevolution]] page.
 
 ***
 ### Convergance
