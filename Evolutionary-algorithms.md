@@ -36,7 +36,9 @@ Parents selection is done via fitness results, then reproduction occurs creating
 ### Tower Defence [6]
 
 ***
-By continually selecting and breeding the best individuals in a _population_, replacing the worst fitness measured agent with the resulting child, populations can lose diversity and eventually converge around a single _type_. However, this may not be the optimum solution and once converged, populations cannot adapt well to a dynamic fast-changing environment [7]. To maintain diversity additional methods are needed to allow potential new mutations to flourish such as _speciation_ in NeuroEvolution of Augmenting Topologies (NEAT), or by only comparing fitness scores of individuals that have existed for a minimum set amount of time (see [[Neuroevolution]]).
+### Convergance
+
+By continually selecting and breeding the best individuals in a _population_, replacing the worst fitness measured agent with the resulting child, populations can lose diversity and eventually converge around a single _type_. However, this may not be the optimum solution and once converged, populations cannot adapt well to a dynamic fast-changing environment [7]. To maintain diversity additional methods are needed to allow potential new mutations to flourish such as _speciation_ in NeuroEvolution of Augmenting Topologies (NEAT), or by only comparing fitness scores of individuals that have existed for a minimum set amount of time (see [[Neuroevolution]], NEAT, Application to games).
 ***
 
 ## Sources
