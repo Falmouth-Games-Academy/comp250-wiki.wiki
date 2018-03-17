@@ -18,6 +18,12 @@ The game just may not suit it. Some games rely upon a reliably predictable agent
 
 ***
 
+## Single-player games that don't require an internet connection or local multiplayer.
+
+Many games within the late 1990's and early 2000's required AI to immerse the player within their game world. Before online multiplayer was implemented within games there were primarily story-driven single-player games. Bethesda's game series 'The Elder Scrolls' relied heavily on AI rather than other players due to its lack of local multiplayer within the games up until their release of 'The Elder Scrolls Online'. In order for the player to immerse themselves within a single-player game they often have to feel an emotional connection to NPCs such as companions or quest essential NPCs that may assist the player in various quests, most if not all of these require AI to function in such a way. 
+
+Although not all games that are single-player require AI, many visual novel games don't require any AI within their game because the player merely reads text on their screen and will often choose multiple options following a tree-branch like speech structure.
+
 [1] Mateas, Michael. ["Expressive AI: Games and Artificial Intelligence."](http://steel.lcc.gatech.edu/~mateas/publications/MateasDIGRA2003.pdf) DiGRA Conference. 2003.
 
 [2] Stanley, Kenneth O., Bobby D. Bryant, and Risto Miikkulainen. ["Real-time neuroevolution in the NERO video game."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.196&rep=rep1&type=pdf) IEEE transactions on evolutionary computation 9.6 (2005): 653-668.
@@ -27,3 +33,4 @@ The game just may not suit it. Some games rely upon a reliably predictable agent
 [4] Silver, David, et al. ["Mastering the game of Go with deep neural networks and tree search."](https://pdfs.semanticscholar.org/1740/eb993cc8ca81f1e46ddaadce1f917e8000b5.pdf) nature 529.7587 (2016): 484-489.
 
 [5] Ontanón, Santiago, et al. ["A survey of real-time strategy game ai research and competition in starcraft."](https://hal.archives-ouvertes.fr/file/index/docid/871001/filename/survey.pdf) IEEE Transactions on Computational Intelligence and AI in games 5.4 (2013): 293-311.
+
