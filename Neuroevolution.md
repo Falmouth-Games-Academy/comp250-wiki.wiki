@@ -20,9 +20,9 @@ Evolutionary algorithms work by continually selecting and breeding the best indi
 
 Eventually, by cooperating with neurons from other populations in _cooperative coevolution_ fully working networks are formed.
 
-## Conventional Neuroevolution (CNE)
+## CNE
 
-The simplest form of neuroevolution, CNE deals with a fixed topology and evolves the weights of the connections. By dividing the population into _species_, new innovations can be protected from the evolution of other population niches until they have had time to optimise and reach their potential [4].
+The simplest form of neuroevolution, conventional neuroevolution (CNE) deals with a fixed topology and evolves the weights of the connections. By dividing the population into _species_, new innovations can be protected from the evolution of other population niches until they have had time to optimise and reach their potential [4].
 
 ## NEAT
 Expanding on CNE, NeuroEvolution of Augmenting Topologies (NEAT) can build a structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity through mutation. In NEAT this mutation either adds a connection between two previously unconnected nodes or adds a new node along an existing single connection.
