@@ -23,10 +23,7 @@ The game just may not suit it. Some games rely upon a reliably predictable agent
 
 ## Single-player games that don't require an internet connection or local multiplayer.
 
-## Single-player games that don't require an internet connection or local multiplayer.
-
-Most games from the late 1970's and early 2000's required AI to immerse the player within their game world. Before online multiplayer was implemented within games there were primarily story-driven single-player, or adcade games. Pong 
-
+Most games from the late 1970's and early 2000's required AI to immerse the player within their game world. Before online multiplayer was implemented within games there were primarily story-driven single-player, or adcade games. DOOM was played by an estimated 15–20 million people[6], it is also prime example of a game that relied on AI to immerse the player within the game world and to give them an objective throughout the game, fight through hordes of invading demons from Hell. Due to there being no local multiplayer or internet connection the player had to use their fast reaction times to dodge incoming grenades and fire from the enemy AI that would actively seek out the player throughout the level. 
 
 [1] Mateas, Michael. ["Expressive AI: Games and Artificial Intelligence."](http://steel.lcc.gatech.edu/~mateas/publications/MateasDIGRA2003.pdf) DiGRA Conference. 2003.
 
@@ -38,3 +35,4 @@ Most games from the late 1970's and early 2000's required AI to immerse the play
 
 [5] Ontanón, Santiago, et al. ["A survey of real-time strategy game ai research and competition in starcraft."](https://hal.archives-ouvertes.fr/file/index/docid/871001/filename/survey.pdf) IEEE Transactions on Computational Intelligence and AI in games 5.4 (2013): 293-311.
 
+[6] ["Networking and Online Games: Understanding and Engineering Multiplayer Internet Games"](https://books.google.co.uk/books?id=znUoeG5ulvQC&lpg=PA14&dq=doom+copies+sold&pg=PA14&redir_esc=y#v=onepage&q=doom%20copies%20sold&f=false)
