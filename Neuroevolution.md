@@ -1,6 +1,6 @@
 ## Artificial neural networks
 
-An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Each node is connected to others by a connection with a value or _weight_. Two strongly linked nodes are said to have a high weight. These weights and connections form what is referred to as a _topology_. However, the sheer size of the topology of many ANNs can limit their practical application to 'real-world' fields such as Drones, Robotics, Mobile and IoT (Internet of Things) devices [11].
+An artificial neural network (ANN) attempts to simulate a biological neural network's approach to problem-solving by using layers of connected nodes that can pass a signal (usually a real number) to the next. Each node, or artificial neuron, performs a calculation upon its inputs before an output signal is then sent out to the next layer. Each node is connected to others by a connection with a value or _weight_. Two strongly linked nodes are said to have a high weight. These weights and connections form what is referred to as a _topology_. However, the sheer size of the topology of many ANNs can limit their practical application to 'real-world' fields such as Drones, Robotics, Mobile and IoT (Internet of Things) devices [11].
 
 ***
 ![img](https://icdn5.digitaltrends.com/image/artificial_neural_network_1-791x388.jpg?)
@@ -9,13 +9,13 @@ An artificial neural network (ANN) attempts to simulate a biological neural netw
 
 ## Topology and weight evolving ANNs (TWEANNs)
 
-To improve an ANN's efficiency we look to evolve the weights of the topology as the simulation progresses. Evolutionary algorithms are not to confused with learning algorithms such as back-propagation [10], instead providing an interesting alternative, or complement. They are a class of population-based, stochastic (having a random probability distribution) search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1]. 
+To improve an ANN's efficiency we look to evolve the weights of the topology as the simulation progresses. Evolutionary algorithms are not to confused with learning algorithms such as back-propagation [10], instead providing an interesting alternative or complement. They are a class of population-based, stochastic (having a random probability distribution) search methods inspired by the principles of Darwinian evolution. Instead of using a conventional learning algorithm, the characteristics of neural networks can be encoded in artificial genomes and evolved according to a performance criterion [1]. 
 
 Neuroevolution specifically does not program an ANN to learn, it focuses on the architecture of the ANN, evolving the weights and connections, and sometimes even adding new neuron, or _agent_ into the topology. Each node can learn by adjusting it's weight as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
-Evolutionary algorithms work by continually selecting and breeding the best individuals in an node subset, or _population_.  Although through this process, populations can lose diversity and eventually converge around a single _type_ of individual. However, such convergence is undesirable for two reasons: 
+Evolutionary algorithms work by continually selecting and breeding the best individuals in a node subset, or _population_.  Although through this process, populations can lose diversity and eventually converge around a single _type_ of individual. However, such convergence is undesirable for two reasons: 
 
-1. populations can often converge on sub optimal peaks
+1. populations can often converge on suboptimal peaks
 2. once converged, even if on an optimal solution, populations cannot adapt well to a dynamic fast-changing environment [2]
 
 Eventually, by cooperating with neurons from other populations in _cooperative coevolution_ fully working networks are formed. Combining these is known as a _crossover_.
@@ -34,14 +34,14 @@ They can use random symbiotic, adaptive neuroevolution (SANE) [2]
 `CMA-ES`
 
 ## NEAT
-In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity through mutation. In NEAT this mutation either adds a connection between two previously unconnected nodes, or adds a new node along an existing single connection.
+In addition to evolving weights of connections, NeuroEvolution of Augmenting Topologies (NEAT) can build a structure from a starting population of small, simple genomes differing only in their initial weights, and systematically elaborate on them by adding complexity through mutation. In NEAT this mutation either adds a connection between two previously unconnected nodes or adds a new node along an existing single connection.
 
 ***
 ![img](https://github.com/Stompyy/ResearchJournalImages/blob/master/NEATMutation.png?raw=true)
 [3]
 ***
 
-The weights of newly created connections when adding a node are given the default value of one on the section towards the start, and the original weight on the section towards the end. This way, old encoded behaviours are not destroyed, and can now be elaborated upon. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations. 
+The weights of newly created connections when adding a node are given the default value of one on the section towards the start and the original weight on the section towards the end. This way, old encoded behaviours are not destroyed, and can now be elaborated upon. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations. 
 
 Finally, by dividing the population into _species_, new innovations can be protected from the evolution of other population niches until they have had time to optimise and reach their potential. [3] [6] [7] [8]
 
