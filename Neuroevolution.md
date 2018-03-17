@@ -13,12 +13,12 @@ To improve an ANN's efficiency we look to evolve the weights of the topology as 
 
 Neuroevolution specifically does not program an ANN to learn, it focuses on the architecture of the ANN, evolving the weights and connections, and sometimes even adding new neuron, or _agent_ into the topology. Each node can learn by adjusting it's weight as a result of previous input, resulting in a _lean_ towards a result from subsequent signals. Inherent 'gracefulness' is intended, where the system can operate incrementally, testing new structures and hypotheses while steadily improving its performance [5].
 
-Evolutionary algorithms work by continually selecting and breeding the best individuals in a node subset, or _population_.  Although through this process, populations can lose diversity and eventually converge around a single _type_ of individual. However, such convergence is undesirable for two reasons: 
+Evolutionary algorithms work by continually selecting and breeding the best individuals in a node subset _population_ or from other populations in a _crossover_ [12].  Although through this process, populations can lose diversity and eventually converge around a single _type_ of individual. However, such convergence is undesirable for two reasons: 
 
 1. populations can often converge on suboptimal peaks
 2. once converged, even if on an optimal solution, populations cannot adapt well to a dynamic fast-changing environment [2]
 
-Eventually, by cooperating with neurons from other populations in _cooperative coevolution_ fully working networks are formed. Combining these is known as a _crossover_.
+Eventually, by cooperating with neurons from other populations in _cooperative coevolution_ fully working networks are formed.
 
 There are tested and emerging methods to protect against convergence and encourage new behaviour testing 
 
@@ -91,6 +91,8 @@ Blondie24 checkers playing ANN topology showing subsquares linked by geometry [7
 [10] Nolfi, Stefano, and Domenico Parisi. ["Learning to adapt to changing environments in evolving neural networks."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.840.6832&rep=rep1&type=pdf) Adaptive behavior 5.1 (1996): 75-98.
 
 [11] Liu, T., Jiang, L., Jin, Y., Quan, G. and Wen, W., 2018, January. PT-spike: [A precise-time-dependent single spike neuromorphic architecture with efficient supervised learning](http://ieeexplore.ieee.org/abstract/document/8297383/). In Design Automation Conference (ASP-DAC), 2018 23rd Asia and South Pacific (pp. 568-573). IEEE.
+
+[12] Yao, Xin. ["Evolving artificial neural networks."](http://www.cs.bham.ac.uk/~xin/papers/published_iproc_sep99.pdf) Proceedings of the IEEE 87.9 (1999): 1423-1447.
 
 
 
