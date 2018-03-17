@@ -38,7 +38,7 @@ In addition to evolving weights of connections, NeuroEvolution of Augmenting Top
 
 ***
 ![img](https://github.com/Stompyy/ResearchJournalImages/blob/master/NEATMutation.png?raw=true)
-[3]
+NEAT mutation adding a new connection, and adding a new node [3]
 ***
 
 The weights of newly created connections when adding a node are given the default value of one on the section towards the start and the original weight on the section towards the end. This way, old encoded behaviours are not destroyed, and can now be elaborated upon. NEAT requires that a number be assigned to every new piece of network structure as a _historical marking_ based on its order of appearance to keep track of which gene is which in later generations. 
@@ -56,9 +56,10 @@ NEAT, while one of the most popular algorithms in neuroevolution, has difficulty
 
 Instead of storing local relationships in topological geometry, for instance as found in a checkers board where NEAT rediscovers these multiple times. To learn the geometric regularities as a pattern of connectivity across the entire neural structure an indirect relationship representation can be encoded that just describes the pattern of values in the solution space, rather than the connection weights of the ANN itself. [7] [9]
 
-
-
-
+***
+![img](https://github.com/Stompyy/ResearchJournalImages/blob/master/comp250_geometryGrouping.png?raw=true)
+Blondie24 ANN topology showing subsquares linked by geometry [7]
+***
 
 
 
