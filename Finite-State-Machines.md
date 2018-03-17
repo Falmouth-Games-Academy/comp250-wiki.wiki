@@ -1,3 +1,5 @@
+[[Home]]
+
 # Finite State Machines
 A Finite State Machine an AI method that dominated the control and decision making
 processes of non-player characters in games up until the mid-2000s[1]. A Finite State Machine graph is a representation of interconnected set of symbols, events, ations, objects and properties. The graph contains states which embed transitions between the different states. The FSM can only be in one current state at any one time, the current state can only change to another state if the condition on the corresponding transition is completed. FSMs can be split into three main components, these are:
