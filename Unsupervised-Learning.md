@@ -27,9 +27,9 @@ From MarI/O - Machine Learning for Video Games it shows off a program someone wr
 
 http://gameaibook.org/book.pdf - Artificial Intelligence and Games
 
-http://www.kdd.org/kdd2016/topics/view/frequent-pattern-mining
+http://www.kdd.org/kdd2016/topics/view/frequent-pattern-mining - Frequent Pattern Mining
 
-https://www.mathworks.com/discovery/unsupervised-learning.html
+https://www.mathworks.com/discovery/unsupervised-learning.html - Unsupervised Learning
 
 https://www.youtube.com/watch?v=qv6UVOQ0F44 - MarI/O - Machine Learning for Video Games
 
