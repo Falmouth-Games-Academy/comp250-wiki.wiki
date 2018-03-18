@@ -15,9 +15,6 @@ AI in broad terms is a sub-field of computing that focuses on making computers p
 * [[Monte Carlo Tree Search]]
 * [[Neuroevolution]]
 * [[Reinforcement Learning]]
-* [[Supervised Learning]]
-* [[Uninformed Search]]
-* [[Unsupervised Learning]]
 * [[Utility based AI]]
 * [[Why use AI to play games]]
 
@@ -33,6 +30,11 @@ AI in broad terms is a sub-field of computing that focuses on making computers p
 ## Deep learning
 * [[Backpropagation]]
 * [[Convolutional Neural Networks]]
+* [[Uninformed Search]]
+* [[Unsupervised Learning]]
+* [[Supervised Learning]]
+
+
 
 ## The Future of Artificial Intelligence in Games
 * [[The future of PCG in Games]]
