@@ -10,9 +10,9 @@ _**The four types being:**_
 * Experience-Agnostic
 
 # Map generation
-Level design can be a tedious cycle of designing and playtesting to achieve the perfect level. As the design of the level should aim to be challenging enough for the player to enjoy, but not too challenging it discourages the player[1]. This process is not only time-consuming for the game designer(s) but also expensive for the company employing the game designer(s). One way to achieve a well-designed level is by automating this process through the use of PCG. Not only will this save the resources spent in the design of the map but also may keep the players engaged for longer if done correctly. One of the earliest uses of PCG was data compression allowing whole galaxies in _Elite_ to be explored as a larger map.[8] 
+Level design can be a tedious cycle of designing and playtesting to achieve the perfect level. As the design of the level should aim to be challenging enough for the player to enjoy, but not too challenging it discourages the player[1]. This process is not only time-consuming for the game designer(s) but also expensive for the company employing the game designer(s). One way to achieve a well-designed level is by automating this process through the use of PCG. Not only will this save the resources spent in the design of the map but also may keep the players engaged for longer if done correctly. One of the earliest uses of PCG was data compression allowing whole galaxies in _Elite_ to be explored as a larger map.[8] Although there had to be mostly made by a human designer and used lightweight algorithms to piece these pieces together such as games like _Robot Unicorn Attack _([adult swim games] 2010). On the other hand data-driven PCG uses external data instead of a designer making the tiles to be placed, real-world topography can be used to create items such as monopoly boards. Data being one of the many components that helps the algorithms decisions. [10]
 
-With the large number of levels that modern games now include and the companies want for fresh and exciting new maps, companies are motivated and want to use PCG to create their levels. This includes games such as _Rogue_, _Civilization 4 _and the massive hit game _Minecraft_ [9].Although these maps are new and random every time the increased use of level generators by games companies has made these maps novel instead of being focused on quality.[9]
+With the large number of levels that modern games now include and the companies want for fresh and exciting new maps, companies are motivated and want to use PCG to create their levels. This includes games such as _Rogue_ (Toy and Wichman 1980), _Civilization 4 _ (Firaxis 2005) and the massive hit game _Minecraft_ (Persson 2011) [9].Although these maps are new and random every time the increased use of level generators by games companies has made these maps novel instead of being focused on quality.[9]
 
 Using PCG to generate maps can come with difficulties. These may include but are not limited to circular dependencies, common coupling and content coupling. 
 
@@ -63,3 +63,5 @@ The University of Edinburgh, 2009
 [8] Smith, Gillian. "An Analysis of the Role of Procedural Content Generation in Game Design." (2013).
 
 [9] Liapis, Antonios, Georgios N. Yannakakis, and Julian Togelius. "Computational Game Creativity." ICCC. 2014.
+
+[10] Smith, Gillian. "The future of procedural content generation in games." Proceedings of the Experimental AI in Games Workshop. 2014.
