@@ -1,5 +1,5 @@
 ## What Is Unsupervised Learning?
-Unsupervised learning is a type of machine learning algorithm which attempts to discover associations of inputs by searching for patterns among the input data. Instead of attempting to imitate or predict target values it focuses on intrinsic structure and association in the data. They mainly use clustering and frequent pattern mining for unsupervised learning and their pair them with algorithms. 
+Unsupervised learning is a type of machine learning algorithm which attempts to discover associations of inputs by searching for patterns among the input data. Instead of attempting to imitate or predict target values it focuses on intrinsic structure and association in the data. They mainly use clustering and frequent pattern mining for unsupervised learning and their pair them with algorithms. When it receives data goes through different outcomes and learns from how it gets there and remembers it for the future.
 
 ## Clustering
 Clustering is a way of unsupervised learning. It explores data to find hidden patterns that humans couldn't find or would take too long. You get different types of clustering eg K-Means clustering & hierarchical clustering.
@@ -17,7 +17,7 @@ Centroids are the centres (mean points) of the clusters.
 4. Stop when the assignment does not change; otherwise, go to step 2.
 
 ## Hierarchical Clustering
-Hierarchical clustering is when a cluster tree is built using a multilevel hierarchy of clusters. It merges data as it builds clusters
+Hierarchical clustering is when a cluster tree is built using a multilevel hierarchy of clusters. It merges data as it builds clusters. It is very maths heavy. 
 
 ## Frequent Pattern Mining 
 This is a set of techniques that attempt to derive frequent patterns and structure in data. 
