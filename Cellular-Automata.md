@@ -30,3 +30,6 @@ In games maps play an important role, however they often take a long time to cre
 
 [Conway's Game of Life](http://www.ibiblio.org/lifepatterns/october1970.html)
 
+[Cellular automata for real-time generation
+of infinite cave levels](http://julian.togelius.com/Johnson2010Cellular.pdf)
+
