@@ -42,6 +42,8 @@ Matthew Hausknecht et al saw video games as an ideal testing pool of many varied
 
 A fascinating idea is that an AI could discover new ways of playing an established game. When AlphaGo played Lee Sodel (one of the world's best Go players) in the Deep-Mind Challenge, it played a move that no one recognised but was later described as "So beautiful" [10]. AlphaGo went on to win that game. With such an ancient game, it is not unreasonable to assume that all relevant moves have been discovered, but AlphaGo shows us that AI can discover new ways to play that can surprise us.
 
+AI playing games could also be used regarding testing and quality assurance, systematically trying every possible play far faster than a human player could. However environmental anomalies require a form of computer vision technology to recognise [11], and despite sophisticated pattern detection capabilities, humans are far better at grading what is fun and entertaining.
+
 ***
 
 ## Why __not__ to use AI in games?
@@ -89,3 +91,5 @@ AI in games can either be player or non-player, non-player AI refers to AI that 
 [9] Hausknecht, Matthew, et al. ["A neuroevolution approach to general atari game playing."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.494.7479&rep=rep1&type=pdf) IEEE Transactions on Computational Intelligence and AI in Games 6.4 (2014): 355-366.
 
 [10] Booch, Grady. ["It Is Cold. And Lonely."](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/7458768/#full-text-section) IEEE Software 33.3 (2016): 7-9.
+
+[11] Nantes, Alfredo, Ross Brown, and Frederic Maire. ["A Framework for the Semi-Automatic Testing of Video Games."](http://www.aaai.org/Papers/AIIDE/2008/AIIDE08-033.pdf) AIIDE. 2008.
