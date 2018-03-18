@@ -64,7 +64,7 @@ Games such as Overwatch [8] recommend new players play against AI opponents befo
 ***
 
 ## Player AI
-AI in games can either be player or non-player, non-player AI refers to AI that does not do what the player does. For example a companion like Elizabeth in [Bioshock Infinite](https://bioshockinfinite.ghoststorygames.com/the-game) is non-player AI, whereas, a [[Minimax]] algorithm that controls a bot in a game of noughts and crosses is player AI. Games are often used as "testbeds" to test the performance of AI. An example of this is [AlphaGo](https://deepmind.com/research/alphago/) an AI program capable of beating the world champion in the game Go, this is achieved through [[Supervised Learning]].  
+AI in games can either be player or non-player, non-player AI refers to AI that does not do what the player does. For example a companion like Elizabeth in [Bioshock Infinite](https://bioshockinfinite.ghoststorygames.com/the-game) is non-player AI, whereas, a [[Minimax]] algorithm that controls a bot in a game of noughts and crosses is player AI. Games are often used as "testbeds" to test the performance of AI. An example of this is [AlphaGo](https://deepmind.com/research/alphago/) an AI program capable of beating the world champion in the game Go, this is achieved through [[Supervised Learning]]. In addition to player AI thats sole purpose is to win, there is also experience based player AI which is tweaked to give the player a chance without making it to easy so they still have a sense of pride and accomplishment.
 
 ## Sources
 
