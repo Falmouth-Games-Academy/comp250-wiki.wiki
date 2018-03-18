@@ -11,7 +11,7 @@ A one dimensional CA is governed by 256 different rules provided they conform to
 John Conway, a mathematician, used CA to create a simulation that represents population increase and decrease, hence the name "Game of Life". It uses a set of simple rules to determine whether a cell is destroyed (death), populated (birth), or stays populated (survival). In the simulation, you start with a basic set of cells populated and observe how they change when the simple rules are applied. 
 
 ## Cellular Automata in games
-In games maps play an important role, large unique maps often take a long time to produce. Procedural generation can be used to increase the speed of this process. [Johnson et al.] Present techniques to procedurally generate playable environments using CA, which is more efficient than just using generic random generation.    
+In games, maps play an important role and large unique maps often take a long time to produce. Procedural generation can be used to increase the speed of this process. [Johnson et al.] Present techniques to procedurally generate playable environments using CA, which is more efficient than just using generic random generation.    
 
 ## Examples
 
