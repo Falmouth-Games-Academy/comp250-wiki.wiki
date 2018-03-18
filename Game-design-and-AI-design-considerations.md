@@ -21,7 +21,7 @@ The player count is a simple yet highly useful characteristic to look at, as thi
 ## Process for Creating AI for Games
 In the case of AI replacing a human opponent, watch how people play the game and base behaviours off of this. Implement the most simple form of the AI, this applies to any AI. Since the behaviour of the AI is based purely on the perception of the player of the game, complex behaviours can be perceived even in simple implementations. Starting off too complex can result in these perceived complex behaviours being coded out. Once you've got this footing, fix anything that breaks the immersion and then iterate from there [5]. 
 
-Another way to create AI for games is to create an agent that contains a function that has learnt in a supervised manner. This is useful as it creates an agent that exhibits far fewer unexpected or completely unpredictable behaviours, which helps to maintain the players immersion. The [Supervised Learning] page contains more information on how an agent can learn in a supervised manner.
+Another way to create AI for games is to create an agent that contains a function that has learnt in a supervised manner. This is useful as it creates an agent that exhibits far fewer unexpected or completely unpredictable behaviours [7], which helps to maintain the players immersion. The [[Supervised Learning]] page contains more information on how an agent can learn in a supervised manner.
 
 ## **References** 
 * [1] Baron, S., 2012. Cognitive flow: the psychology of great game design. Gamasutra-The Art & Business of Making Games.
