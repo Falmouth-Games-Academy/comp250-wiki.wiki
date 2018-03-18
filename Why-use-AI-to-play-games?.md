@@ -54,6 +54,8 @@ AI can be tuned to enhance a player's immersion and/or to greatly reward them, c
 ## Providing scalable training for new players
 Games such as Overwatch [8] recommend new players play against AI opponents before diving into real player games. This is because there is more control over the difficulty of a match as opposed to matching up the player to other humans online. Games can be made considerably easier for new players than online games. This also provides a place for new players to practice without causing frustration for other users.
 
+## Sources
+
 [1] Mateas, Michael. ["Expressive AI: Games and Artificial Intelligence."](http://steel.lcc.gatech.edu/~mateas/publications/MateasDIGRA2003.pdf) DiGRA Conference. 2003.
 
 [2] Stanley, Kenneth O., Bobby D. Bryant, and Risto Miikkulainen. ["Real-time neuroevolution in the NERO video game."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.196&rep=rep1&type=pdf) IEEE transactions on evolutionary computation 9.6 (2005): 653-668.
