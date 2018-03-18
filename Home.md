@@ -5,7 +5,7 @@ Welcome to the artificial intelligence (AI) Research Wiki. This wiki should help
 AI in broad terms is a sub-field of computing that focuses on making computers perform various tasks these can range from the seemingly small AI opponents in video games, to far more complex machine learning and procedural generation AI's. Though this isn't all that AI can be used for as there is the emerging field of computational creativity which looks into making AI that could be considered creative in their own right.
 
 ## Artificial Intelligence
-* [[Behavior Trees]]
+* [[Behaviour Trees]]
 * [[Best-first search]]
 * [[Evolutionary algorithms]]
 * [[Finite State Machines]]
@@ -19,7 +19,7 @@ AI in broad terms is a sub-field of computing that focuses on making computers p
 * [[Uninformed Search]]
 * [[Unsupervised Learning]]
 * [[Utility based AI]]
-* [[Why use AI to play games?]]
+* [[Why use AI to play games]]
 
 ## Procedural Content Generation
 * [[Cellular Automata]]
