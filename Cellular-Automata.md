@@ -7,7 +7,8 @@ A one dimensional CA is governed by 256 different rules provided they conform to
 
 ## Langton's Ant
 
-## Game of Life
+## John Conway's Game of Life
+John Conway, a mathematician, used CA to create a simulation that represents population increase and decrease, hence the name "Game of Life". It uses a set of simple rules to determine whether a cell is destroyed (death), populated (birth), or stays populated (survival). In the simulation you start with a basic set of cells populated and observe how they change when the simple rules are applied. 
 
 ## Examples
 
@@ -23,4 +24,6 @@ A one dimensional CA is governed by 256 different rules provided they conform to
 [Global properties of cellular automata](http://orangehelicopter.com/academic/papers/thesis.pdf)
 
 [Automorphisms of transition graphs for elementary cellular automata](http://www-users.cs.york.ac.uk/susan/bib/ss/nonstd/jca08.pdf)
+
+[Conway's Game of Life](http://www.ibiblio.org/lifepatterns/october1970.html)
 
