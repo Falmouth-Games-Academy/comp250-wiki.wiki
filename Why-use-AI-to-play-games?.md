@@ -22,7 +22,7 @@ Companion AI is regularly used in games as a NPC sidekick. Usually the companion
 
 [Skyrim](https://elderscrolls.bethesda.net/skyrim/) and similarly [Fallout](https://fallout.bethesda.net/) despite clearly having complex behaviour trees has been criticised for its companion AI, rushing into battle when the player is trying to be stealthy or challenging overly powerful enemies facing near certain death.
 
-[Bioshock Infinite](https://bioshockinfinite.ghoststorygames.com/the-game): As seen in the game for a companion called "Elizabeth". In addition to leading and following the player, she was designed to immerse in other ways such as throwing useful items at the player, finding cover and generally reacting to the player's actions.
+[Bioshock Infinite](https://bioshockinfinite.ghoststorygames.com/the-game): As seen in the game for a companion called "Elizabeth". In addition to leading and following the player, she was designed to immerse in other ways such as throwing useful items at the player, finding cover, reacting to the environment, etc.
 
 ### Enemy AI
 
