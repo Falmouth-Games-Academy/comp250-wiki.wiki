@@ -20,11 +20,14 @@ Centroids are the centres (mean points) of the clusters.
 Hierarchical clustering is when a cluster tree is built using a multilevel hierarchy of clusters. It merges data as it builds clusters. It is very maths heavy. 
 
 ## Frequent Pattern Mining 
-Frequent pattern mining is when the AI learns certain sets of data frequently belong together and builds it into a structure.
+Frequent pattern mining is a set of techniques when the AI learns certain sets of data frequently belong together and builds it into a structure and forms rules.
+
+## Neural Networks
+
 
 http://gameaibook.org/book.pdf - Artificial Intelligence and Games
 
-
+http://www.kdd.org/kdd2016/topics/view/frequent-pattern-mining
 
 https://www.mathworks.com/discovery/unsupervised-learning.html
 
