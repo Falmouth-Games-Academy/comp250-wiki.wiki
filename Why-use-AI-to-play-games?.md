@@ -35,7 +35,14 @@ The use of AI in games has prompted many new and novel research questions. Deep 
 
 ***
 
-## Why __not__ to use AI to play games?
+## Why use AI to play games?
+The literal meaning of the title describes an AI component as the player of a game, using the controls and responding to the results. 
+
+Matthew Hausknecht et al saw video games as an ideal testing pool of many varied topologies. Complex enough that an AI can learn and yield meaningful results, yet simple enough to be represented by a small discrete action space. With a possible second player to explore multi-agent learning, and the ability to run at speeds many thousand of frames per second, the AI processes used were trained with little domain-specific knowledge to outperform human players on many games [9].
+
+***
+
+## Why __not__ to use AI in games?
 
 The game just may not suit it. Some games rely upon a reliably predictable agent behaviour such as stealth or puzzle games. With agents learning in a game it will become unpredictable and potentially unwinnable. The agents may become idiosyncratic, or find a state where they cannot learn at all [2]. Perhaps the complexity of the desired behaviour simply does not warrant it. A background NPC in a role playing game may only have one or two desired behaviours which can be encoded in a far more lightweight way in the character's class script.
 
@@ -76,3 +83,5 @@ AI in games can either be player or non-player, non-player AI refers to AI that 
 [7] ["Intelligent Mistakes: How to Incorporate Stupidity Into Your AI Code"](https://www.gamasutra.com/view/feature/132339/intelligent_mistakes_how_to_.php?print=1)
 
 [8] Blizzard Entertainment 2016, Overwatch, video game, PlayStation 4, Xbox One, Windows
+
+[9] Hausknecht, Matthew, et al. ["A neuroevolution approach to general atari game playing."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.494.7479&rep=rep1&type=pdf) IEEE Transactions on Computational Intelligence and AI in Games 6.4 (2014): 355-366.
