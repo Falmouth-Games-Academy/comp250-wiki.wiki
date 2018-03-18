@@ -14,19 +14,18 @@ Similar to game physics, game AI is a source of behaviour actions within a game.
 To better understand the role of AI in games, we can consider cases where AI has been used effectively or perhaps not so.
 
 ### Companion AI
-Companion AI is regularly used in games as a NPC sidekick. Usually the companion's behaviour should reflect the player's actions; moving stealthily when the player does, or helping out in a battle etc. Often in these games the successful integration of a convincing AI is pivotal to the game's credibility, overriding any graphical prowess or engaging storyline.
+Companion AI is regularly used in games as a NPC sidekick. Usually the companion's behaviour should reflect the player's actions; moving stealthily when the player does, or helping out in a battle etc. A good companion AI must be carefully balanced so as to actually feel impactful to the gameplay, but not to actually play it for you. Often in these games the successful integration of a convincing AI is pivotal to the game's credibility, overriding any graphical prowess or engaging storyline.
 
-[The last of us](http://www.thelastofus.playstation.com/)
+[The last of us](http://www.thelastofus.playstation.com/) Ellie provides a convincing AI companion ducking into cover and fleeing when necessary. A really good GDC talk by Naughty dog detailing the design process and technical details can be found [here](https://www.gdcvault.com/play/1020364/Ellie-Buddy-AI-in-The).
 
-[The last guardian](https://www.playstation.com/en-gb/games/the-last-guardian-ps4/)
-
-[Skyrim](https://elderscrolls.bethesda.net/skyrim/) and similarly [Fallout](https://fallout.bethesda.net/) despite clearly having complex behaviour trees has been criticised for its companion AI, rushing into battle when the player is trying to be stealthy or challenging overly powerful enemies facing near certain death.
+[Skyrim](https://elderscrolls.bethesda.net/skyrim/) and similarly [Fallout](https://fallout.bethesda.net/) despite clearly having complex behaviour trees has been criticised for its companion AI, rushing into battle when the player is trying to be stealthy, challenging overly powerful enemies facing near certain death, but mostly through poor pathfinding - sometimes killing the character involved.
 
 [Bioshock Infinite](https://bioshockinfinite.ghoststorygames.com/the-game): As seen in the game for a companion called "Elizabeth". In addition to leading and following the player, she was designed to immerse in other ways such as throwing useful items at the player, finding cover, reacting to the environment, etc.
 
 ### Enemy AI
+An Enemy AI similarly requires careful balancing. It is obvious to state that a more efficient enemy will make the game harder, but there are many other options to consider. Should the enemy learn from the player to better fight them later, or how quickly should an enemy react to a player's input etc? Often an AI director is employed to pass the AI particular information as it needs it.
 
-[Alien: isolation](http://www.alienisolation.com/)
+[Alien: isolation](http://www.alienisolation.com/) supposedly uses the behaviour director system which continuously keeps track of the player and passes information to the behaviour tree blackboard. It has been received very well, and is better explained in this [PCGamesN developer interview](https://www.pcgamesn.com/interview-creative-assembly-alien-isolations-terrifying-alien-ai), or [this Kotaku article](https://kotaku.com/alien-isolations-artificial-intelligence-was-good-too-1714227179), or [even this Kotaku article](https://kotaku.com/how-the-alien-in-alien-isolation-works-1585594283).
 
 ***
 
