@@ -1,5 +1,5 @@
 # Introduction
-Procedural content generation in games usually occurs during the runtime allowing every run of the game to feel new and different. In doing so increases the replayability of the game. One of the earliest uses of PCG was data compression allowing whole galaxies in _Elite_ to be explored as a larger map.[8] 
+Procedural content generation in games usually occurs during the runtime allowing every run of the game to feel new and different. In doing so increases the replayability of the game. PCG is used in defined roles by a large amount of commercially released game titles, PCG is used to create an interesting and pleasing game experience. It also helps by dampening the burden on designers by automating part of the generation.[9]
 
 # Types of PCG
 
@@ -10,7 +10,7 @@ _**The four types being:**_
 * Experience-Agnostic
 
 # Map generation
-Level design can be a tedious cycle of designing and playtesting to achieve the perfect level. As the design of the level should aim to be challenging enough for the player to enjoy, but not too challenging it discourages the player[1]. This process is not only time-consuming for the game designer(s) but also expensive for the company employing the game designer(s). One way to achieve a well-designed level is by automating this process through the use of PCG. Not only will this save the resources spent in the design of the map but also may keep the players engaged for longer if done correctly.
+Level design can be a tedious cycle of designing and playtesting to achieve the perfect level. As the design of the level should aim to be challenging enough for the player to enjoy, but not too challenging it discourages the player[1]. This process is not only time-consuming for the game designer(s) but also expensive for the company employing the game designer(s). One way to achieve a well-designed level is by automating this process through the use of PCG. Not only will this save the resources spent in the design of the map but also may keep the players engaged for longer if done correctly. One of the earliest uses of PCG was data compression allowing whole galaxies in _Elite_ to be explored as a larger map.[8] 
 
 Using PCG to generate maps can come with difficulties. These may include but are not limited to circular dependencies, common coupling and content coupling. 
 
@@ -59,3 +59,5 @@ reinforcement learning approach,” MSc Thesis, School of Informatics
 The University of Edinburgh, 2009
 
 [8] Smith, Gillian. "An Analysis of the Role of Procedural Content Generation in Game Design." (2013).
+
+[9] Liapis, Antonios, Georgios N. Yannakakis, and Julian Togelius. "Computational Game Creativity." ICCC. 2014.
