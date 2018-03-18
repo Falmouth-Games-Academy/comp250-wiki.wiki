@@ -23,7 +23,7 @@ Hierarchical clustering is when a cluster tree is built using a multilevel hiera
 Frequent pattern mining is a set of techniques when the AI learns certain sets of data frequently belong together and builds it into a structure and forms rules.
 
 ## Neural Networks
-From MarI/O - Machine Learning for Video Games it shows off a program someone wrote which user neural networks to learn how to play Mario from scratch knowing nothing about the game. It is very interesting as it shows off how it started off knowing nothing and managed to become one of the best players in the world. It did this by mapping out the squares where it could go and it had the eight buttons it could press and just kept on going through different combinations and figuring out what worked for the optimal time.
+From MarI/O - Machine Learning for Video Games it shows off a program someone wrote which user neural networks to learn how to play Mario from scratch knowing nothing about the game. It is very interesting as it shows off how it started off knowing nothing and managed to become one of the best players in the world. It did this by mapping out the squares where it could go and it had the eight buttons it could press and just kept on going through different combinations and figuring out what worked for the optimal time. It evolved just like humans do but at a much quicker rate.
 
 http://gameaibook.org/book.pdf - Artificial Intelligence and Games
 
