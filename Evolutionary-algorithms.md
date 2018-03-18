@@ -1,6 +1,6 @@
 Evolutionary algorithms are optimized through similar principles as Darwinians evolution by natural selection. The same ideas and methods found in biological evolution can be applied to algorithms to produce superior solutions.
 
-### The Process
+### The Process [8]
 Step 1 Evaluation: Fitness function used to evaluate all solutions in the population and assign a fitness value
 
 Step 2 Parents selection: parents are selected based on fitness function and possibly other criteria
@@ -11,8 +11,7 @@ Step 4 Variation: Mutation is applied to some or all of the parents
 
 Step 5 Replacement: generational (parents die, offspring replace) Steady state (offspring replaces worst parent if and only if offspring is better) Elitism (generational but best x% of parents survive)
 
-++ generation and repeat [8]
-
+++ generation and repeat 
 
 ### Fitness
 Each solution is given a fitness value to gauge how good the solution is. The fitness value will be the value applied to the target of the solution. For example, an evolutionary algorithm designed to play a game will often use the score as the fitness value. The ones with the higher score will in turn have the highest fitness value.
