@@ -51,6 +51,9 @@ Most games from the late 1970's and early 2000's required AI to immerse the play
 ## Reward and/or experience
 AI can be tuned to enhance a player's immersion and/or to greatly reward them, creating varying experiences. However, it has to be done in a believable and calculated way to avoid having players fight perfect or crippled opponents, e.g. rather than having an enemy simply leave cover at random, consider having them leave cover depending on the player's proximity to them. [7] As a result, implementing imperfect AI is more challenging but provides the player bigger satisfaction and reward. 
 
+# Player AI
+AI in games can either be player or non-player, non-player AI refers to AI that does not do what the player does. For example a companion like Elizabeth in [Bioshock Infinite](https://bioshockinfinite.ghoststorygames.com/the-game) is non-player AI, whereas, a [[Minimax]] algorithm that controls a bot in a game of noughts and crosses is player AI. Games are often used as "testbeds" to test the performance of AI. 
+
 
 [1] Mateas, Michael. ["Expressive AI: Games and Artificial Intelligence."](http://steel.lcc.gatech.edu/~mateas/publications/MateasDIGRA2003.pdf) DiGRA Conference. 2003.
 
