@@ -1,5 +1,5 @@
 # Introduction
-Procedural content generation in games usually occurs during the runtime allowing every run of the game to feel new and different. In doing so increases the replayability of the game.
+Procedural content generation in games usually occurs during the runtime allowing every run of the game to feel new and different. In doing so increases the replayability of the game. One of the earliest uses of PCG was data compression allowing whole galaxies in _Elite_ to be explored as a larger map.[8] 
 
 # Types of PCG
 
@@ -57,3 +57,5 @@ Conference on. IEEE, 2016, pp. 397–404.
 [7] A. Laskov, “Level generation system for platform games based on a
 reinforcement learning approach,” MSc Thesis, School of Informatics
 The University of Edinburgh, 2009
+
+[8] Smith, Gillian. "An Analysis of the Role of Procedural Content Generation in Game Design." (2013).
