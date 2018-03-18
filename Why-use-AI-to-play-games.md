@@ -38,7 +38,7 @@ The use of AI in games has prompted many new and novel research questions. Deep 
 ## Why use AI to play games?
 The literal meaning of the title describes an AI component as the player of a game, using the controls and responding to the results. 
 
-Matthew Hausknecht et al saw video games as an ideal testing pool of many varied topologies. Complex enough that an AI can learn and yield meaningful results, yet simple enough to be represented by a small discrete action space. With a possible second player to explore multi-agent learning, and the ability to run at speeds many thousand of frames per second, the AI processes used were trained with little domain-specific knowledge to outperform human players on many games [9].
+Matthew Hausknecht saw video games as an ideal testing pool of many varied topologies. Complex enough that an AI can learn and yield meaningful results, yet simple enough to be represented by a small discrete action space. With a possible second player to explore multi-agent learning, and the ability to run at speeds many thousand of frames per second, the AI processes used were trained with little domain-specific knowledge to outperform human players on many games [9].
 
 A fascinating idea is that an AI could discover new ways of playing an established game. When AlphaGo played Lee Sodel (one of the world's best Go players) in the Deep-Mind Challenge, it played a move that no one recognised but was later described as "So beautiful" [10]. AlphaGo went on to win that game. With such an ancient game, it is not unreasonable to assume that all relevant moves have been discovered, but AlphaGo shows us that AI can discover new ways to play that can surprise us.
 
