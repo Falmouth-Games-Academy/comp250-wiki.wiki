@@ -49,6 +49,10 @@ Most games from the late 1970's and early 2000's required AI to immerse the play
 
 ***
 
+## Reward and/or experience
+AI can be tuned to enhance a player's immersion and/or to greatly reward them, creating varying experiences. However, it has to be done in a believable and calculated way to avoid having players fight perfect or crippled opponents, e.g. rather than having an enemy simply leave cover at random, consider having them leave cover depending on the player's proximity to them. [7] As a result, implementing imperfect AI is more challenging but provides the player bigger satisfaction and reward. 
+
+
 [1] Mateas, Michael. ["Expressive AI: Games and Artificial Intelligence."](http://steel.lcc.gatech.edu/~mateas/publications/MateasDIGRA2003.pdf) DiGRA Conference. 2003.
 
 [2] Stanley, Kenneth O., Bobby D. Bryant, and Risto Miikkulainen. ["Real-time neuroevolution in the NERO video game."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.196&rep=rep1&type=pdf) IEEE transactions on evolutionary computation 9.6 (2005): 653-668.
@@ -60,3 +64,6 @@ Most games from the late 1970's and early 2000's required AI to immerse the play
 [5] Ontanón, Santiago, et al. ["A survey of real-time strategy game ai research and competition in starcraft."](https://hal.archives-ouvertes.fr/file/index/docid/871001/filename/survey.pdf) IEEE Transactions on Computational Intelligence and AI in games 5.4 (2013): 293-311.
 
 [6] ["Networking and Online Games: Understanding and Engineering Multiplayer Internet Games"](https://books.google.co.uk/books?id=znUoeG5ulvQC&lpg=PA14&dq=doom+copies+sold&pg=PA14&redir_esc=y#v=onepage&q=doom%20copies%20sold&f=false)
+
+[7] ["Intelligent Mistakes: How to Incorporate Stupidity Into Your AI Code"](https://www.gamasutra.com/view/feature/132339/intelligent_mistakes_how_to_.php?print=1)
+
