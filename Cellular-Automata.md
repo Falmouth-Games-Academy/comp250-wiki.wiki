@@ -10,12 +10,17 @@ A one dimensional CA is governed by 256 different rules provided they conform to
 ## Game of Life
 
 ## Examples
+
 [Elementary Cellular Automata](http://mathworld.wolfram.com/ElementaryCellularAutomaton.html)
-[John Conway's Game of Life](https://bitstorm.org/gameoflife/) is an example of Cellular Automata
+
+[John Conway's Game of Life](https://bitstorm.org/gameoflife/)
+
 [Langton's Ant](http://www.langtonant.com/)
 
 ## Sources
 [Tables of Cellular Automaton Properties](http://www.stephenwolfram.com/publications/academic/cellular-automaton-properties.pdf)
+
 [Global properties of cellular automata](http://orangehelicopter.com/academic/papers/thesis.pdf)
+
 [Automorphisms of transition graphs for elementary cellular automata](http://www-users.cs.york.ac.uk/susan/bib/ss/nonstd/jca08.pdf)
 
