@@ -3,6 +3,7 @@ ANGELINA is smart in that she can take images and newspaper headings and form ru
 
 ## Sources
 https://www.technologyreview.com/s/609482/ai-is-dreaming-up-new-kinds-of-video-games/ - AI Is Dreaming Up New Kinds of Video Games [1]
+
 http://bgr.com/2018/01/21/angelina-game-ai/ - This gaming AI doesn’t play games, it builds them instead [2]
 
 [[Home]]
