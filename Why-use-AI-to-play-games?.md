@@ -29,7 +29,7 @@ An Enemy AI similarly requires careful balancing. It is obvious to state that a 
 
 ***
 
-## Research
+## Research avenues
 
 The use of AI in games has prompted many new and novel research questions. Deep learning challenges that once peaked at learning to master checkers [3] or Go [4], now have a large pool of scenarios with goal states and negative states to explore. Complex games such as _Starcraft_ [5] have become the new zenith of possible achievement. It is beneficial in research that these games are computer based with all of their rules and limits already encoded. The challenge becomes how to insert and inform an AI into a game and measure its success rather than painstakingly recreate a complex board game or real life scenario.
 
