@@ -29,7 +29,7 @@ The whole idea behind BT's is that everything is customizable and therefore we c
 However, we can quickly notice a key problem here, what if the priority of a task isn't fixed? For example, Task 1 has priority over Task 2 but under certain circumstances we want Task 2 to take priority. To resolve this problem we use Behavior Impulses which is a free-floating trigger which acts as a reference to another behaviour. The key here is to separate out the condition that affects both tasks desirability into an impulse, therefore, redirecting the current behavior to a different section of the tree.
 
 ## History
-
+Before behaviour trees game NPCs were programmed and tested using [finite state machines](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Finite-State-Machines)<br/>
 
 <br/><br/>
 [1] [Game AI Book - Subsection 2.2.2](http://gameaibook.org/book.pdf)<br/>
