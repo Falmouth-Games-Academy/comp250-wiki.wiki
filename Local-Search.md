@@ -15,5 +15,5 @@ Above is a diagram from a company that makes searching AI [2], it shows how loca
 
 Local search is used for many tasks one example used in artificial intelligence in games is Pac-Man [1]. So, when the ghosts in Pac-Man are chasing you they must make decisions of which way to go. To do that they can use local search finding the optimum route to trap the player in their path. The issue with local search is it doesn’t always find the best solution as shown in the diagram above so that does limit its uses but means it makes good at imitation of players in games.
 
-[1] Game AI Book - Subsection 2.2.1
+[1] Game AI Book - Subsection 2.4.2
 [2] http://www.smartdo.co/Software/index_e.html
