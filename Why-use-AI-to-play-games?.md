@@ -40,6 +40,8 @@ The literal meaning of the title describes an AI component as the player of a ga
 
 Matthew Hausknecht et al saw video games as an ideal testing pool of many varied topologies. Complex enough that an AI can learn and yield meaningful results, yet simple enough to be represented by a small discrete action space. With a possible second player to explore multi-agent learning, and the ability to run at speeds many thousand of frames per second, the AI processes used were trained with little domain-specific knowledge to outperform human players on many games [9].
 
+A fascinating idea is that an AI could discover new ways of playing an established game. When AlphaGo played Lee Sodel (one of the world's best Go players) in the Deep-Mind Challenge, it played a move that no one recognised but was later described as "So beautiful" [10]. AlphaGo went on to win that game. With such an ancient game, it is not unreasonable to assume that all relevant moves have been discovered, but AlphaGo shows us that AI can discover new ways to play that can surprise us.
+
 ***
 
 ## Why __not__ to use AI in games?
@@ -85,3 +87,5 @@ AI in games can either be player or non-player, non-player AI refers to AI that 
 [8] Blizzard Entertainment 2016, Overwatch, video game, PlayStation 4, Xbox One, Windows
 
 [9] Hausknecht, Matthew, et al. ["A neuroevolution approach to general atari game playing."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.494.7479&rep=rep1&type=pdf) IEEE Transactions on Computational Intelligence and AI in Games 6.4 (2014): 355-366.
+
+[10] Booch, Grady. ["It Is Cold. And Lonely."](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/7458768/#full-text-section) IEEE Software 33.3 (2016): 7-9.
