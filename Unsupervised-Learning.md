@@ -25,6 +25,9 @@ Frequent pattern mining is a set of techniques when the AI learns certain sets o
 ## Neural Networks
 From MarI/O - Machine Learning for Video Games it shows off a program someone wrote which user neural networks to learn how to play Mario from scratch knowing nothing about the game. It is very interesting as it shows off how it started off knowing nothing and managed to become one of the best players in the world. It did this by mapping out the squares where it could go and it had the eight buttons it could press and just kept on going through different combinations and figuring out what worked for the optimal time. It evolved just like humans do but at a much quicker rate.
 
+## Apriori Algorithm
+This is a type of algorithm for frequent item set mining. It looks for "anomalies, correlations, patterns, and trends to predict outcomes." [A beginner's tutorial on the apriori algorithm in data mining with R implementation] This is useful for example when data analysts are trying to predict sales and what else customers might be interested in. It produces rules which help it with it's decision making.
+
 http://gameaibook.org/book.pdf - Artificial Intelligence and Games
 
 http://www.kdd.org/kdd2016/topics/view/frequent-pattern-mining - Frequent Pattern Mining
@@ -32,5 +35,8 @@ http://www.kdd.org/kdd2016/topics/view/frequent-pattern-mining - Frequent Patter
 https://www.mathworks.com/discovery/unsupervised-learning.html - Unsupervised Learning
 
 https://www.youtube.com/watch?v=qv6UVOQ0F44 - MarI/O - Machine Learning for Video Games
+
+https://www.hackerearth.com/blog/machine-learning/beginners-tutorial-apriori-algorithm-data-mining-r-implementation/ - A beginner's tutorial on the apriori algorithm in data mining with R implementation
+
 
 * [[Home]]
