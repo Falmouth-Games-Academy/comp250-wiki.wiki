@@ -1,5 +1,8 @@
 ## **Introduction**
-There are many considerations that developers must take into account when creating games. Most importantly, ones that affect or contribute to the "flow" of the game. With the first of which, as noted Sean Baron, is that games need "concrete goals with manageable rules."[1] With the flow of the game breaking down if the player doesn't know the rules of the game.  
+There are many considerations that developers must take into account when creating games. Most importantly, ones that affect or contribute to the "flow" of the game. With the first of which, as noted Sean Baron, is that games need "concrete goals with manageable rules."[1] With the flow of the game breaking down if the player doesn't know the rules of the game.
+
+## Leveraging AI as a Design Tool  
+It's easy to think of an AI agent as the enemy or companion in a game, however they can also have a great use during the development cycle of a game. In terms of computational creativity this is still a quite new field of research but one interesting application of this research is the application of AI agents to assist in optimising the skill-depth of a game [6].
 
 ## Using AI to Complement the Game Experience
 AI should be used to support the experience of the game, and avoid breaking flow and immersion. This could mean adding  depth, challenge (in the case of enemies), humor, or aid the player in traversing through the game. If the AI doesn't fit into the game, which could mean being too complex in comparison to the rest of the game, it can break immersion for the player and detract from the experience. On the other hand, AI could hinder the progress for the player such as a "perfect" fps bot which headshots the player every time [5].
@@ -24,3 +27,4 @@ In the case of AI replacing a human opponent, watch how people play the game and
 * [3] [Artificial Intelligence in Game Design](http://ai-depot.com/GameAI/Design.html)
 * [4] [BACHARACH, M., 1989. Zero-sum Games. Game Theory, p.253.](https://books.google.co.uk/books?hl=en&lr=&id=utivCwAAQBAJ&oi=fnd&pg=PA253&ots=R05hjyB4ZW&sig=H7Pn8AR8SooI46OsypZEzATm-gA#v=onepage&q&f=false)
 * [5] [Less is More: Designing Awesome AI for Games - Kimberly Voll GDC Talk](https://youtu.be/1xWg54mdQos)
+* [6] [Evolving Game Skill-Depth using General Video Game AI Agents](https://arxiv.org/pdf/1703.06275.pdf)
