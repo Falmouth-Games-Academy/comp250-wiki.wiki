@@ -37,3 +37,4 @@ However, we can quickly notice a key problem here, what if the priority of a tas
 [4] [Synchronized Behavior Trees](https://takinginitiative.wordpress.com/2014/02/17/synchronized-behavior-trees/)<br/>
 [5] [GDC 2005 Proceeding: Handling Complexity in the Halo 2 AI](https://www.gamasutra.com/view/feature/130663/gdc_2005_proceeding_handling_.php)<br/>
 [6] [Behavior Trees](https://en.wikipedia.org/wiki/Behavior_tree#History)<br/>
+[7] [Behavior Trees in Robotics and AI] (https://arxiv.org/pdf/1709.00084.pdf)<br/>
