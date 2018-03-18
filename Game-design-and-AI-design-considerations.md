@@ -21,6 +21,8 @@ The player count is a simple yet highly useful characteristic to look at, as thi
 ## Process for Creating AI for Games
 In the case of AI replacing a human opponent, watch how people play the game and base behaviours off of this. Implement the most simple form of the AI, this applies to any AI. Since the behaviour of the AI is based purely on the perception of the player of the game, complex behaviours can be perceived even in simple implementations. Starting off too complex can result in these perceived complex behaviours being coded out. Once you've got this footing, fix anything that breaks the immersion and then iterate from there [5]. 
 
+Another way to create AI for games is to create an agent that contains a function that has learnt in a supervised manner. This is useful as it creates an agent that exhibits far fewer unexpected or completely unpredictable behaviours, which helps to maintain the players immersion. The [Supervised Learning] page contains more information on how an agent can learn in a supervised manner.
+
 ## **References** 
 * [1] Baron, S., 2012. Cognitive flow: the psychology of great game design. Gamasutra-The Art & Business of Making Games.
 * [2] [Game AI Book 3.2](http://gameaibook.org/book.pdf)
@@ -28,3 +30,4 @@ In the case of AI replacing a human opponent, watch how people play the game and
 * [4] [BACHARACH, M., 1989. Zero-sum Games. Game Theory, p.253.](https://books.google.co.uk/books?hl=en&lr=&id=utivCwAAQBAJ&oi=fnd&pg=PA253&ots=R05hjyB4ZW&sig=H7Pn8AR8SooI46OsypZEzATm-gA#v=onepage&q&f=false)
 * [5] [Less is More: Designing Awesome AI for Games - Kimberly Voll GDC Talk](https://youtu.be/1xWg54mdQos)
 * [6] [Evolving Game Skill-Depth using General Video Game AI Agents](https://arxiv.org/pdf/1703.06275.pdf)
+* [7] Miyashita, S., Lian, X., Zeng, X., Matsubara, T. and Uehara, K., 2017, June. Developing game AI agent behaving like human by mixing reinforcement learning and supervised learning. In Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD), 2017 18th IEEE/ACIS International Conference on (pp. 489-494). IEEE.
