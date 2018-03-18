@@ -30,6 +30,7 @@ However, we can quickly notice a key problem here, what if the priority of a tas
 
 ## History
 
+
 <br/><br/>
 [1] [Game AI Book - Subsection 2.2.2](http://gameaibook.org/book.pdf)<br/>
 [2] [Behavior Trees for AI and How They Work](https://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php)<br/>
