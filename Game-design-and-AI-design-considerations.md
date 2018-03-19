@@ -26,8 +26,8 @@ In the case of AI replacing a human opponent, watch how people play the game and
 
 Another way to create AI for games is to create an agent that contains a function that has learnt in a supervised manner. This is useful as it creates an agent that exhibits far fewer unexpected or completely unpredictable behaviors [7], which helps to maintain the players immersion. The [[Supervised Learning]] page contains more information on how an agent can learn in a supervised manner.
 
-##Engine Considerations
-As with any programming task, the restrictions that the engine and the target architecture must be taken into account, and using less demanding functions may improve the performance of the game, which in turn can better the players experience. One example of this is Source [9], the point of this paper was to show off their techniques for implementing an AI system that was both, inexpensive and emulated human behavior well, the most stand out technique they used to cut down on the demands of the system was to not implement "explicit path planning" but rather use "attractors", where they   
+## Engine Considerations
+As with any programming task, the restrictions that the engine and the target architecture must be taken into account, and using less demanding functions may improve the performance of the game, which in turn can better the players experience. One example of this is Source [9], the point of this paper was to show off their techniques for implementing an AI system that was both, inexpensive and emulated human behaviour well, the most stand out technique they used to cut down on the demands of the system was to not implement "explicit path planning" but rather use "attractors", where the AI pawns are attracted to places on the map such as door ways, which give them a similar amount of locomotion to that of an AI system equipped with a more advance path finding technique, for a lot less computing power.   
 
 ## **References** 
 * [1] Baron, S., 2012. Cognitive flow: the psychology of great game design. Gamasutra-The Art & Business of Making Games.
