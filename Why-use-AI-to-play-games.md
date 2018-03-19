@@ -46,6 +46,8 @@ In the popular real time strategy game [Starcraft 2](https://starcraft2.com/en-g
 
 AI playing games could also be used regarding testing and quality assurance, systematically trying every possible play far faster than a human player could. However environmental anomalies require a form of computer vision technology to recognise [11], and despite sophisticated pattern detection capabilities, humans are far better at grading what is fun and entertaining.
 
+In racing games genetic algorithms (see [[Evolutionary algorithms]]) are often used for finding the optimal racing line. In many of these games the player is given the option to show the racing line so that they can learn the track. Using an AI to learn the optimal racing line is much more efficient than using humans. [13]
+
 ***
 
 ## Why __not__ to use AI in games?
@@ -97,3 +99,6 @@ AI in games can either be player or non-player, non-player AI refers to AI that 
 [11] Nantes, Alfredo, Ross Brown, and Frederic Maire. ["A Framework for the Semi-Automatic Testing of Video Games."](http://www.aaai.org/Papers/AIIDE/2008/AIIDE08-033.pdf) AIIDE. 2008.
 
 [12] ["Using genetic algorithms to find Starcraft 2 build orders"](http://lbrandy.com/blog/2010/11/using-genetic-algorithms-to-find-starcraft-2-build-orders/)
+
+[13] L. Cardamone, D. Loiacono, P. L. Lanzi, and A. P. Bardelli, [“Searching for the
+optimal racing line using genetic algorithms”](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/5593330/) in Proceedings of the 2010 IEEE Conference on Computational Intelligence and Games, Aug 2010, pp. 388–394
