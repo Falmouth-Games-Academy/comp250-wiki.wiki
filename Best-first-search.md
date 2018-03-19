@@ -1,4 +1,4 @@
-## Definition:
+## What is it?
 
 Best-first search is an algorithm that explores a graph searching for one or more goal nodes, determining the best solution/path. The A* search algorithm is an example of a best-first search. They are often used for pathfinding in [combinatorial search](https://en.wikipedia.org/wiki/Combinatorial_search) (using these algorithms for solving instances of problems by exploring the large solution space of these instances, e.g. evaluating moves in chess). [1]
 ### Examples:
@@ -11,8 +11,14 @@ A previous research journal upon this topic can be found [here.](https://github.
 ## B* Algorithm
 B*, related to the A* search algorithm, is a search algorithm that finds the least-cost path from a given initial node to any goal node (out of one or more possible goals).
 
+### MM abstraction
+A hierarchical version of A*, where a new method to build automated, minimal-memory state abstractions to speed pathfinding has been presented [2] [3]. This method, with roughly 3% additional memory, provides a large reduction in computational costs, resulting in pathfinding working 100 times faster than using A* [3]. Additionally, it has been successfully implemented and proven to work in BioWare's title, "Dragon Age".
+
+
 ### References:
 
 [1] [Best-first search](https://en.wikipedia.org/wiki/Best-first_search)
 
 [2] [Game AI Book - Subsection 2.3.2](http://gameaibook.org/book.pdf)
+
+[3] [Memory-Efficient Abstractions for Pathfinding](https://pdfs.semanticscholar.org/1db7/68430053960134faff7707585b43c5140369.pdf)
