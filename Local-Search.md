@@ -22,7 +22,7 @@ Local search is used for many tasks one example used in artificial intelligence 
 
 
 
-### Ethical considerations with the future of AI
+# Ethical considerations with the future of AI
 
 Ethical consideration is very important with AI, on occasion it can have a negative ethical effect even when it was not intentional. This can be a multitude of things such as phycological impacts on people who play games. Even the late Steven Hawking shared his view that we need to be careful of AI [2]. 
 
