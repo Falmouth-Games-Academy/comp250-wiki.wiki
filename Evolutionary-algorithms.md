@@ -32,6 +32,10 @@ Each run through of the process increases the generation by one. The population 
 
 ![](https://i.imgur.com/QKxmUqB.gif)
 
+### Mutation
+
+Random mutation is used to slightly modify the offspring after crossover. The motivations for this is to avoid losing some genetic material forever and to stop premature convergence. [9] 
+
 ## Applications of Genetic Algorithms
 ### Snake [1]
 * Fitness is directly determined by the score.
@@ -97,3 +101,4 @@ mario behaviors through interactive evolution,” in 2016 IEEE Conference
 on Computational Intelligence and Games (CIG), Sept 2016, pp. 1–7
 * [7] Moriarty, David E., and Risto Miikkulainen. ["Forming neural networks through efficient and adaptive coevolution."](ftp://www.cs.utexas.edu/pub/neural-nets/papers/moriarty.ec98.pdf) Evolutionary Computation 5.4 (1997): 373-399.
 * [8] [Game AI Book - Subsection 2.4.2](http://gameaibook.org/book.pdf)<br/>
+* [9] D. Corus and P. S. Oliveto, "Standard Steady State Genetic Algorithms Can Hillclimb Faster than Mutation-only Evolutionary Algorithms", 2017, pp 1-1
