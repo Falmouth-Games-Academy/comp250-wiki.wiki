@@ -1,6 +1,6 @@
 ## What is it?
 
-Best-first search is an algorithm that explores a graph searching for one or more goal nodes, determining the best solution/path. The A* search algorithm is a well known example of best-first search. They are often used for pathfinding in [combinatorial search](https://en.wikipedia.org/wiki/Combinatorial_search) (using these algorithms for solving instances of problems by exploring the large solution space of these instances, e.g. evaluating moves in chess). [1]
+Best-first search is an algorithm that explores a graph searching for one or more goal nodes, determining the best solution/path. The A* search algorithm is a well known example of best-first search. They are often used for pathfinding in [combinatorial search](https://en.wikipedia.org/wiki/Combinatorial_search) (using these algorithms for solving instances of problems by exploring the large solution space of these instances, e.g. evaluating moves in chess, etc.). [1]
 ### Examples:
 
 ## A* Algorithm
