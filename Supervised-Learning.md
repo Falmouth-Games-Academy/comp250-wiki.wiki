@@ -33,7 +33,7 @@ Although we won't be going into immense detail on the inner workings of ANNs (th
 
 Artificial Neural Networks (ANNs) are a very exciting area of development for supervised learning and Artificial Intelligence in general. They have many 'real-world' applications such as drones [5], robotics, mobile and IoT (Internet of Things) devices [6]. ANNs have some major advantages when compared to other supervised learning approaches in areas that involve a large amount of input data, such as pattern recognition, speech and audio recognition and image recognition [1]. 
 
-## Support Vector Machines (SVNs)
+## Support Vector Machines (SVMs)
 
 Support Vector machines are another very common form of supervised learning. They are a **Binary Linear Classifier** which means they combine the methods of classification of both Binary and linear classification.
 
@@ -54,10 +54,16 @@ Binary classification is a method of classifying a set of data in to two separat
 Linear Classifiers use a linear combination of attributes in order to make a classification decision in order to sort different objects into categories. There are often many different kinds linear classifiers for any given pair of objects, however, the best linear classifier is the one with the greatest difference between each set of data [7]. The above image shows a few of the linear classifiers between the sets of data in blue. All of these are correct, however, the red line shows the linear classifier with the greatest distance between data, and is therefore the most correct linear classifier.
 ***
 
-Similarly to ANNs, SVNs create a hyperlane that divides the input space [1]. This acts much like the line in the above diagrams, splitting the input types.
+Similarly to ANNs, SVMs create a hyperlane that divides the input space [1]. This acts much like the line in the above diagrams, splitting the input types. It maintains the Maximum-Margin, which is the greatest distance from any training point (the same as a linear classifier). This allows the data to be split in the most correct way. However, SVMs can also  deal with non-linear classification too. They do this by creating **kernels** which behave like an individual SVM. 
+
+### Advantages of SVMs
+
+SVMs are at their most useful when dealing with data sets that are very large, but at the same time very sparse [1]. Examples of these are handwriting recognition [8] and facial recognition [9]. While the handwriting recognition uses a modified version of an SVM, the facial recognition uses a binary SVM to obtain a 95.62% accuracy [9] This shows that SVMs can be a very effective supervised AI.
 ***
 
+## Decision Tree Learning
 
+Decision tree learning attempts to map input attributes to their respective outputs. The input attributes are mapped to the nodes of the tree and the outputs are the leaves of the tree [1]. They can be very useful for evaluating things, such as images [10] and predicting behaviours. The goal of Decision tree learning is to create a mapping that predicts outputs based on certain inputs. It will learn this by giving each branch a weighting and then it will only go on to any child nodes or leaves once that weight has been fulfilled [1]. The most common approach for learning trees is a recursive top-down approach. This means that it follows an almost greedy approach [1]. As with the two previous approaches to supervised learning, Decision tree learning requires data to be trained on. The more training undertaken, the more correct the AI agent will be.
 
 
 
@@ -77,3 +83,9 @@ Similarly to ANNs, SVNs create a hyperlane that divides the input space [1]. Thi
 [6] Liu, T., Jiang, L., Jin, Y., Quan, G. and Wen, W., 2018, January. PT-spike: A precise-time-dependent single spike neuromorphic architecture with efficient supervised learning. In Design Automation Conference (ASP-DAC), 2018 23rd Asia and South Pacific (pp. 568-573). IEEE.
 
 [7] Smola, A and Vishwanathan, S.V.N., 2008, ["INTRODUCTION TO MACHINE LEARNING"] (http://alex.smola.org/drafts/thebook.pdf),  University Press, Cambridge
+
+[8] Guerbai, Y., Chibani, Y. and Hadjadji, B., 2017, November. Handwriting gender recognition system based on the one-class support vector machines. In Image Processing Theory, Tools and Applications (IPTA), 2017 Seventh International Conference on (pp. 1-5). IEEE.
+
+[9] Gautam, G., Choudhary, K., Chatterjee, S. and Kolekar, M.H., 2017, December. Facial expression recognition using krawtchouk moments and support vector machine classifier. In Image Information Processing (ICIIP), 2017 Fourth International Conference on (pp. 1-6). IEEE.
+
+[10] Liu, H., Cocea, M. and Ding, W., 2017, March. Decision tree learning based feature evaluation and selection for image classification. In International conference on machine learning and cybernetics, Ningbo.
