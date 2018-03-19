@@ -25,7 +25,10 @@ Companion AI is regularly used in games as a NPC sidekick. Usually the companion
 ### Enemy AI
 An Enemy AI similarly requires careful balancing. It is obvious to state that a more efficient enemy will make the game harder, but there are many other options to consider. Should the enemy learn from the player to better fight them later, or how quickly should an enemy react to a player's input etc? Often an AI director is employed to pass the AI particular information as it needs it.
 
-[Alien: isolation](http://www.alienisolation.com/) supposedly uses the behaviour director system which continuously keeps track of the player and passes information to the behaviour tree blackboard. It has been received very well, and is better explained in this [PCGamesN developer interview](https://www.pcgamesn.com/interview-creative-assembly-alien-isolations-terrifying-alien-ai), or [this Kotaku article](https://kotaku.com/alien-isolations-artificial-intelligence-was-good-too-1714227179), or [even this Kotaku article](https://kotaku.com/how-the-alien-in-alien-isolation-works-1585594283).
+[Alien: isolation](http://www.alienisolation.com/) supposedly uses the behaviour director system which continuously keeps track of the player and passes information to the behaviour tree blackboard. It has been received very well and is better explained in this [PCGamesN developer interview](https://www.pcgamesn.com/interview-creative-assembly-alien-isolations-terrifying-alien-ai), or [this Kotaku article](https://kotaku.com/alien-isolations-artificial-intelligence-was-good-too-1714227179), or [even this Kotaku article](https://kotaku.com/how-the-alien-in-alien-isolation-works-1585594283).
+
+### Tutorial AI
+This kind of AI can be used to control how and when the player receives tutorial help. For example, if the player can't pass a particular obstacle, a tooltip or voice line might activate to help the player overcome the obstacle. Using AI in this way can reduce the amount of tutorial help given to players who don't need it. Another example could be if the player is lost and hasn't been going the right way, an indicator might appear to show them which way they're meant to be headed. 
 
 ***
 
