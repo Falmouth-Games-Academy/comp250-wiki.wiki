@@ -42,6 +42,8 @@ Video games can be an ideal testing pool of many varied topologies. Complex enou
 
 A fascinating idea is that an AI could discover new ways of playing an established game. When AlphaGo played Lee Sodel (one of the world's best Go players) in the Deep-Mind Challenge, it played a move that no one recognised but was later described as "So beautiful" [10]. AlphaGo went on to win that game. With such an ancient game, it is not unreasonable to assume that all relevant moves have been discovered, but AlphaGo shows us that AI can discover new ways to play that can surprise us.
 
+In the popular real time strategy game Starcraft 2 a player built a genetic algorithm to find the optimal build order. A build order refers to the exact opening steps you take early in the game that best supports the strategy you are trying to conduct. Using a genetic algorithm to play the game it found efficient ways of reaching certain objectives that players had not discovered before. The build orders discovered by this algorithm were posted online and created some controversy as players who used these in games gained an advantage.
+
 AI playing games could also be used regarding testing and quality assurance, systematically trying every possible play far faster than a human player could. However environmental anomalies require a form of computer vision technology to recognise [11], and despite sophisticated pattern detection capabilities, humans are far better at grading what is fun and entertaining.
 
 ***
@@ -93,3 +95,5 @@ AI in games can either be player or non-player, non-player AI refers to AI that 
 [10] Booch, Grady. ["It Is Cold. And Lonely."](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/7458768/#full-text-section) IEEE Software 33.3 (2016): 7-9.
 
 [11] Nantes, Alfredo, Ross Brown, and Frederic Maire. ["A Framework for the Semi-Automatic Testing of Video Games."](http://www.aaai.org/Papers/AIIDE/2008/AIIDE08-033.pdf) AIIDE. 2008.
+
+[12] ["Using genetic algorithms to find Starcraft 2 build orders"](http://lbrandy.com/blog/2010/11/using-genetic-algorithms-to-find-starcraft-2-build-orders/)
