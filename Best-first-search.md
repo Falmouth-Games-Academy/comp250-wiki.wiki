@@ -15,7 +15,7 @@ B*, related to the A* search algorithm, is a search algorithm that finds the lea
 A hierarchical version of A*, where a new method to build automated, minimal-memory state abstractions to speed pathfinding has been presented [2] [3]. This method, with roughly 3% additional memory, provides a large reduction in computational costs, resulting in pathfinding working 100 times faster than using A* [3]. Additionally, it has been successfully implemented and proven to work in BioWare's title, "Dragon Age".
 
 ***
-As stated above, best-first search can also be used for planning in addition to navigation, where it takes the dynamic state of the world into account [2]. This has been demonstrated by the 2009 Mario AI Competition winner, R. Baumgarten. [4]
+As stated above, best-first search can also be used for planning in addition to navigation, where it takes the dynamic state of the world into account [2]. This has been demonstrated by the 2009 Mario AI Competition winner, R. Baumgarten as shown in the image below. [4]
 
 ![Mario](https://image.ibb.co/nhaUuc/unknown.png)
 
