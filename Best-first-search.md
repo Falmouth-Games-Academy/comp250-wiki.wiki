@@ -21,7 +21,7 @@ As stated above, best-first search can also be used for planning in addition to 
 
 *Image taken from reference [[2](http://gameaibook.org/book.pdf)] and [[4](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?arnumber=5586133)]*.
 
-The red lines indicate the potential paths that the controller considers, updating itself upon detection of obstacles at the right-hand side of the screen. 
+The red lines indicate the potential paths that the A* controller considers, updating itself upon detection of obstacles at the right-hand side of the screen. 
 
 For clarity, here's the video illustrating this by Baumgarten himself:
 
