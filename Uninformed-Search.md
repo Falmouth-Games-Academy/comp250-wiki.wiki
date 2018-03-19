@@ -10,7 +10,7 @@ BFS is an example of Uninformed search where it explores all actions in a single
 
 ### Depth-first search
 
-The opposite of BFS, DFS is a search algorithm that explores each branch as far as possible before backtracking to another. When it reaches a terminal node, DFS advances up the list of visited nodes until it finds one which has unexplored actions
+The opposite of BFS, DFS is a search algorithm that explores each branch as far as possible before backtracking to another. When it reaches a terminal node, DFS advances up the list of visited nodes until it finds one containing unexplored actions [2].
 
 ### References:
 
