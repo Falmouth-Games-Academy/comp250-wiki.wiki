@@ -27,7 +27,7 @@ Common coupling is where methods are coupled by the data they accsess[2]
 
 Before using a PCG algorithm one must first check for any of the types of coupling described above. The result of a map containing coupling may show undesired behaviour or not work at all depending on the type of coupling present in the system.
 
-# Mixed-Initiative PCG
+# Mixed-Initiative
 Mixed-Initiative Procedural Generation is AI-assisted game design. It is a set of tools made for the designers that suggests, produces, evaluates, modifies, and selects creative outputs in response to the other.[5]  
 There are two types of mixed-initiative design one where the humans think of an idea and use a computer to help with the idea, and the second where the computer generates the content and humans curate it. This solution is often times the best of both worlds where you get the quick iterative design that comes with procedural generation but you do not get the most common criticism of procedurally generated levels that being "This doesn't feel fun to play, this feels bland[6]".  
 Since the designer is the one in control of what makes it into the game, it ends up being the best of what a randomly generated level, a piece of art or character can offer, instead of the hundreds of bland and uninteresting levels that could be created if a PCG is left unchecked.
@@ -37,8 +37,12 @@ tools, can augment the creativity of individual human creators"[4].
 # Autonomous
 Arguably, the most common type of content generation is Autonomous PCG. This is where the generation algorithm does not consider the designer during the creation process [4]. An interesting blend of Autonomous PCG and mixed-initiative would be to combine an autonomous system with a reinforcement-learning algorithm. By definition, mixed-initiative PCG requires some human input either at the beginning or the end of the generation process. This requires the designer to be more hands-on with the generation process. To my knowledge, Reinforcement-learning techniques applied in conjunction with PCG are not seen in the game development industry. Researchers suggest that doing the traditional evaluative feedback at the end of a complete level generation is undesirable. Instead, providing incremental rewards to the RL algorithm, during content creation is more likely to produce a desired terminal state.[7] 
 
+# Experience-Driven
+Experience-Driven PCG is when the generation adapts throughout the game being played. For example, If you can track that a player prefers to use one particular gun you would start spawning enemies based on that, enemies that are hard to kill with that gun if you want the player to try other guns or enemies that are satisfying/easy to kill if you want the player to have a more fun experience. This way you can tailor the gameplay directly for the player, and what kind of experience everyone is going to have.  
+This doesn't have to be limited to the enemies reacting to the player, but the world, the items, the colors and lighting could change based on what the player is doing.  
+
 # References
-[1] F. Kayali and J. Schuh, “Retro evolved: Level design practice exemplified by
+[1] F. Kayali and J. Schuh, “Retro Evolved: Level design practice exemplified by
 the contemporary retro game,” in Proceedings of DiGRA 2011 Conference: Think
 Design Play, 2011.
 
