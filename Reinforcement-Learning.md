@@ -10,7 +10,7 @@ Agents have a directive, a goal. This allows them to perceive what is a successf
 
 
 # Markov decision processes(MDPs)
-Within the research field of RL, the theory of Markov decision processes frequently appears.
+Within the research field of RL, the theory of Markov decision processes frequently appears. An MDP is a stochastic decision process where the cost of transition to the decision maker is only dependent on the state of the system and the action of the decision maker (RL algorithm)[7].
 
 
 # Limitations
@@ -31,3 +31,5 @@ Press, 1998.
 [5] A. Laskov, “Level generation system for platform games based on a reinforcement learning approach,” MSc Thesis, School of Informatics The University of Edinburgh, 2009
 
 [6] Moore, A. W., & Atkeson, C. G. (1993). Prioritized sweeping: Reinforcement learning with less data and less time. Machine learning, 13(1), 103-130.
+
+[7]Puterman, Martin L. "Markov decision processes." Handbooks in operations research and management science 2 (1990): 331-434.
