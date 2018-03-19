@@ -1,7 +1,6 @@
 ## Definition:
 
-Best-first search is an algorithm that explores a graph searching for one or more goal nodes, determining the best solution/path. The A* search algorithm is an example of a best-first search, as is B*. These are often used for pathfinding in [combinatorial search](https://en.wikipedia.org/wiki/Combinatorial_search) (using these algorithms for solving instances of problems by exploring the large solution space of these instances, e.g. evaluating moves in chess). Neither A* nor B* is a [greedy best-first search](https://en.wikipedia.org/wiki/Greedy_algorithm) as they incorporate the distance from the start in addition to estimated distances to the goal.
-
+Best-first search is an algorithm that explores a graph searching for one or more goal nodes, determining the best solution/path. The A* search algorithm is an example of a best-first search. They are often used for pathfinding in [combinatorial search](https://en.wikipedia.org/wiki/Combinatorial_search) (using these algorithms for solving instances of problems by exploring the large solution space of these instances, e.g. evaluating moves in chess). [1]
 ### Examples:
 
 ## A* Algorithm
@@ -15,3 +14,4 @@ B*, related to the A* search algorithm, is a search algorithm that finds the lea
 ### References:
 
 [1] [Best-first search](https://en.wikipedia.org/wiki/Best-first_search)
+[2] [Game AI Book - Subsection 2.3.2](http://gameaibook.org/book.pdf)
