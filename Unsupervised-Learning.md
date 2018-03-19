@@ -29,6 +29,9 @@ From MarI/O - Machine Learning for Video Games it shows off a program someone wr
 ## Apriori Algorithm
 This is a type of algorithm for frequent item set mining. It looks for "anomalies, correlations, patterns, and trends to predict outcomes" [5]. This is useful for example when data analysts are trying to predict sales and what else customers might be interested in. It produces rules which help it with it's decision making [5].
 
+## Uses of unsupervised Learning
+This book lists a few examples of how unsupervised learning can be applied to Ms Pac Man [Artificial Intelligence and Games](http://gameaibook.org/book.pdf)
+
 http://gameaibook.org/book.pdf - Artificial Intelligence and Games [1]
 
 http://www.kdd.org/kdd2016/topics/view/frequent-pattern-mining - Frequent Pattern Mining [2]
