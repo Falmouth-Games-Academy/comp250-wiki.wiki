@@ -4,9 +4,13 @@ Uninformed search algorithms operate in a brute-force manner that is void of any
 
 ## Examples:
 
-### Breadth-First Search
+### Breadth-first Search
 
 BFS is an example of Uninformed search where it explores all actions in a single node before expanding to adjacent nodes [2].
+
+### Depth-first search
+
+The opposite of BFS, DFS is a search algorithm that explores each branch as far as possible before backtracking to another. When it reaches a terminal node, DFS advances up the list of visited nodes until it finds one which has unexplored actions
 
 ### References:
 
