@@ -32,6 +32,8 @@ This is a type of algorithm for frequent item set mining. It looks for "anomalie
 ## Uses of unsupervised Learning
 This book lists a few examples of how unsupervised learning can be applied to Ms Pac Man [Artificial Intelligence and Games](http://gameaibook.org/book.pdf)
 
+## Sources
+
 http://gameaibook.org/book.pdf - Artificial Intelligence and Games [1]
 
 http://www.kdd.org/kdd2016/topics/view/frequent-pattern-mining - Frequent Pattern Mining [2]
