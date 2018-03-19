@@ -7,6 +7,8 @@ One reason for AI is to provide a challenge to the player. When used to create a
 
 Similar to game physics, game AI is a source of behaviour actions within a game. It operates as the interface between the desired behaviour and the technical implementation defining a _design space_ of opportunities and constraints for a representation of a behaviour [1]. How a designer defines the intentional behaviour strongly influences the game. Abstracting the desired behaviour from the technical algorithm places more control into the hands of the designers, away from the sometimes less artistic, pragmatic algorithm-writing mindset of a programmer. AI visual scripting such as [behaviour trees](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Behavior-Trees) can be a very useful tool in this abstraction, as a non technical team member can reasonably easily paper prototype pseudo behaviours from which a programmer can decipher and encode the required algorithms.
 
+The more realistic the AI feels in a game, the more immersed the player will feel, which hopefully leads to a better playing experience.
+
 ***
 
 ## Examples
