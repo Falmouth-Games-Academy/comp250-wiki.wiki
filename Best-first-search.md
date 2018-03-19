@@ -14,4 +14,5 @@ B*, related to the A* search algorithm, is a search algorithm that finds the lea
 ### References:
 
 [1] [Best-first search](https://en.wikipedia.org/wiki/Best-first_search)
+
 [2] [Game AI Book - Subsection 2.3.2](http://gameaibook.org/book.pdf)
