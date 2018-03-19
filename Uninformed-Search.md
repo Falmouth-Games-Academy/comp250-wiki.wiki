@@ -1,6 +1,6 @@
 # Uninformed Search
 ## Definition
-Uninformed search algorithms operate in a brute-force manner that is void of any specific information/knowledge about the goal [1].
+Uninformed search algorithms operate in a brute-force manner that is void of any specific information/knowledge about the goal [1], it builds a search tree to do this [3]
 
 ## Examples:
 
@@ -17,3 +17,5 @@ The opposite of BFS, DFS is a search algorithm that explores each branch as far 
 [1] [Best-first search](https://en.wikipedia.org/wiki/Best-first_search)
 
 [2] [Game AI Book - Subsection 2.3.2](http://gameaibook.org/book.pdf)
+
+[3] [Uninformed Search](http://cs.lmu.edu/~ray/notes/usearch/)
