@@ -6,6 +6,7 @@ It's easy to think of an AI agent as the enemy or companion in a game, however t
 
 ## Using AI to Complement the Game Experience
 AI should be used to support the experience of the game, and avoid breaking flow and immersion. This could mean adding  depth, challenge (in the case of enemies), humor, or aid the player in traversing through the game. If the AI doesn't fit into the game, which could mean being too complex in comparison to the rest of the game, it can break immersion for the player and detract from the experience. On the other hand, AI could hinder the progress for the player such as a "perfect" fps bot which headshots the player every time [5].
+
 Making the AI behave more like a human can also improve both how well the AI operates, and how immersive the experience is for the player. As described in source [8], in the context of a racing game, human players constantly make small adjustments to the car while they are driving, such as steering and throttle inputs to keep the car within the limits of the track, and thus the AI should also mimic these small inputs as they both can improve how well they'll perform the in the race and look much more realisitic to the human players. 
 
 ## **Characteristics**
