@@ -37,5 +37,21 @@ each of these cells.
 ## Advanced methods for fractal noise generation
 ### Perlin noise
 
+Perlin noise is a type gradient noise developed to create more realistic computer graphics. It was created by Ken Perlin and was formalized in his paper _An image Synthesizer._ in 1985. It is mostly used to create procedural textures. 
+
+Perlin noise tries to solve the problem that random noise generators face, which is that each randomly generated number has no relation to the previous randomly generated number. This means that the noise generated (when put into a graph) is very jagged. Perlin noise aims to create a random numbers which have relation to each other (which will then allow for a smooth graph to be created but will still be random).
+
+### How does Perlin noise work
+
+1. Given an input (for example time), a random number will be generated. 
+2. Using this random number a new random number will be generated. This number will be related to the previous random number. (Example: randomNum = 0.3, newRanNum = 0.4, alternateNewRanNum = 0.2).
+3. Repeat.
+
+Visual example:
+
+![](https://media.giphy.com/media/QTYtaY55ZsfC0/giphy.gif)
+
 # Sources
-*[1] [Artificial Intelligence and Games by Georgios N. Yannakakis and Julian Togelius](http://gameaibook.org/book.pdf)http://gameaibook.org/book.pdf
+* [1] [Artificial Intelligence and Games by Georgios N. Yannakakis and Julian Togelius](http://gameaibook.org/book.pdf)http://gameaibook.org/book.pdf
+
+* [2] [An image Synthesizer](https://dl-acm-org.ezproxy.falmouth.ac.uk/citation.cfm?id=325247)
