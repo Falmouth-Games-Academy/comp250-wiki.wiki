@@ -13,6 +13,7 @@ Making the AI behave more like a human can also improve both how well the AI ope
 
 When deciding what kind of AI we want to implement in our game we to have a thorough understanding of the characteristics of both the game and the algorithms we could potentially use. With these in mind, we can easily determine the most effective algorithm for each scenario. In many games the AI you will require must behave as a human player would. Often the best technique for this is to use a [[Supervised Learning]] technique, using past player data to allow the agent to learn how to play like a human player. <br/><br/>
 
+
 ## Player Count
 The player count is a simple yet highly useful characteristic to look at, as this can instantly exclude certain algorithms. Various algorithms can be super useful or relatively unusable depending on player count[2].
 
@@ -23,7 +24,10 @@ The player count is a simple yet highly useful characteristic to look at, as thi
 ## Process for Creating AI for Games
 In the case of AI replacing a human opponent, watch how people play the game and base behaviours off of this. Implement the most simple form of the AI, this applies to any AI. Since the behaviour of the AI is based purely on the perception of the player of the game, complex behaviours can be perceived even in simple implementations. Starting off too complex can result in these perceived complex behaviours being coded out. Once you've got this footing, fix anything that breaks the immersion and then iterate from there [5]. In many cases game designers will cheat and create an illusion of intelligence. Players will perceive an NPC to be intelligent although the code controlling it is very simple. [2]
 
-Another way to create AI for games is to create an agent that contains a function that has learnt in a supervised manner. This is useful as it creates an agent that exhibits far fewer unexpected or completely unpredictable behaviours [7], which helps to maintain the players immersion. The [[Supervised Learning]] page contains more information on how an agent can learn in a supervised manner.
+Another way to create AI for games is to create an agent that contains a function that has learnt in a supervised manner. This is useful as it creates an agent that exhibits far fewer unexpected or completely unpredictable behaviors [7], which helps to maintain the players immersion. The [[Supervised Learning]] page contains more information on how an agent can learn in a supervised manner.
+
+##Engine Considerations
+As with any programming task, the restrictions that the engine and the target architecture must be taken into account, and using less demanding functions may improve the performance of the game, which in turn can better the players experience. One example of this is Source [9], the point of this paper was to show off their techniques for implementing an AI system that was both, inexpensive and emulated human behavior well, the most stand out technique they used to cut down on the demands of the system was to not implement "explicit path planning" but rather use "attractors", where they   
 
 ## **References** 
 * [1] Baron, S., 2012. Cognitive flow: the psychology of great game design. Gamasutra-The Art & Business of Making Games.
@@ -34,3 +38,4 @@ Another way to create AI for games is to create an agent that contains a functio
 * [6] [Evolving Game Skill-Depth using General Video Game AI Agents](https://arxiv.org/pdf/1703.06275.pdf)
 * [7] Miyashita, S., Lian, X., Zeng, X., Matsubara, T. and Uehara, K., 2017, June. Developing game AI agent behaving like human by mixing reinforcement learning and supervised learning. In Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD), 2017 18th IEEE/ACIS International Conference on (pp. 489-494). IEEE.
 * [8] Chan, M.T., Chan, C. and Gelowitz, C., 2016, August. [Development of a cognitive vehicle system for simulation of driving behavior. In Cognitive Informatics & Cognitive Computing](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/7862065/) (ICCI* CC), 2016 IEEE 15th International Conference on (pp. 383-387). IEEE.
+* [9] Khoo, A. and Zubek, R., 2002. Applying inexpensive AI techniques to computer games. IEEE Intelligent Systems, 17(4), pp.48-53.
