@@ -7,8 +7,6 @@ One reason for AI is to provide a challenge to the player. When used to create a
 
 Similar to game physics, game AI is a source of behaviour actions within a game. It operates as the interface between the desired behaviour and the technical implementation defining a _design space_ of opportunities and constraints for a representation of a behaviour [1]. How a designer defines the intentional behaviour strongly influences the game. Abstracting the desired behaviour from the technical algorithm places more control into the hands of the designers, away from the sometimes less artistic, pragmatic algorithm-writing mindset of a programmer. AI visual scripting such as [behaviour trees](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Behavior-Trees) can be a very useful tool in this abstraction, as a non technical team member can reasonably easily paper prototype pseudo behaviours from which a programmer can decipher and encode the required algorithms.
 
-The more realistic the AI feels in a game, the more immersed the player will feel, which hopefully leads to a better playing experience.
-
 ***
 
 ## Examples
@@ -28,6 +26,8 @@ Companion AI is regularly used in games as a NPC sidekick. Usually the companion
 An Enemy AI similarly requires careful balancing. It is obvious to state that a more efficient enemy will make the game harder, but there are many other options to consider. Should the enemy learn from the player to better fight them later, or how quickly should an enemy react to a player's input etc? Often an AI director is employed to pass the AI particular information as it needs it.
 
 [Alien: isolation](http://www.alienisolation.com/) supposedly uses the behaviour director system which continuously keeps track of the player and passes information to the behaviour tree blackboard. It has been received very well and is better explained in this [PCGamesN developer interview](https://www.pcgamesn.com/interview-creative-assembly-alien-isolations-terrifying-alien-ai), or [this Kotaku article](https://kotaku.com/alien-isolations-artificial-intelligence-was-good-too-1714227179), or [even this Kotaku article](https://kotaku.com/how-the-alien-in-alien-isolation-works-1585594283).
+
+What differentiates [DOOM (2016)](https://doom.com/en-us/) AI from other common AI is that the actual characters feel alive through animation. Jake Campbell AI developer at ID software gave a great [GDC talk](https://www.youtube.com/watch?v=3lO1q8mQrrg) going into depth on the way AI directly affects the animation of the characters. This shows that everything in Enemy AI isn't just about its Intelligence, but also its manuerisms. If the enemy has preset static animations its going to feel less realistic, compared to it reacting to being shot in the leg or arm or you moving out of the way and it turning its head to face you.
 
 ### Tutorial AI
 This kind of AI can be used to control how and when the player receives tutorial help. For example, if the player can't pass a particular obstacle, a tooltip or voice line might activate to help the player overcome the obstacle. Using AI in this way can reduce the amount of tutorial help given to players who don't need it. Another example could be if the player is lost and hasn't been going the right way, an indicator might appear to show them which way they're meant to be headed. 
