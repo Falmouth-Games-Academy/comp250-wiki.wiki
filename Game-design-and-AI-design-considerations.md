@@ -10,7 +10,7 @@ Making the AI behave more like a human can also improve both how well the AI ope
 
 ## **Characteristics**
 
-When deciding what kind of AI we want to implement in our game we to have a thorough understanding of the characteristics of both the game and the algorithms we could potentially use. With these in mind, we can easily determine the most effective algorithm for each scenario. <br/><br/>
+When deciding what kind of AI we want to implement in our game we to have a thorough understanding of the characteristics of both the game and the algorithms we could potentially use. With these in mind, we can easily determine the most effective algorithm for each scenario. In many games the AI you will require must behave as a human player would. Often the best technique for this is to use a [[Supervised Learning]] technique, using past player data to allow the agent to learn how to play like a human player. <br/><br/>
 
 ## Player Count
 The player count is a simple yet highly useful characteristic to look at, as this can instantly exclude certain algorithms. Various algorithms can be super useful or relatively unusable depending on player count[2].
