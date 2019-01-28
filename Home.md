@@ -1,0 +1,8 @@
+# COMP250 Artificial Intelligence Research Wiki
+
+Welcome to the research wiki for COMP250!
+
+**Students**: This is *your* wiki to edit as you see fit. Create pages for individual topics, and edit this home page to provide structured links to the wiki content.
+
+[Suggested readings and topic assignments](https://docs.google.com/spreadsheets/d/1-6gOWY_6RJI1kkGI2WaaJyKVOtyFrbITTQxlCRVDbpo/edit?usp=sharing)
+
