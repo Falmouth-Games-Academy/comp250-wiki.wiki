@@ -1,2 +1,10 @@
 ## Approaches to utility AI
-There are two main types of approaches to utility AI. Absolute utility and relative utility. The first is evaluates every options and uses the option with the highest priority, The second again evaluates priority of each option and gives them a probability in which that option will be chosen. Using these two approaches you can create a dual utility reasoner which assigns two. A priority value/rank and probability/weight. [More detail](https://course.ccs.neu.edu/cs5150f13/readings/dill_designpatterns.pdf)
+There are two main types of approaches to utility AI. Absolute utility and relative utility. The first is evaluates every options and uses the option with the highest priority, The second again evaluates priority of each option and gives them a probability in which that option will be chosen. Using these two approaches you can create a dual utility reasoner which assigns two. A priority value/rank and probability/weight. It is also known as weight-based random or weighted random. [More detail](https://course.ccs.neu.edu/cs5150f13/readings/dill_designpatterns.pdf)
+
+## Different curves
+There are different ways to create curves to affect the weight and or rank given to an option for the AI to take.
+Sources: [At-a-glance](https://alastaira.wordpress.com/2013/01/25/at-a-glance-functions-for-modelling-utility-based-game-ai/)
+[Utility Theory](http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf)
+
+## Vs Behaviour trees
+[Are Behavior Trees a Thing of the Past](https://www.gamasutra.com/blogs/JakobRasmussen/20160427/271188/Are_Behavior_Trees_a_Thing_of_the_Past.php), looks at how behaviour trees differ to utility based AI. The author(s) note that behaviour trees are harder to maintain as they are more error prone and hard to debug. On the other hand, utility based AI could still be improved upon with machine learning but at the time of the article, games have yet to implement that. However, games have been using utility based AI for a while: Killzone 2, F.E.A.R, Civilization, Quake bots.
