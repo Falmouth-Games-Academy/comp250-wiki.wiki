@@ -5,6 +5,9 @@ Unsupervised learning is a branch of machine learning in which the AI algorithm 
 
 # Clustering
 
+![K-means Clustering](https://www.iotforall.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-17-at-8.10.14-PM.png)  
+*K-means Clustering*
+
 # Frequent Pattern Mining
 
 # References
