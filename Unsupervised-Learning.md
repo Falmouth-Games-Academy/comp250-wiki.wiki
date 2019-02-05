@@ -11,10 +11,10 @@ Unsupervised learning is a branch of machine learning in which the AI algorithm 
 # Frequent Pattern Mining
 
 # References
-Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games
-Unsupervised Machine Learning - https://www.datarobot.com/wiki/unsupervised-machine-learning/
-Unsupervised Learning Definition - https://whatis.techtarget.com/definition/unsupervised-learning
-D. O. Hebb. The Organization of Behavior. Wiley, New York, 1949.
+Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games <br/>
+Unsupervised Machine Learning - https://www.datarobot.com/wiki/unsupervised-machine-learning/ <br/>
+Unsupervised Learning Definition - https://whatis.techtarget.com/definition/unsupervised-learning <br/>
+D. O. Hebb. The Organization of Behavior. Wiley, New York, 1949. <br/>
 W. Ross Ashby. Principles of the self-organizing system. In Facets of Systems Science, pages
-521–536. Springer, 1991.
-https://www.iotforall.com/machine-learning-crash-course-unsupervised-learning/
+521–536. Springer, 1991. <br/>
+https://www.iotforall.com/machine-learning-crash-course-unsupervised-learning/ <br/>
