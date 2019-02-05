@@ -17,3 +17,4 @@ Unsupervised Learning Definition - https://whatis.techtarget.com/definition/unsu
 D. O. Hebb. The Organization of Behavior. Wiley, New York, 1949.
 W. Ross Ashby. Principles of the self-organizing system. In Facets of Systems Science, pages
 521–536. Springer, 1991.
+https://www.iotforall.com/machine-learning-crash-course-unsupervised-learning/
