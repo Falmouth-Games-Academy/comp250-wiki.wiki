@@ -1,0 +1,16 @@
+# Overview
+
+Unsupervised learning is a branch of machine learning in which the AI algorithm is trained using uncategorised, unclassified input data to find structure in the data, such as clustering or grouping. Unlike with supervised learning, the AI algorithm does not have access to a target output, this allows the algorithm to act on information unguided. Unsupervised learning systems instead search for similarities in the data and react based on the presence or absence of these similarities in each new piece of data. These systems try to infer patterns from a dataset, therefore the best time to use unsupervised machine learning is when you don't have data on desired outcomes.
+
+
+# Clustering
+
+# Frequent Pattern Mining
+
+# References
+Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games
+Unsupervised Machine Learning - https://www.datarobot.com/wiki/unsupervised-machine-learning/
+Unsupervised Learning Definition - https://whatis.techtarget.com/definition/unsupervised-learning
+D. O. Hebb. The Organization of Behavior. Wiley, New York, 1949.
+W. Ross Ashby. Principles of the self-organizing system. In Facets of Systems Science, pages
+521–536. Springer, 1991.
