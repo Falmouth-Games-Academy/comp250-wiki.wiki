@@ -27,7 +27,7 @@ Simulate the outcome of the actions chosen, either finding a result, or stopping
 Update the tree based on the result of this simulation/evaluation/imaginary game playing.
 
 # Advantages and disadvantages
-Unlike methods such as Minimax, a Monte-Carlo Tree Search does not require an evaluation function to determine the game state, except where the game has ended or the desired goal has been achieved. [1] This makes the method attractive to people who don't know what they're doing and would rather let the computer figure it out.
+Unlike methods such as [[Minimax]], a Monte-Carlo Tree Search does not require an evaluation function to determine the game state, except where the game has ended or the desired goal has been achieved. [1] This makes the method attractive to people who don't know what they're doing and would rather let the computer figure it out.
 
 This also makes the method attractive to problems where the programmer does not _want_ to write an evaluation function; for example, the [[trolley problem|https://en.wikipedia.org/wiki/Trolley_problem]]. In fact, the Monte-Carlo Tree Search could become the go-to solution to the ethics issue prevalent in self-driving cars, where the car and its programmers share the burden of deciding who should be sacrificed in an emergency scenario. It is always worth entertaining the idea that all of the blame should go to that one poor programmer tasked with implementing the rand() function.
 
