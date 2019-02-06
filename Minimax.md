@@ -2,6 +2,10 @@
 
 # Method
 
+## Example
+![Minimax Example](https://upload.wikimedia.org/wikipedia/commons/e/e1/Plminmax.gif)  
+*Animated Example for the Minimax search algorithm in action, working through a two player game with two moves for each player [2].*
+
 # Advantages and disadvantages
 
 # Example Code in Python
@@ -58,7 +62,8 @@ def max_utility(state, player):
             if max_u is None or u > max_u:
                 max_u = u
         return max_u </pre></code>
-*Show a base example of the Minimax structure. Code is from http://cse3521.artifice.cc [1]*
+*Shows a base example of the Minimax structure. Code is from http://cse3521.artifice.cc [1]*
 
 # References
-[1] Adversarial Search - http://cse3521.artifice.cc/adversarial-search.html
+[1] Adversarial Search - http://cse3521.artifice.cc/adversarial-search.html  
+[2] Minimax Wiki - https://en.wikipedia.org/wiki/Minimax
