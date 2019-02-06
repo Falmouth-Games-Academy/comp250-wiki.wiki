@@ -13,10 +13,10 @@ Valid clustering depends only on the data attributes used in the algorithm, sinc
 # Frequent Pattern Mining
 
 # References
-Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games <br/>
-Unsupervised Machine Learning - https://www.datarobot.com/wiki/unsupervised-machine-learning/ <br/>
-Unsupervised Learning Definition - https://whatis.techtarget.com/definition/unsupervised-learning <br/>
-D. O. Hebb. The Organization of Behavior. Wiley, New York, 1949. <br/>
-W. Ross Ashby. Principles of the self-organizing system. In Facets of Systems Science, pages
+[1] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games <br/>
+[2] Unsupervised Machine Learning - https://www.datarobot.com/wiki/unsupervised-machine-learning/ <br/>
+[3] Unsupervised Learning Definition - https://whatis.techtarget.com/definition/unsupervised-learning <br/>
+[4] D. O. Hebb. The Organization of Behavior. Wiley, New York, 1949. <br/>
+[5] W. Ross Ashby. Principles of the self-organizing system. In Facets of Systems Science, pages
 521–536. Springer, 1991. <br/>
-https://www.iotforall.com/machine-learning-crash-course-unsupervised-learning/ <br/>
+[6] https://www.iotforall.com/machine-learning-crash-course-unsupervised-learning/ <br/>
