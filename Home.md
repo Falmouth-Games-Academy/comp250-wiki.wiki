@@ -13,4 +13,4 @@ Welcome to the research wiki for COMP250!
 * [[Monte Carlo Tree Search]] 
 * [[Minimax]]
 
-[[Unsupervised Learning]]
+### [[Unsupervised Learning]]
