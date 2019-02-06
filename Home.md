@@ -9,6 +9,7 @@ Welcome to the research wiki for COMP250!
 # Contents
 ## Decision-making algorithms
 ### [[Tree Search]]  
+* [[Uninformed Searches]]
 * [[Monte Carlo Tree Search]] 
 * [[Minimax]]
 
