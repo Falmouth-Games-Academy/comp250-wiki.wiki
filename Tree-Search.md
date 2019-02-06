@@ -9,7 +9,9 @@ There are different forms of tree search algorithms commonly used that mainly di
 A search strategy is deemed complete if it is guaranteed to find a solution if one exists. Whereas it is considered optimal if it is guaranteed to find the best solution when several solutions exists.
 
 # Tree Search Algorithms 
-LINKS TO WIKI PAGES HERE
+[[Monte Carlo Tree Search]]  
+[[Minimax]]  
+MORE LINKS TO WIKI PAGES HERE
 
 # References
 [1] Wikipedia Tree Data Structure - https://en.wikipedia.org/wiki/Tree_(data_structure)   
