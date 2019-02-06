@@ -14,11 +14,20 @@ The technique can be summarised in layman's terms as five key steps:
 4. Climb back up the tree and determine the reward
 5. Based on the current state of the tree, select the best path for now
 
+# Stages
+The process can be divided into the following stages, as described by [2] and [5].
+
 ## 1: Selection
-Choose a really good idea
+In this stage, a selection formula is applied, searching down the tree for an optimal plan. This stage can be stopped at any time [citation needed], and a threshold may be applied when a situation has a substantial number of possibilities.
+
+When the tree is searched, the number of previous visits is tracked, such that the more promising nodes are explored first [3]. However, less-promising nodes, while explored less, are still explored. This means an approach that initially does not look promising, but is followed through with a 'killer move' [3], can still be evaluated.
+
+The approach is reminiscent of the [[A* algorithm]], which similarly uses heuristics to prioritise the most promising moves.
 
 ## 2. Expansion
-Add a lot of really random ideas (actions) to it
+The selected node is chosen for expansion. During this stage, several random, or psuedo-random, decisions are plotted. Generally, the former will explore the most possibilities, but may take longer to find a solution [citation needed].
+
+Like the first stage, this stage can be stopped at any time. This is usually once a terminal state is found, or after a given threshold.
 
 ## 3. Simulation
 Simulate the outcome of the actions chosen, either finding a result, or stopping at a certain point and using an evaluation function.
@@ -41,3 +50,4 @@ The use of random plays may also help to diversify the playing decisions, where 
 [2] MCTS.ai - http://mcts.ai/about/index.html  
 [3] Efficient Selectivity and Backup Operators in Monte-Carlo Tree Search  
 [4] Real-Time Monte Carlo Tree Search in Ms Pac-Man
+[5] Artificial Intelligence and Games
