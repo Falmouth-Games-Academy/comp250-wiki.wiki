@@ -13,4 +13,7 @@ Welcome to the research wiki for COMP250!
 * [[Monte Carlo Tree Search]] 
 * [[Minimax]]
 
+### PCG (procedural content generation)  
+* [[Solver Based Methods for PCG]]
+
 ### [[Unsupervised Learning]]
