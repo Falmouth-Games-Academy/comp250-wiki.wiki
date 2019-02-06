@@ -9,6 +9,12 @@ Breadth-first searches are fairly easy to implement and are also considered comp
 ## Depth-First
 Conversely, a depth-first search starts at one node and explores to the end of that branch. When the search cannot go any deeper, it examines previously explored nodes to find any unexplored branches that connect to them. In this way, the search moves back up the tree, completely traversing any nodes it finds on the way.
 
+### Depth-Limited  
+
+
+### Iterative-Deepening  
+
+
 ## Bi-Directional
 
 
