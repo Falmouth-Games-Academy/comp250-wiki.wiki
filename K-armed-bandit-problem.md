@@ -1,7 +1,7 @@
 _Note: bare-boned article created by Louis for note-taking whilst learning about Monte Carlo_
 
 # Overview
-The K-armed bandit problem is described in [1]. It is a problem wherein the agent must make one of several choices. Upon making a choice, a numerical reward is given based on a [[stationary probability distribution]] (?). The goal is to maximise the total reward gained over a certain period.
+The K-armed bandit problem is described in [1]. It is a problem wherein the agent must make one of several choices. Upon making a choice, a numerical reward is given based on a [[stationary probability distribution]] (?). The goal is to maximise the total reward gained over a certain period. This requires an awareness of the probabilities at play, which may initially seem random.
 
 # Applications in Monte-Carlo
 The problem partly inspired Rémi Coulom's approach to [[Monte-Carlo Tree Search]] [2], as the probability of a developing plan being best plan is not zero; even if it seems, so far, like a bad idea.
