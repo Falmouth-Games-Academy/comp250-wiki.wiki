@@ -4,7 +4,9 @@ Unsupervised learning is a branch of machine learning in which the AI algorithm 
 
 
 # Clustering
-Clustering is the unsupervised learning task of grouping unlabeled data points into unknown groups (clusters) based on similarities in the data.
+Clustering is the unsupervised learning task of grouping unlabeled data points into unknown groups (clusters) based on similarities (and dissimilarities) in the data. Clustering places data into classes; the algorithms attempt to discover the labels of these classes by assessing the data iteratively since the labels are unknown beforehand. The clustering of data points help profile the attributes of different groups, giving an insight into the underlying patterns of different groups. A simple example of where this would be useful would be in grouping documents that have similar topics together.
+
+Valid clustering depends only on the data attributes used in the algorithm, since this is how it assesses similarities in the data. Good clustering is judged based on two core properties: 1) High cluster density and 2) High cluster to cluster separation space.
 ![K-means Clustering](https://www.iotforall.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-17-at-8.10.14-PM.png)  
 *K-means Clustering*
 
