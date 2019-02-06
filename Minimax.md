@@ -1,8 +1,13 @@
 # Overview
+Minimax is the basic adversarial search algorithm therefore it requires two or more players [3]. This algorithm searches through all possible game states assuming both players play optimally. One player looks to minimise the maximum score of the opponent, while the opponent looks to maximise its own score. This is where the name Minimax comes from. With more complicated games it becomes infeasible to search all possible games states as for example, tic-tac-toe has a game tree size of 9! = 362,880 states which is feasible to traverse through; however, the Chess game tree has approximately 10154 nodes which is infeasible to search through with modern computers [3]. When used for more complicated games Minimax is required to cut off its search at a given depth and evaluate the current game state returning the desirability of that state, the state with the best desirability for the Min player is then chosen.
+
+A very similar algorithm to Minimax is coined Maximin, its is the exact same premise but instead of looking to minimise the opponents maximum it tries to maximise its own score while the opponent is trying to minimise the first players score. This requires the same rules for the search it just changes what states are picked for the players.
+
+Minimax has seen great success in use with perfect information two player games such as tic-tac-toe and chess.
 
 # Method
 
-## Example
+## Visual Example
 ![Minimax Example](https://upload.wikimedia.org/wikipedia/commons/e/e1/Plminmax.gif)  
 *Animated Example for the Minimax search algorithm in action, working through a two player game with two moves for each player [2].*
 
@@ -67,3 +72,4 @@ def max_utility(state, player):
 # References
 [1] Adversarial Search - http://cse3521.artifice.cc/adversarial-search.html  
 [2] Minimax Wiki - https://en.wikipedia.org/wiki/Minimax
+[3] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games 
