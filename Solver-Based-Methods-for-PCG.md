@@ -13,4 +13,6 @@ Solver-based methods for PCG (procedural content generation) is a method of usin
 
 
 # References
-[1]
+[1] http://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator
+[2] https://www.youtube.com/watch?v=WumyfLEa6bU
+[3] 
