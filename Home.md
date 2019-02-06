@@ -8,5 +8,5 @@ Welcome to the research wiki for COMP250!
 
 # Contents
 ## Decision-making algorithms
-[[Monte Carlo Tree Search]]
+[[Monte Carlo Tree Search]] </b>
 [[Unsupervised Learning]]
