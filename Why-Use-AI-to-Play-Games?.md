@@ -13,6 +13,12 @@ examples of AI agents that player games to win:
 * AlphaZero - A chess bot that competes against master chess players
 * AlphaStar - A deepmind AI that plays StarCraft
 
+// notes
+// NEAT (Neural Evolution of Augmenting Typologies)
+// Neuroevolution
+// Evolutionary algorithm
+// Artificial neural networks
 
 # References
 [1] 3.1 Why Use AI to Play Games? - Artificial Intelligence and Games
+[2] https://www.youtube.com/watch?v=qv6UVOQ0F44&feature=youtu.be&a=
