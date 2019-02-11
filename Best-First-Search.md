@@ -3,5 +3,5 @@ The most well-known best-first search algorithm is [[A* Algorithm]]. It is used 
 
 
 # References
-[1] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games </br>
-[2] Xiao Cui and Hao Shi - A*-based Pathfinding in Modern Computer Games (https://www.researchgate.net/profile/Xiao_Cui7/publication/267809499_A-based_Pathfinding_in_Modern_Computer_Games/links/54fd73740cf270426d125adc.pdf) </br>
+<br> [1] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games </br>
+<br> [2] Xiao Cui and Hao Shi - A*-based Pathfinding in Modern Computer Games (https://www.researchgate.net/profile/Xiao_Cui7/publication/267809499_A-based_Pathfinding_in_Modern_Computer_Games/links/54fd73740cf270426d125adc.pdf) </br>
