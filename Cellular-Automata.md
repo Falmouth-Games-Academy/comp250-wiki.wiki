@@ -18,4 +18,4 @@ every automaton is:
 
 Each cell is governed by a mathematical function that updates it's state relating the time of existence of the cell with neighboring cells's state.
 
-such mathematical function could be CellularT = fx  \left( NeighborhoodT-1\right)![Formula](file:///U:/Capture.PNG)
+such mathematical function could be [[ Capture.PNG ]]
