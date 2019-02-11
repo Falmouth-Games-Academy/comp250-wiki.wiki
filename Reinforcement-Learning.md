@@ -9,11 +9,11 @@ Reinforcement learning (RL) is an area of machine learning concerned with how  a
 
 In reinforcement learning, the training signal of the algorithm is provided by the environment based on how an agent is interacting with it. At a particular point in time (**T**),the agent is in a particular state (**S**) and takes an action (**A**) from all the available actions in its current state. As a response, the environment delivers an immediate reward, (**R**). 
 
-It is this continuous interaction between the agent and its environment, that allows the 'agent' to gradually learns select actions that maximize its sum of rewards. 
+It is this continuous interaction between the agent and its environment, that allows the agent to gradually learns select actions that **maximize its sum of rewards**. 
 
-To elaborate,  at each time step, the agent performs an action which leads to two things: changing the environment state and the agent (possibly) receiving a reward (or penalty) from the environment. The goal of the agent is to discover an optimal policy (i.e. what actions to do in each state) such that it maximizes the total value of rewards received from the environment in response to its actions. MDP (Markov decision process) is used to describe the agent/ environment interaction settings in a formal way.
+To elaborate,  at each time step, the agent performs an action which leads to two things: changing the environment state and the agent (possibly) receiving a reward (or penalty) from the environment. The goal of the agent is to discover an **optimal policy** (i.e. what actions to do in each state) such that it maximizes the total value of rewards received from the environment in response to its actions. MDP (Markov decision process) is used to describe the agent/ environment interaction settings in a formal way.
 
-MDP consists of a tuple of 5 elements:
+MDP generally consists of 4 elements:
 
 **S : Set of states**. At each time step the state of the environment is an element s ∈ S.
 
@@ -28,7 +28,7 @@ The way by which the agent chooses which action to perform is named the **agent 
 
 ## Policy
 
-A policy is a strategy that the agent follows in selecting actions, given the state it is in. If the function that characterizes the value of each action either exists or is learned, the optimal policy (π∗) can be derived by selecting the action with the highest value. The interactions with thee nvironment occur in discrete time steps(t ={0,1,2,...}) and are modeled as a Markov decision process(MDP).
+A policy is a strategy that the agent follows in selecting actions, given the state it is in. If the function that characterizes the value of each action either exists or is learned, the optimal policy (π∗) can be derived by selecting _the action with the highest value_. The interactions with the environment occur in discrete time steps(t ={0,1,2,...}) and are modeled as a **Markov decision process**(MDP).
 
 
 
