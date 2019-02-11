@@ -46,7 +46,7 @@ Q-Values or Action-Values: Q-values are defined for states and actions. Q(S, A) 
 
 Rewards and Episodes: An agent over the course of its lifetime starts from a start state, makes a number of transitions from its current state to a next state based on its choice of action and also the environment the agent is interacting in. At every step of transition, the agent from a state takes an action, observes a reward from the environment, and then transits to another state. If at any point of time the agent ends up in one of the terminating states that means there are no further transition possible. This is said to be the completion of an episode.
 
-
+REF K ARMED BANDIT PROBLEM AS AN EXAMPLE OF REINFORCEMENT LEARNING
 
 
 
