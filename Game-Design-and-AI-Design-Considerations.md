@@ -1,6 +1,8 @@
 # Overview
 Choosing effective AI methods for a game is largely determined by the characteristics of the game and the characteristics of the AI algorithms you wish to design. These two aspects need to be considered independently of one another. 
 
+![](https://www.outthere.fr/wp-content/uploads/2017/11/Deep_Mind_Atari_AI_algorithm.jpg)
+
 # Game Characteristics
 ## Number of players
 ### Single-player Games
