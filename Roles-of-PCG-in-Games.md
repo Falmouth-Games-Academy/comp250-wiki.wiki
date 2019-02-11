@@ -19,5 +19,5 @@ The roles shown in the picture act either autonomously or as a collaborator in t
 
 
 # References
-[1] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games </br>
-[2] Mixed-Initiative content creation (http://pcgbook.com/wp-content/uploads/chapter11.pdf) (to be cited) </br>
+<br> [1] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games </br>
+<br> [2] Mixed-Initiative content creation (http://pcgbook.com/wp-content/uploads/chapter11.pdf) (to be cited) </br>
