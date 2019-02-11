@@ -36,4 +36,21 @@ A policy is a strategy that the agent follows in selecting actions, given the st
 
 ![markov decision process](https://image.slidesharecdn.com/rlabeginnerstutorial-12572675628392-phpapp02/95/reinforcement-learning-a-beginners-tutorial-8-728.jpg?cb=1291107031)
 
+## Q- learning
 
+TO BE DONE LATER
+
+Q-Learning is a basic form of Reinforcement Learning which uses Q-values (also called action values) to iteratively improve the behavior of the learning agent.
+
+Q-Values or Action-Values: Q-values are defined for states and actions. Q(S, A) is an estimation of how good is it to take the action A at the state S. This estimation of Q(S, A) will be iteratively computed using the TD- Update rule
+
+Rewards and Episodes: An agent over the course of its lifetime starts from a start state, makes a number of transitions from its current state to a next state based on its choice of action and also the environment the agent is interacting in. At every step of transition, the agent from a state takes an action, observes a reward from the environment, and then transits to another state. If at any point of time the agent ends up in one of the terminating states that means there are no further transition possible. This is said to be the completion of an episode.
+
+
+
+
+
+# References
+[1] Wikipedia reinforcement learning - https://en.wikipedia.org/wiki/Reinforcement_learning 
+[2] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games  
+[3] GeeksforGeeks- https://www.geeksforgeeks.org/q-learning-in-python/
