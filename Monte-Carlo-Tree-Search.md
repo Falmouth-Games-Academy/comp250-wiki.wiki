@@ -3,7 +3,7 @@ _WIP article. This may not necessarily be as amazing as the final version. Howev
 # Overview
 The Monte-Carlo Tree Search, commonly abbreviated MCTS, is a hot new family of AI algorithms. It combines state-of-the-art precision tree searching with wild random guesses [1]. It is particularly useful for real-time applications of AI in non-deterministic games, where the end game state is too far to predict, vaguely defined, or undefined altogether. For example, Pac-Man has no end state; only two conditions to maintain: survive, and get points fast.
 
-MCTS became the hot new thing after being proposed by Rémi Coulomb in 2006, in his application of an AI designed to become the next top speedrunner of the hot new Chinese computer game, Go (~1000-2000BC) [citation needed] [3]. However, its inspirations in random sampling may be traceable back to the 1940's [2].
+MCTS became the hot new thing after being proposed by Rémi Coulomb in 2006, in his application of an AI designed to become the next top speedrunner of the hot new Chinese computer game, Go (~1000-2000BC) [3]. However, its inspirations in random sampling may be traceable back to the 1940's [2].
 
 # Method
 The technique can be summarised in layman's terms as five key steps:
@@ -44,10 +44,9 @@ The absence of an evaluation function makes it useful for games whose end state 
 
 The use of random plays may also help to diversify the playing decisions, where a more deterministic algorithm may become stuck. [citation needed]
 
-
 # References
-[1] A Survey of Monte Carlo Tree Search Methods  
-[2] MCTS.ai - http://mcts.ai/about/index.html  
-[3] Efficient Selectivity and Backup Operators in Monte-Carlo Tree Search  
-[4] Real-Time Monte Carlo Tree Search in Ms Pac-Man
-[5] Artificial Intelligence and Games
+* [1] C. B. Browne et al., "A Survey of Monte Carlo Tree Search Methods," in IEEE Transactions on Computational Intelligence and AI in Games, vol. 4, no. 1, pp. 1-43, March 2012. Available: http://mcts.ai/pubs/mcts-survey-master.pdf [Accessed: 12-Feb-2019]
+* [2] Unknown author, "Monte Carlo Tree Search - About", unknown year. [Online]. Available: http://mcts.ai/about/index.html [Accessed: 12-Feb-2019]
+* [3] R. Coulom, "Efficient selectivity and backup operators in monte-carlo tree search," in Proceedings of the 5th International Conference on Computers and Games, CG’06, (Berlin, Heidelberg), pp. 72–83, Springer-Verlag, 2007.
+* [4] T. Pepels, M. H. M. Winands and M. Lanctot, "Real-Time Monte Carlo Tree Search in Ms Pac-Man," in IEEE Transactions on Computational Intelligence and AI in Games, vol. 6, no. 3, pp. 245-257, Sept. 2014.
+* [5] G. N. Yannakakis and J. Togelius, "Artificial Intelligence and Games". Springer, 2018.
