@@ -12,6 +12,7 @@ A search strategy is deemed complete if it is guaranteed to find a solution if o
 * [[Uninformed Searches]]  
 * [[Monte Carlo Tree Search]]  
 * [[Minimax]]  
+* [[Best First Search]]  
 MORE LINKS TO WIKI PAGES HERE
 
 # References
