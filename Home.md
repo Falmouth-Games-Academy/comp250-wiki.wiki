@@ -12,6 +12,7 @@ Welcome to the research wiki for COMP250!
 * [[Uninformed Searches]]
 * [[Monte Carlo Tree Search]] 
 * [[Minimax]]
+* [[Best First Search]]
 
 ### PCG (procedural content generation)  
 * [[Solver Based Methods for PCG]]
