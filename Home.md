@@ -7,18 +7,20 @@ Welcome to the research wiki for COMP250!
 [Suggested readings and topic assignments](https://docs.google.com/spreadsheets/d/1-6gOWY_6RJI1kkGI2WaaJyKVOtyFrbITTQxlCRVDbpo/edit?usp=sharing)
 
 # Contents
-## Decision-making algorithms
-### [[Tree Search]]  
+## [[Tree Search]]  
 * [[Uninformed Searches]]
 * [[Monte Carlo Tree Search]] 
 * [[Minimax]]
 * [[Best First Search]]
 
-### PCG (procedural content generation)  
+## Pathfinding techniques
+* [[A* Algorithm]]
+
+## PCG (procedural content generation)  
 * [[Solver Based Methods for PCG]]
 * [[Roles of PCG in Games]]
 * [[Grammar Directed Procedural Content Generation (PCG)]]
 
-### [[Reinforcement learning]]
-
-### [[Unsupervised Learning]]
+## Learning techniques
+* [[Reinforcement learning]]
+* [[Unsupervised Learning]]
