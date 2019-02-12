@@ -18,4 +18,6 @@ every automaton is:
 
 Each cell is governed by a mathematical function that updates it's state relating the time of existence of the cell with neighboring cells's state.
 
-such mathematical function could be [[ Capture.PNG ]]
+such mathematical function could be:
+
+![](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp250-wiki/master/Alessio's%20Images/Capture.PNG)
