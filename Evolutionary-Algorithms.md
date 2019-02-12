@@ -4,5 +4,5 @@ Evolutionary Algorithms (EA) are a heuristic-based approach to solving problems 
 
 
 # References
-[1] <br> Introduction to Evolutionary Algorithms (https://towardsdatascience.com/introduction-to-evolutionary-algorithms-a8594b484ac) </br>
-[2] ...
+<br> [1] Introduction to Evolutionary Algorithms (https://towardsdatascience.com/introduction-to-evolutionary-algorithms-a8594b484ac) </br>
+<br> [2] ...
