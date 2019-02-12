@@ -15,6 +15,7 @@ Welcome to the research wiki for COMP250!
 
 ### PCG (procedural content generation)  
 * [[Solver Based Methods for PCG]]
+* [[Roles of PCG in Games]]
 
 ### [[Reinforcement learning]]
 
