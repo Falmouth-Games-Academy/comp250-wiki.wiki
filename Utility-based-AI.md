@@ -12,4 +12,4 @@ Sources: [At-a-glance](https://alastaira.wordpress.com/2013/01/25/at-a-glance-fu
 <b id="f1">1</b> Kevin Dill and L. Martin. A game AI approach to autonomous control of virtual characters.
 In Interservice/Industry Training, Simulation, and Education Conference (I/ITSEC), 2011.
 
-<b id="f2">2</b> I. Millington and J. Funge, Artificial Intelligence for Games. London: CRC Press, 2016, pp. 59-60. [Online]. Available: http://gameaibook.org/book.pdf#page=59" [Accessed: 13- Feb- 2019]
+<b id="f2">2</b> I. Millington and J. Funge, Artificial Intelligence for Games. London: CRC Press, 2016, pp. 59-60. [Online]. Available: http://gameaibook.org/book.pdf#page=59 [Accessed: 13- Feb- 2019]
