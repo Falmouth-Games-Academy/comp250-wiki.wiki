@@ -20,4 +20,4 @@ Observability refers to how much information about the game state is available t
 
 # Characteristics of AI Algorithm Design
 
-
+<b id="f1">1</b> I. Millington and J. Funge, Artificial Intelligence for Games. London: CRC Press, 2016, pp. 98. [Online]. Available: http://gameaibook.org/book.pdf#page=98 [Accessed: 13- Feb- 2019]
