@@ -10,15 +10,15 @@ A* is very common algorithm for pathfinding when creating AI. Although it is not
 Even though it's the most popular pathfinding method in games, developers might still have problems applying it depending on their game world. Nevertheless, there are a lot of ways to optimize it to the game world it's been used in. Some of the methods are discussed in [2]. (Maybe continue this page with sub-sections for A* optimization)
 
 # Method
-1. Open a node  
-2. For each open node, open the neighbouring nodes, noting the total distance and _stuff_, whilst closing the node behind  
-3. Remember the previous steps and stuff (I need to research this more it's been a long time)  
+![A* Pseudocode](https://user-images.githubusercontent.com/24192506/52634990-903c9a00-2ec0-11e9-9d0c-9d691007ae19.PNG)  
+*The A\* process, as described in [2]. Image taken from [2].*
 
-![A* Pseudocode](https://user-images.githubusercontent.com/24192506/52634990-903c9a00-2ec0-11e9-9d0c-9d691007ae19.PNG)
-
-C i t a t i o n   n e e d e d
+# Psuedocode
+![A* Psuedocode - detailed](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp250-wiki/master/images/Astar%20Psuedocode.png)  
+*Psuedocode of A\* in action. Image taken from [4].*
 
 # References
-[1] A Formal Basis for the Heuristic Determination of Minimum Cost Paths  
-[2] A*-based Pathfinding in Modern Computer Games (http://paper.ijcsns.org/07_book/201101/20110119.pdf)  
-[3] A Formal Basis for the Heuristic Determination of Minimum Cost Paths (https://www.cs.auckland.ac.nz/courses/compsci709s2c/resources/Mike.d/astarNilsson.pdf)  
+* [1] A Formal Basis for the Heuristic Determination of Minimum Cost Paths  
+* [2] A*-based Pathfinding in Modern Computer Games (http://paper.ijcsns.org/07_book/201101/20110119.pdf)  
+* [3] A Formal Basis for the Heuristic Determination of Minimum Cost Paths (https://www.cs.auckland.ac.nz/courses/compsci709s2c/resources/Mike.d/astarNilsson.pdf)  
+* [4] H.  Sharma,  A.  Alekseychuk,  P.  Leskovsky,  O.  Hellwich,  R.  Anand,  N.  Zerbe,  andP.  Hufnagl,  "Determining  similarity  in  histological  images  using  graph-theoretic description  and  matching  methods  for  content-based  image  retrieval  in  medicaldiagnostics," Diagnostic pathology, vol. 7, p. 134, 10 2012.
