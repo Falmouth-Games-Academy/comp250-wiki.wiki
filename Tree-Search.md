@@ -13,7 +13,6 @@ A search strategy is deemed complete if it is guaranteed to find a solution if o
 * [[Monte Carlo Tree Search]]  
 * [[Minimax]]  
 * [[Best First Search]]  
-MORE LINKS TO WIKI PAGES HERE
 
 # References
 [1] Wikipedia Tree Data Structure - https://en.wikipedia.org/wiki/Tree_(data_structure)   
