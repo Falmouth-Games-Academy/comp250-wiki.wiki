@@ -86,5 +86,5 @@ def max_utility(state, player):
 [1] Adversarial Search - http://cse3521.artifice.cc/adversarial-search.html  
 [2] Minimax Wiki - https://en.wikipedia.org/wiki/Minimax  
 [3] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games  
-[4] Minimax Algorithm in Game Theory - https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-1-introduction/
-[5] THE REASON FOR THE BENEFITS OF MINIMAX SEARCH - https://www.ijcai.org/Proceedings/89-1/Papers/051.pdf
+[4] Minimax Algorithm in Game Theory - https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-1-introduction/  
+[5] THE REASON FOR THE BENEFITS OF MINIMAX SEARCH - https://www.ijcai.org/Proceedings/89-1/Papers/051.pdf  
