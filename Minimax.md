@@ -6,7 +6,7 @@ A very similar algorithm to Minimax is coined Maximin, its is the exact same pre
 Minimax has seen great success in use with perfect information two player games such as tic-tac-toe and chess. In a zero-sum game minimax solution is the same as the Nash equilibrium [2].
 
 # Method
-Every board state in the tree has a value associated with it. If the maximum player has the upper hand in a state the value will be positive and if the minimum player has the upper hand a negative value will be given to the state. For example in a chess game a state where white has more pieces left on the board will have a high value if the maximum player is white. 
+Every board state in the tree has a value associated with it. If the maximum player has the upper hand in a state the value will be positive and if the minimum player has the upper hand a negative value will be given to the state [4]. For example in a chess game a state where white has more pieces left on the board will have a high value if the maximum player is white. 
 
 The algorithm moves down the tree checking the value of the deepest nodes it is allowed to reach, recording that value and then applying it to the previous node depending on if the value is best for the player who's turn it is. Once all options have been explored in the tree the optimal plays for each player on their turn will be known. 
 
@@ -74,5 +74,6 @@ def max_utility(state, player):
 
 # References
 [1] Adversarial Search - http://cse3521.artifice.cc/adversarial-search.html  
-[2] Minimax Wiki - https://en.wikipedia.org/wiki/Minimax
-[3] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games 
+[2] Minimax Wiki - https://en.wikipedia.org/wiki/Minimax  
+[3] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games  
+[4] Minimax Algorithm in Game Theory - https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-1-introduction/
