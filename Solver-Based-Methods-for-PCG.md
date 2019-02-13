@@ -12,14 +12,16 @@ You have some known values and a problem, you have a near infinite set of answer
 
 e.g. I want to place 10 towns over the map, but they all must be 5km away from each other AND they must each be 2km from a water source AND ...
 
+## Answer Set Programming (ASP)
+
 # Method Uses
 A list of different uses for Solver Based Methods:
 
 ### IK solving
+IK (Inverse kinematics) solving is a way of figuring out the location of a joint between 2 other joints which are bound by constraints such as limb segment lengths and joint bending/twisting constraints.
 
 ### Level generation
 
-### 
 
 // NOTES
 // Parametric methods
