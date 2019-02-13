@@ -24,3 +24,7 @@ Welcome to the research wiki for COMP250!
 ## Learning techniques
 * [[Reinforcement learning]]
 * [[Unsupervised Learning]]
+
+## Discussion Topics
+* [[Future of game AI]]  
+* [[Why Use AI to Play Games?]]
