@@ -1,7 +1,9 @@
 # Overview
-The Monte-Carlo Tree Search, commonly abbreviated MCTS, is a hot new family of AI algorithms. It combines state-of-the-art precision tree searching with wild random guesses [1]. It is particularly useful for real-time applications of AI in non-deterministic games, where the end game state is too far to predict, vaguely defined, or undefined altogether. For example, Pac-Man has no end state; only two conditions to maintain: survive, and get points fast.
+The Monte-Carlo Tree Search, commonly abbreviated MCTS, is a hot new family of AI algorithms. It combines state-of-the-art precision tree searching with wild random guesses [1] [2] [3]. It is particularly useful for real-time applications of AI in non-deterministic games, where the end game state is too far to predict, vaguely defined, or undefined altogether [3]. For example, Pac-Man has no end state--only two conditions to maintain: survive, and gain points [7].
 
-MCTS became the hot new thing after being proposed by Rémi Coulomb in 2006, in his application of an AI designed to become the next top speedrunner of the hot new Chinese computer game, Go (~1000-2000BC) [3]. Its inspirations in random sampling is traceable back to the 1940's, when the Stanislaw Ulam proposed a non-deterministic approach to problem solving could be more useful in the developing era of fast computers [6].
+MCTS became the hot new thing after its proposal by Rémi Coulomb in 2006, in his creation of an AI designed to become the next top speedrunner of the hot new Chinese computer game, Go (~1000-2000BC) [3]. It is distinguishable from other algorithms in that it is non-deterministic, can be stopped at any time, and uses random decisions to determine an efficient path [2].
+
+The inspiration behind this approach is traceable to the 1940's, when Stanislaw Ulam proposed that a non-deterministic approach to problem solving could be more useful in the developing era of fast computers [6]. This contrasts against deterministic methods, such as [[Minimax]], which favour a thoroughly-planned approach, and require heuristics to define the 'optimum' end state [8].
 
 # Method
 The technique can be summarised as five key steps:
@@ -49,3 +51,5 @@ The use of random plays may also help to diversify the playing decisions, where 
 * [4] T. Pepels, M. H. M. Winands and M. Lanctot, "Real-Time Monte Carlo Tree Search in Ms Pac-Man," in IEEE Transactions on Computational Intelligence and AI in Games, vol. 6, no. 3, pp. 245-257, Sept. 2014.
 * [5] G. N. Yannakakis and J. Togelius, "Artificial Intelligence and Games". Springer, 2018.
 * [6] R.  Eckhardt,  "Stan  ulam,  john  von  neumann,  and  the  monte  carlo  method," Los Alamos Science, vol. 15, no. 131-136, p. 30, 1987.
+* [7] J. Pittman, "The Pac-Man Dossier", February 2019. [Online]. Available: http://www.gamasutra.com/view/feature/132330/the_pacman_dossier.php?page=3 [Accessed: 13-Feb-2019]
+* [8] D. Higginbotham, "An Exhaustive Explanation of Minimax, a Staple AI Algorithm", January 2012. [Online]. Avialable: http://www.flyingmachinestudios.com/programming/minimax/
