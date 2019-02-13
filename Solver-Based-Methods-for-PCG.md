@@ -14,15 +14,14 @@ e.g. I want to place 10 towns over the map, but they all must be 5km away from e
 The method is best used for limiting the types of content you want to generate.
 
 
-## Uses with Parametric methods
-
-## Uses in evolutionary algorithms
-
 // NOTES
 // Parametric methods
+// IK solving
+// Level generation
 // 
 
 # References
 [1] http://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator  
 [2] https://www.youtube.com/watch?v=WumyfLEa6bU  
-[3]  
+[3] http://pcgbook.com/wp-content/uploads/chapter08.pdf
+[4] Tanagra: A Mixed-Initiative Level Design Tool
