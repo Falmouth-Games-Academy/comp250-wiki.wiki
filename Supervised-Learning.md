@@ -1,1 +1,37 @@
-# Overview
+#Introduction
+
+[1] "Supervised learning is the algorithmic process of approximating the underlying function between labeled data and their corresponding attributes or features".
+
+This process has many uses within applications as listed by Christopher M. Bishop[1]:
+* Finanical services
+* Medical diagnosis
+* Fraud detection
+* Web page categorization
+* Image and speech recognition
+* User modelling
+
+As said by Christopher M. Bishop [1] "The ultimate goal of supervised learning is not to merely learn from the input-output pairs but to derive a function that approximates (better, imitates) their relationship." Which means that the function should still be useful when used with completely new data examples as it expands beyond simple spot the difference algorithm into a machine that can recognize any item and its attributes almost instantly.
+
+#Method
+
+Machine learns to recognize a set of data examples by the amount of data that is currently available which contains feautures(inputs) on one side and the label(outputs) given for the data on the other. Here is how it would work step-by-step [2]:
+
+1. Determine the type of training example.
+2. Gather a training set.
+3. Determine the input feature representation of the learned function.Typically, the input object is transformed into a feature vector, which contains a number of features that are descriptive of the object.
+4. Determine the structure of the learned function and corresponding learning algorithm.
+5. Complete the design. Run the learning algorithm on the gathered training set.
+6. Evaluate the accuracy of the learned function.
+
+Once this method is complete, if any other similar labeled data appears then the machine will be able to tell which one it could be just by using the attributes that were collected earlier.
+
+#Alternative method
+
+An alternative method exists which is based on calculating the [3] "density of the data". As said by [3] Author "No distinction is made between input and output variables; the joint density is estimated and this estimate is then used to form an input/output map." This approach can be used in both supervised learning and unsupervised learning. However, the only difference being that [3] "portion of the data vector is denoted as "input" and another portion as "target". This method ignores the input/outputs completely which can cause problems when there are missing values or incomplete data. Furthermore, [3] "having an estimate of the joint density allows for the representation of any relation between the variables." Which means that having an approximate result of the joint density allows us to see if the variables relate to each other based on the data gathered.
+
+Here is a picture which represents the differences between Supervised Learning and Unsupervised Learning: ![](https://2s7gjr373w3x22jf92z99mgm5w-wpengine.netdna-ssl.com/wp-content/uploads/2018/09/WD_2.jpg)
+
+[1] Christopher M. Bishop. Pattern Recognition and Machine Learning. 2006.
+[2] https://en.wikipedia.org/wiki/Supervised_learning
+[3] Zoubin Ghahramani and Michael I. Jordan. Supervised learning from incomplete data via an EM approach. 1994
+
