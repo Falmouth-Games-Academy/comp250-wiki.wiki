@@ -5,7 +5,7 @@
 * Reinforcement learning can be understood using the concepts of agents, environments, states, actions and rewards.
 
 ## Definition
-Reinforcement learning (RL) is an area of machine learning concerned with how agents ought to take actions in an environment, as to maximize some notion of cumulative reward. Reinforcement Learning (RL) itself is a machine learning method inspired by behaviorist psychology and in particular,the way humans and animals learn to take decisions via (positive or negative) rewards received by their environment. 
+Reinforcement learning (RL) is an area of machine learning concerned with how agents ought to take actions in an environment, as to maximize some notion of cumulative reward. Reinforcement Learning (RL) itself is a machine learning method inspired by behaviorist psychology and in particular,the way humans and animals learn to take decisions via (positive or negative) rewards received by their environment.[1][2]
 
 In reinforcement learning, the training signal of the algorithm is provided by the environment based on how an agent is interacting with it. At a particular point in time (**T**),the agent is in a particular state (**S**) and takes an action (**A**) from all the available actions in its current state. As a response, the environment delivers an immediate reward, (**R**). 
 
@@ -13,7 +13,7 @@ It is this continuous interaction between the agent and its environment, that al
 
 To elaborate, at each time step, the agent performs an action which leads to a change in the environment state and the agent (possibly) receiving a reward (or penalty) from the environment. 
 
-The goal of the agent is to discover an **optimal policy** (i.e. what actions to do in each state) such that it maximizes the total value of rewards received from the environment in response to its actions. MDP (Markov decision process) is used to describe the agent/ environment interaction settings in a formal way.
+The goal of the agent is to discover an **optimal policy** (i.e. what actions to do in each state) such that it maximizes the total value of rewards received from the environment in response to its actions. MDP (Markov decision process) is used to describe the agent/ environment interaction settings in a formal way.[2]
 
 MDP generally consists of 4 elements:
 
@@ -44,7 +44,6 @@ Q-Values or Action-Values: Q-values are defined for states and actions. Q(S, A) 
 
 Rewards and Episodes: An agent over the course of its lifetime starts from a start state, makes a number of transitions from its current state to a next state based on its choice of action and also the environment the agent is interacting in. At every step of transition, the agent from a state takes an action, observes a reward from the environment, and then transits to another state. If at any point of time the agent ends up in one of the terminating states that means there are no further transition possible. This is said to be the completion of an episode.
 
-REF K ARMED BANDIT PROBLEM AS AN EXAMPLE OF REINFORCEMENT LEARNING
 
 ## Game Examples
 Many AI learning techniques are employed in the development process of video games but rarely are games released with these mechanisms turned on. There are a few notable exceptions however. One such exception is the game series Black and White. This series has one of the first examples of reinforcement learning in a commercial video game. In the game you play a "god" with an avatar creature/pet that learns to behave in certain ways based on how the player treats it. The creature learns what actions and routines to follow based on how the player scolds or rewards the creature throughout the game. The creature learns using a variety of different learning algorithms including decision trees and neural networks.[4]
@@ -54,6 +53,7 @@ Many AI learning techniques are employed in the development process of video gam
 1. **Adapting to player preferences** (content generation)
 2. **Computation creativity:** Environment and character design/implementation
 4. **NPC:** realistic interactions and dialogue
+[5]
 
 
 # References
