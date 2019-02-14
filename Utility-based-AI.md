@@ -4,15 +4,11 @@ There are two main types of approaches to utility AI<sup>[1](#1)</sup>. Absolute
 ## Different curves
 There are different ways to create response curves<sup>[5](#5)</sup> to affect the weight and or rank given to an option for the AI to take. In this article<sup>[6](#6)</sup> the author demonstrates how different mathematical formulas on inputs values given to the AI can affect the choice the AI picks, through the visual aid of graphs to show lots of states at once. The same is shown in by<sup>[7](#7)</sup>. They both convey how this can keep things modular and simple.
 
-<img src="https://alastaira.files.wordpress.com/2013/01/image_thumb10.png?w=485&h=293"
-     alt="Markdown Monster icon"
-     style="float: left; margin-right: 10px;" /> <sup>[6](#6)</sup>
+![](https://alastaira.files.wordpress.com/2013/01/image_thumb10.png?w=485&h=293)
 
 In their examples, they show how it could be applied to a game which involves fighting an enemy through healing priority. Healing priority coupled with health is mapped to a backwards 'S', stretched out and less defined. It shows that the AI would not care much about finding a health pack at the beginning when they start to lose health, so the priority would be less than 0.2 (between 0 and 1, 1 being very high priority). As their health approaches halfway, the priority to get more health also increases but now at a faster rate, to a priority of 0.5. Then finally as their health gets below 50%, the priority starts to drop off as the AI knows that it's going to lose soon so will spend the last of its life trying deal the last amount of damage, whilst it can, as it probably doesn't have time to heal. These curves can be applied to both absolute utility and relative utility<sup>[1](#1)</sup> as they're just one part which influences decision making.
 
-<img src="https://alastaira.files.wordpress.com/2013/01/image12.png"
-     alt="Markdown Monster icon"
-     style="float: left; margin-right: 10px;" /> <sup>[6](#6)</sup>
+![](https://alastaira.files.wordpress.com/2013/01/image12.png)
 
 ## Vs Behaviour trees
 [Are Behavior Trees a Thing of the Past](https://www.gamasutra.com/blogs/JakobRasmussen/20160427/271188/Are_Behavior_Trees_a_Thing_of_the_Past.php), looks at how [behaviour trees](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Behavior-Trees) differ from utility based AI. The author(s) note that behaviour trees are harder to maintain as they are more error prone and hard to debug. On the other hand, utility based AI could still be improved upon with machine learning but at the time of the article, games have yet to implement that. However, games have been using utility based AI for a while: Killzone 2, F.E.A.R, Civilization, Quake bots. There have also been attempts at combining behaviour trees with utility based AI<sup>[3](#3)</sup>.
