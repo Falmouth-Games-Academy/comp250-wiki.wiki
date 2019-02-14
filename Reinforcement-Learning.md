@@ -38,8 +38,6 @@ A policy is a strategy that the agent follows in selecting actions, given the st
 
 ## Q- learning
 
-TO BE DONE LATER
-
 Q-Learning is a basic form of Reinforcement Learning which uses Q-values (also called action values) to iteratively improve the behavior of the learning agent.
 
 Q-Values or Action-Values: Q-values are defined for states and actions. Q(S, A) is an estimation of how good is it to take the action A at the state S. This estimation of Q(S, A) will be iteratively computed using the TD- Update rule
@@ -51,7 +49,7 @@ REF K ARMED BANDIT PROBLEM AS AN EXAMPLE OF REINFORCEMENT LEARNING
 ## Game Examples
 Many AI learning techniques are employed in the development process of video games but rarely are games released with these mechanisms turned on. There are a few notable exceptions however. One such exception is the game series Black and White. This series has one of the first examples of reinforcement learning in a commercial video game. In the game you play a "god" with an avatar creature/pet that learns to behave in certain ways based on how the player treats it. The creature learns what actions and routines to follow based on how the player scolds or rewards the creature throughout the game. The creature learns using a variety of different learning algorithms including decision trees and neural networks.[4]
 
-##Possible applications of reinforcement learning in games (Future....far future)
+## Possible applications of reinforcement learning in games (Future....far future)
 
 1. **Adapting to player preferences** (content generation)
 2. **Computation creativity:** Environment and character design/implementation
