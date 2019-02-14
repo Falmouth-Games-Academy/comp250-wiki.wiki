@@ -2,4 +2,4 @@
 
 
 # References
-https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/document/4078949
+[1] Nareyek, A. (2007). Game AI is Dead. Long Live Game AI!. IEEE Intelligent Systems, 22(1), pp.9-11.
