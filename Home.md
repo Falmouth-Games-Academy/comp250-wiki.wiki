@@ -15,6 +15,7 @@ Welcome to the research wiki for COMP250!
 
 ## Pathfinding Techniques
 * [[A* Algorithm]]
+* [[Dijkstra's Algorithm]]
 
 ## Procedural Content Generation (PCG)  
 * [[Solver Based Methods for PCG]]
