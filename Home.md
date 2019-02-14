@@ -25,6 +25,11 @@ Welcome to the research wiki for COMP250!
 * [[Reinforcement learning]]
 * [[Unsupervised Learning]]
 
+## Decision techniques
+* [[Utility based AI]]
+* [[Behavior Trees]]
+* [[Finite State Machines]]
+
 ## Discussion Topics
 * [[Future of game AI]]  
 * [[Why Use AI to Play Games?]]
