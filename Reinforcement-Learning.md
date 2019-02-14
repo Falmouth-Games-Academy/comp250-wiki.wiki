@@ -51,9 +51,16 @@ REF K ARMED BANDIT PROBLEM AS AN EXAMPLE OF REINFORCEMENT LEARNING
 ## Game Examples
 Many AI learning techniques are employed in the development process of video games but rarely are games released with these mechanisms turned on. There are a few notable exceptions however. One such exception is the game series Black and White. This series has one of the first examples of reinforcement learning in a commercial video game. In the game you play a "god" with an avatar creature/pet that learns to behave in certain ways based on how the player treats it. The creature learns what actions and routines to follow based on how the player scolds or rewards the creature throughout the game. The creature learns using a variety of different learning algorithms including decision trees and neural networks.[4]
 
+##Possible applications of reinforcement learning in games (Future....far future)
+
+1. **Adapting to player preferences** (content generation)
+2. **Computation creativity:** Environment and character design/implementation
+4. **NPC:** realistic interactions and dialogue
+
 
 # References
 [1] Wikipedia reinforcement learning - https://en.wikipedia.org/wiki/Reinforcement_learning <br/>
 [2] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games <br/>
 [3] GeeksforGeeks- https://www.geeksforgeeks.org/q-learning-in-python/ <br/>
 [4] Diller, David E., et al. "Behavior modeling in commercial games." Proceedings of the 2004 Conference on Behavior Representation in Modeling and Simulation (BRIMS). 2004. <br/>
+[5] John Stephenson (LOGKIK.com) - 6 ways Machine Learning will be used in game development: https://www.logikk.com/articles/machine-learning-in-game-development/<br/>
