@@ -29,7 +29,7 @@ Welcome to the research wiki for COMP250!
 
 ## Decision techniques
 * [[Utility based AI]]
-* [[Behavior Trees]]
+* [[Behaviour Trees]]
 * [[Finite State Machines]]
 
 ## Discussion Topics
