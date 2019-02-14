@@ -83,8 +83,8 @@ def max_utility(state, player):
 *Shows a base example of the Minimax structure. Code is from http://cse3521.artifice.cc [1]*
 
 # References
-[1] Adversarial Search - http://cse3521.artifice.cc/adversarial-search.html  
-[2] Minimax Wiki - https://en.wikipedia.org/wiki/Minimax  
-[3] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games  
-[4] Minimax Algorithm in Game Theory - https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-1-introduction/  
-[5] THE REASON FOR THE BENEFITS OF MINIMAX SEARCH - https://www.ijcai.org/Proceedings/89-1/Papers/051.pdf  
+[1] "Adversarial search", Cse3521.artifice.cc, 2019. [Online]. Available: http://cse3521.artifice.cc/adversarial-search.html. [Accessed: 14- Feb- 2019].  
+[2] "Minimax", En.wikipedia.org, 2019. [Online]. Available: https://en.wikipedia.org/wiki/Minimax. [Accessed: 14- Feb- 2019].  
+[3] G. Yannakakis and J. Togelius, "Artificial intelligence and games.", Springer International Publishing, 2018.   
+[4] "Minimax Algorithm in Game Theory | Set 1 (Introduction) - GeeksforGeeks", GeeksforGeeks, 2019. [Online]. Available: https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-1-introduction/. [Accessed: 14- Feb- 2019].   
+[5] A. Scheucher, "The Reason for the Benefits of Minimax Search.", Citeseer.  
