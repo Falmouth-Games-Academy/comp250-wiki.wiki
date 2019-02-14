@@ -1,9 +1,11 @@
-_WIP article_
-
 # Overview
 Solver-based methods are a method of using algorithms to solve specific problems using constraints solvers, to help generate a set of solutions or a single best solution to a problem.[1]
 
 Solver based methods can be implemented in many different ways, such as mathematically or logically using logic based languages, such as [ASP (Answer Set Programming)](https://en.wikipedia.org/wiki/Answer_set_programming).[1][2]
+
+“Constraint Programming represents one of the closest approaches computer science has yet made to the Holy Grail of programming:
+the user states the problem, the computer solves it.”
+[E. Freuder]
 
 ## Constraint Solvers
 Constraint Solvers are used to constraint the limits of RNG (random number generation) and give logic to it so the PCG generates a desired result.[3]
@@ -20,12 +22,6 @@ IK (Inverse kinematics) solving is a way of figuring out the location of a joint
 
 ### Level generation
 Level generation can use constraint solvers for good number of reasons such as programming in hard rules and constraints that the generator needs to follow to create a playable level.[3][4]
-
-// NOTES
-// Parametric methods
-// IK solving
-// Level generation
-// 
 
 # References
 [1] G. N. Yannakakis and J. Togelius, "Artificial Intelligence and Games". Springer, 2018.  
