@@ -13,15 +13,15 @@ Welcome to the research wiki for COMP250!
 * [[Minimax]]
 * [[Best First Search]]
 
-## Pathfinding techniques
+## Pathfinding Techniques
 * [[A* Algorithm]]
 
-## PCG (procedural content generation)  
+## Procedural Content Generation (PCG)  
 * [[Solver Based Methods for PCG]]
 * [[Roles of PCG in Games]]
 * [[Grammar Directed Procedural Content Generation (PCG)]]
 
-## Learning techniques
+## Learning Techniques
 * [[Reinforcement learning]]
 * [[Unsupervised Learning]]
 
