@@ -53,7 +53,7 @@ Many AI learning techniques are employed in the development process of video gam
 
 1. **Adapting to player preferences** (content generation)
 2. **Computation creativity:** Environment and character design/implementation
-4. **NPC:** realistic interactions and dialogue
+4. **NPC:** Realistic interactions and dialogue
 [5]
 
 
