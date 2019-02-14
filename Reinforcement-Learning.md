@@ -48,6 +48,8 @@ Rewards and Episodes: An agent over the course of its lifetime starts from a sta
 
 REF K ARMED BANDIT PROBLEM AS AN EXAMPLE OF REINFORCEMENT LEARNING
 
+## Game Examples
+The game series Black and White has one of the first examples of reinforcement learning in a commercial video game. In the game you play a "god" with an avatar creature/pet that learns to behave in certain ways based on how the player treats it. The creature learns what actions and routines to follow based on how the player scolds or rewards the creature throughout the game. 
 
 
 # References
