@@ -4,8 +4,7 @@ Solver-based methods are a method of using algorithms to solve specific problems
 Solver based methods can be implemented in many different ways, such as mathematically or logically using logic based languages, such as [ASP (Answer Set Programming)](https://en.wikipedia.org/wiki/Answer_set_programming).[1][2]
 
 “Constraint Programming represents one of the closest approaches computer science has yet made to the Holy Grail of programming:
-the user states the problem, the computer solves it.”
-[E. Freuder]
+the user states the problem, the computer solves it.” [E. Freuder][6]
 
 ## Constraint Solvers
 Constraint Solvers are used to constraint the limits of RNG (random number generation) and give logic to it so the PCG generates a desired result.[3]
@@ -29,4 +28,5 @@ Level generation can use constraint solvers for good number of reasons such as p
 [2] [Kate Compton - Practical Procedural Generation for Everyone](https://youtu.be/WumyfLEa6bU?t=1436)  
 [3] http://pcgbook.com/wp-content/uploads/chapter08.pdf  
 [4] Tanagra: A Mixed-Initiative Level Design Tool  
-[5] http://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator    
+[5] http://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator   
+[6] http://www.constraintsolving.com/ 
