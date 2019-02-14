@@ -21,14 +21,14 @@ In their examples, they show how it could be applied to a game which involves fi
 
 <a name="2">2</a> Dill, Kevin, et al. "Design patterns for the configuration of utility-based ai." Interservice/Industry Training, Simulation, and Education Conference (I/ITSEC). No. 12146. 2012.
 
-<a name="3">3</a> Kevin Dill and L. Martin. A game AI approach to autonomous control of virtual characters.
+<a name="3">3</a> K. Dill and L. Martin. A game AI approach to autonomous control of virtual characters.
 In Interservice/Industry Training, Simulation, and Education Conference (I/ITSEC), 2011.
 
-<a name="4">4</a> Dave Mark. Behavioral Mathematics for game AI. Charles River Media, 2009, pp. 221. [Online]. Available: http://gameaibook.org/book.pdf#page=59 [Accessed: 13- Feb- 2019]
+<a name="4">4</a> D. Mark. Behavioral Mathematics for game AI. Charles River Media, 2009, pp. 221. [Online]. Available: http://gameaibook.org/book.pdf#page=59 [Accessed: 13- Feb- 2019]
 
-<a name="5">5</a> Bob Alexander. The beauty of response curves. AI Game Programming Wisdom, 2002.
+<a name="5">5</a> B. Alexander. The beauty of response curves. AI Game Programming Wisdom, 2002.
 
-<a name="6">6</a> Alastair Aitchison. At-a-glance functions for modelling utility-based game AI. 2013. [Online]. Available: https://alastaira.wordpress.com/2013/01/25/at-a-glance-functions-for-modelling-utility-based-game-ai/ [Accessed: 14- Feb- 2019]
+<a name="6">6</a> A. Aitchison. At-a-glance functions for modelling utility-based game AI. 2013. [Online]. Available: https://alastaira.wordpress.com/2013/01/25/at-a-glance-functions-for-modelling-utility-based-game-ai/ [Accessed: 14- Feb- 2019]
 
-<a name="7">7</a> David Graham. An Introduction to Utility Theory. Game AI Pro. 2013 [Online]. Available: http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf [Accessed: 14- Feb- 2019]
+<a name="7">7</a> D. Graham. An Introduction to Utility Theory. Game AI Pro. 2013 [Online]. Available: http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf [Accessed: 14- Feb- 2019]
 
