@@ -53,7 +53,7 @@ Many AI learning techniques are employed in the development process of video gam
 
 
 # References
-[1] Wikipedia reinforcement learning - https://en.wikipedia.org/wiki/Reinforcement_learning 
-[2] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games  
-[3] GeeksforGeeks- https://www.geeksforgeeks.org/q-learning-in-python/
-[4] Diller, David E., et al. "Behavior modeling in commercial games." Proceedings of the 2004 Conference on Behavior Representation in Modeling and Simulation (BRIMS). 2004.
+[1] Wikipedia reinforcement learning - https://en.wikipedia.org/wiki/Reinforcement_learning <br/>
+[2] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games <br/>
+[3] GeeksforGeeks- https://www.geeksforgeeks.org/q-learning-in-python/ <br/>
+[4] Diller, David E., et al. "Behavior modeling in commercial games." Proceedings of the 2004 Conference on Behavior Representation in Modeling and Simulation (BRIMS). 2004. <br/>
