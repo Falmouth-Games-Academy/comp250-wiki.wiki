@@ -44,6 +44,7 @@ Q-Values or Action-Values: Q-values are defined for states and actions. Q(S, A) 
 
 Rewards and Episodes: An agent over the course of its lifetime starts from a start state, makes a number of transitions from its current state to a next state based on its choice of action and also the environment the agent is interacting in. At every step of transition, the agent from a state takes an action, observes a reward from the environment, and then transits to another state. If at any point of time the agent ends up in one of the terminating states that means there are no further transition possible. This is said to be the completion of an episode.
 
+![Q- learning](https://cdn-images-1.medium.com/max/1200/1*0_TNa54fr_LsLOllgIsrcw.png)
 
 ## Game Examples
 Many AI learning techniques are employed in the development process of video games but rarely are games released with these mechanisms turned on. There are a few notable exceptions however. One such exception is the game series Black and White. This series has one of the first examples of reinforcement learning in a commercial video game. In the game you play a "god" with an avatar creature/pet that learns to behave in certain ways based on how the player treats it. The creature learns what actions and routines to follow based on how the player scolds or rewards the creature throughout the game. The creature learns using a variety of different learning algorithms including decision trees and neural networks.[4]
@@ -62,3 +63,5 @@ Many AI learning techniques are employed in the development process of video gam
 [3] GeeksforGeeks- https://www.geeksforgeeks.org/q-learning-in-python/ <br/>
 [4] Diller, David E., et al. "Behavior modeling in commercial games." Proceedings of the 2004 Conference on Behavior Representation in Modeling and Simulation (BRIMS). 2004. <br/>
 [5] John Stephenson (LOGKIK.com) - 6 ways Machine Learning will be used in game development: https://www.logikk.com/articles/machine-learning-in-game-development/<br/>
+[6] KDnuggets- (image) reinforcement learning/https://www.kdnuggets.com/2018/03/5-things-reinforcement-learning.html/<br>
+[7] Towards data science (image)- Q-learning/ Towards Data Science/ https://cdn-images-1.medium.com/max/1200/1*0_TNa54fr_LsLOllgIsrcw.png/ <br>
