@@ -1,5 +1,7 @@
 # Introduction 
->. *The simplest systems, While each alone are static, Together they teach...*
+*The simplest systems,  
+While each alone are static,  
+Together they teach...*
 
 A **Cellular Automaton** is an environment constituted by grids of cells. This cell owns a finite number of states, such as **On** and **Off**. 
 ![The Glider Gun by Bill Gosper](https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif)
