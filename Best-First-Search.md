@@ -1,7 +1,7 @@
 # Overview
-Heuristic value,  
+*Heuristic value,  
 Determines the new routes forth,  
-Traverse till goals found  
+Traverse till goals found*  
 
 While an Uninformed Search essentially searches a tree blindly, a Best-First Search selects new nodes to explore based on a measure of the node's value in finding the goal. A function of some sort is used to determine the value of nodes and the algorithm usually explores the highest value (closest to goal) node first. While this form of search can be vastly more efficient than Uninformed searches, the reliability of Best-First Searches is largely determined by the heuristic used to determine cost of nodes.
 
