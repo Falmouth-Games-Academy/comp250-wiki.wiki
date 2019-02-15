@@ -1,4 +1,7 @@
 # Overview
+*From root to the leaf,  
+Like sap in the veins of trees,  
+The search traverses*
 
 A tree is a data structure consisting of a hierarchy of linked nodes, starting with a root node which represents an initial state and branching out to subsequent child nodes representing alternate states and ending in leaf nodes that have no children nodes connected. A state represents the all encompassing state of the game, for example a state in a game of chess will take into account; piece positions, taken pieces, which players turn it is and the time elapsed. Nodes can have none, one or more child nodes. Moving between the nodes represents an action that can be taken to move between states. A solution is path between the root node and the goal node.
 
