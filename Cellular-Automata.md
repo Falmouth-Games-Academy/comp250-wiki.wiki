@@ -51,4 +51,8 @@ Wolfram Elemental CA: https://reference.wolfram.com/language/tutorial/CellularAu
 
 The Game of Life Ca: https://bitstorm.org/gameoflife/
 
+## References
+[1] En.wikipedia.org. (2019). Cellular automaton. [online] Available at: https://en.wikipedia.org/wiki/Cellular_automaton [Accessed 15 Feb. 2019].
+
+[2] Flache, p. (2015). What is cellular automata modeling?. [online] YouTube. Available at: https://www.youtube.com/watch?v=EyrwOf239M4 [Accessed 15 Feb. 2019].
 
