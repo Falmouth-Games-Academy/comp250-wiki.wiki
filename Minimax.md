@@ -12,7 +12,7 @@ A very similar algorithm to Minimax is coined Maximin, its is the exact same pre
 Minimax has seen great success in use with perfect information two player games such as tic-tac-toe and chess. In a zero-sum game minimax solution is the same as the Nash equilibrium.
 
 # Method
-Every board state in the tree has a value associated with it. If the maximum player has the upper hand in a state the value will be positive and if the minimum player has the upper hand a negative value will be given to the state [3]. For example in a chess game a state where white has more pieces left on the board will have a high value if the maximum player is white. 
+Every board state in the tree has a value associated with it, these values are gathered by performing a static evaluation on the leaf nodes [6]. If the maximum player has the upper hand in a state the value will be positive and if the minimum player has the upper hand a negative value will be given to the state [3]. For example in a chess game a state where white has more pieces left on the board will have a high value if the maximum player is white. 
 
 The algorithm moves down the tree checking the value of the deepest nodes it is allowed to reach, recording that value and then applying it to the previous node depending on if the value is best for the player who's turn it is. Once all options have been explored in the tree the optimal plays for each player on their turn will be known. 
 
@@ -92,4 +92,5 @@ def max_utility(state, player):
 [2] G. Yannakakis and J. Togelius, "Artificial intelligence and games.", Springer International Publishing, 2018.   
 [3] "Minimax Algorithm in Game Theory | Set 1 (Introduction) - GeeksforGeeks", GeeksforGeeks, 2019. [Online]. Available: https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-1-introduction/. [Accessed: 14- Feb- 2019].   
 [4] A. Scheucher, "The Reason for the Benefits of Minimax Search.", Citeseer.  
-[5] S. Verdu and H. Poor, "On minimax robustness: A general approach and applications", IEEE Transactions on Information Theory, vol. 30, no. 2, pp. 328-340, 1984. Available: 10.1109/tit.1984.1056876.
+[5] S. Verdu and H. Poor, "On minimax robustness: A general approach and applications", IEEE Transactions on Information Theory, vol. 30, no. 2, pp. 328-340, 1984. Available: 10.1109/tit.1984.1056876.  
+[6] S. Lague, Algorithms Explained – minimax and alpha-beta pruning. 2018.
