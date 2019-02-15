@@ -2,6 +2,7 @@
 
 [1] "Supervised learning is the algorithmic process of approximating the underlying function between labeled data and their corresponding attributes or features".
 
+
 This process has many uses within applications as listed by Christopher M. Bishop[1]:
 * Finanical services
 * Medical diagnosis
@@ -10,7 +11,7 @@ This process has many uses within applications as listed by Christopher M. Bisho
 * Image and speech recognition
 * User modelling
 
-As said by Christopher M. Bishop [1] "The ultimate goal of supervised learning is not to merely learn from the input-output pairs but to derive a function that approximates (better, imitates) their relationship." Which means that the function should still be useful when used with completely new data examples as it expands beyond simple spot the difference algorithm into a machine that can recognize any item and its attributes almost instantly.
+As said by Christopher M. Bishop [1] "The ultimate goal of supervised learning is not to merely learn from the input-output pairs but to derive a function that approximates (better, imitates) their relationship." Which means that the function should still be useful when used with completely new data examples as it expands beyond simple spot the difference algorithm into a machine that can recognize any item and its attributes almost instantly. In contrast, [Unsupervised Learning](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Unsupervised-Learning), searches for groups or clusters within the unidentified input data to find its structure instead of looking at the features of the output to identify a set of data.  
 
 # Method
 
