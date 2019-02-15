@@ -1,19 +1,17 @@
 # Overview
-Neuroevolution is a way of artificially simulating biological neural networks and artificial intelligence through the use of evolutionary algorithms such as NEAT.
+Neuroevolution is a way of artificially simulating biological neural networks and artificial intelligence through the use of evolutionary algorithms such as NEAT and machine learning.
+
+Neuroevolution is most commonly used for creating AI that simulates artificial life, evolutionary robotics such as autonomous cars and robots that can learn by interacting with their environment and [AI that plays games](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Why-Use-AI-to-Play-Games%3F).[2]
 
 ## NEAT(Neuro Evolution of Augmenting Typologies)
-NEAT is a Neuroevolution algorithm that works with the concept of species, Species are groups of  [4]
+NEAT is a Neuroevolution algorithm that works 
 
-## Evolution's and Generations
+[3][4]
+
 //Notes Fitness levels
 //Genomes
 //Species
-[3]
 
-# Uses of Neuroevolution
-
-## Creating AI that can play games
-[2]
 
 
 # References
