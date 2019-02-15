@@ -1,8 +1,8 @@
 _WIP article_
 # Overview
-Unique every time,  
+*Unique every time,  
 Procedural content gen,  
-Enhances design.   
+Enhances design*   
 
 
 Procedural content generation is a method of creating content - usually with limited user input - via an algorithm. [3] 
