@@ -7,6 +7,8 @@ Welcome to the research wiki for COMP250!
 [Suggested readings and topic assignments](https://docs.google.com/spreadsheets/d/1-6gOWY_6RJI1kkGI2WaaJyKVOtyFrbITTQxlCRVDbpo/edit?usp=sharing)
 
 # Contents
+## Cellular Automata
+[[Cellular Automata]]
 ## [[Tree Search]]  
 * [[Uninformed Searches]]
 * [[Monte Carlo Tree Search]] 
