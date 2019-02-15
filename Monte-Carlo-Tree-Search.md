@@ -52,4 +52,4 @@ The use of random plays may also help to diversify the playing decisions, where 
 * [5] G. N. Yannakakis and J. Togelius, "Artificial Intelligence and Games". Springer, 2018.
 * [6] R.  Eckhardt,  "Stan  ulam,  john  von  neumann,  and  the  monte  carlo  method," Los Alamos Science, vol. 15, no. 131-136, p. 30, 1987.
 * [7] J. Pittman, "The Pac-Man Dossier", February 2019. [Online]. Available: http://www.gamasutra.com/view/feature/132330/the_pacman_dossier.php?page=3 [Accessed: 13-Feb-2019]
-* [8] D. Higginbotham, "An Exhaustive Explanation of Minimax, a Staple AI Algorithm", January 2012. [Online]. Avialable: http://www.flyingmachinestudios.com/programming/minimax/
+* [8] D. Higginbotham, "An Exhaustive Explanation of Minimax, a Staple AI Algorithm", January 2012. [Online]. Available: http://www.flyingmachinestudios.com/programming/minimax/ [Accessed: 15-Feb-2019]
