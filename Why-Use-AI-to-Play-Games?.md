@@ -1,4 +1,8 @@
 # Overview
+*To strive above all,  
+For victory over death,  
+Why do we teach this?*
+
 There are many different reasons as to why you would want to create AI to play games but the 2 main reasons are:
 
 ## Creating AI to act as a opponent or an NPC
