@@ -29,7 +29,7 @@ Welcome to the research wiki for COMP250!
 * [[Neuroevolution]]
 * [[Supervised Learning]]
 
-##Optimisation Techniques
+## Optimisation Techniques
 * [[Local Search]]
 
 ## Decision techniques
