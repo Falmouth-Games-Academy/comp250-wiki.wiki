@@ -13,6 +13,7 @@ machine learning for PCG works by using techniques like Markov chain generation 
  Another method is to use the kernel methods such as Gaussian processes which are popular in approaches for nonlinear regression and classification [3] 
 
 
+# References
 [1] Georgios N. Yannakakis and Julian Togelius. Artificial Intelligence and Games. 2018.  
 [2] Summerville, Adam J., et al. "The learning of zelda: Data-driven learning of level topology." Proceedings of the FDG workshop on Procedural Content Generation in Games. 2015.  
 [3] Wilson, Andrew G., et al. "Fast kernel learning for multidimensional pattern extrapolation." Advances in Neural Information Processing Systems. 2014.
