@@ -1,4 +1,8 @@
 # Overview
+*Fear of the future,  
+All things are born mutable,  
+Where will this change lead?*
+
 The prospect of where AI will go in the future is very exciting. With the steady increase of research in the field creating a wider scope for research to be displayed and created we can see an exponential growth for this topic as displayed at IEEE CIG [2] and the AIIDE [3] conferences. AI is already used widely within video games for multiple purposes with the chance that many more are discovered.  
   
 There is not only purpose for AI in video games though, an even greater array of possibilities exist for its use in real world application, such as improving educational learning [8] and working in the health sector [9]. Overall we can expect to see AI evolve at an increasingly quick rate, but should this cause plausible worry in how advanced AI can get? An example of this would be a computer program called AlphaGo which [11] "became the first computer Go program to beat a human professional Go player without handicaps on a full-sized 19×19 board". This example shows how a machine can learn to become better than the professionals over time through iterative learning. AlphaGo also uses the [Monte Carlo Tree Search](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Monte-Carlo-Tree-Search) to [11] "find its moves based on knowledge previously "learned" by machine learning". 
