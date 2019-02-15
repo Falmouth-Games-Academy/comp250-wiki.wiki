@@ -1,4 +1,8 @@
 # Overview
+*To prioritise,  
+To choose from all that is there,  
+This is the method*
+
 Utility AI is a method for determining what an AI should do based on the information given to it. [[Behaviour Trees]] and [[Finite State Machines]] can provide a similar behaviour. However, both of those require a structure consisting of nodes connected to each other, causing information to need to traverse across them to get to the desired state. With utility based AI, the states are directly accessed. The variable factor with the highest priority will determine which state will be chosen.
 
 # Approaches to utility AI
