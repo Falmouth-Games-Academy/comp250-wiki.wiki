@@ -10,6 +10,8 @@ Yannakakis and Togelius say [1]"It should be noted that in the case of terrains,
 
 Fractals such as midpoint displacement algorithms are in common use for real-time map generation. midpoint displacement is explained as a simple algorithm for generating two-dimensional landscapes by repeatedly sub-dividing a line, the procedure is as follows start with a horizontal line find the mid point of the line and move the line up or down by a random amount, this results in breaking the line in two, this can be repeated for both of new lines and so on until the resolution is reached. Below is the midpoint algorithm visualized.
 
+in [2] a fractal based algorithm is presented called the Morphologically Constrained Midpoint Displacement (MCMD) it is based on improvements of the classical midpoint displacement methods and MDI algorithm. 
+
 ![](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp250-wiki/master/MidpointDisplacement.PNG)
 
 following this it said that an easy way of extending the midpoint displacement to two dimensions this would create two dimensional heightmaps that can be interpreted as three-dimensional landscapes this is the Diamond-Square algorithm [1](also known as “the cloud fractal” or “the plasma fractal” because of its frequent use for creating such effects).
