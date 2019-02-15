@@ -1,5 +1,3 @@
-_WIP article_
-
 # Overview
 There are many different reasons as to why you would want to create AI to play games but the 2 main reasons are:
 
@@ -12,12 +10,6 @@ Creating an AI agent that plays a game and finishes the game as fast as possible
 examples of AI agents that player games to win:
 * AlphaZero - A chess bot that competes against master chess players
 * AlphaStar - A deepmind AI that plays StarCraft
-
-// notes
-// NEAT (Neural Evolution of Augmenting Typologies)
-// Neuroevolution
-// Evolutionary algorithm
-// Artificial neural networks
 
 # References
 [1] G. N. Yannakakis and J. Togelius, "Artificial Intelligence and Games". Springer, 2018.  
