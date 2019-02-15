@@ -1,4 +1,3 @@
-_WIP article_
 # Overview
 Evolutionary Algorithms (EA) are a heuristic-based approach to solving problems and is usually used with other methods. It is also randomized global optimization algorithms [2]. In such a case, EA is used to find an optimal place to start with for another algorithm to work off of. An EA has four steps in general: initialization, selection, generic operators, and termination [1]. In an EA, more suitable members of an algorithm "will surive and proliferate", whilst others "will die off and not contribute to the gene pool or further generations" [1]. Schemes [1][4] and a rough pseudocode [3] of evolutionary algorithm is shown below
 
