@@ -1,4 +1,8 @@
-# Reinforcement learning
+# Overview
+*To act on its own,  
+And find the consequences,  
+With rewards are taught*  
+
 
 ![](https://www.kdnuggets.com/images/reinforcement-learning-fig1-700.jpg)
 
