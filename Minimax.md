@@ -23,7 +23,7 @@ The algorithm moves down the tree checking the value of the deepest nodes it is 
 # Advantages and disadvantages
 ### Advantages;
 * One of the best search types for two person perfect information games [4]
-* Can be enhanced with additions such as [[Alpha–Beta Pruning]]
+* Can be enhanced with additions such as Alpha–Beta Pruning
 * Robust at modeling uncertainties [5]
 
 ### Disadvantages;
