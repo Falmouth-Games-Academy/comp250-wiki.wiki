@@ -1,4 +1,8 @@
 # Overview
+*Water runs random,  
+Yet flows always to the sea,  
+Thus is fate surpassed*
+
 The Monte-Carlo Tree Search, commonly abbreviated MCTS, is a hot new family of AI algorithms. It combines state-of-the-art precision tree searching with wild random guesses [1] [2] [3]. It is particularly useful for real-time applications of AI in non-deterministic games, where the end game state is too far to predict, vaguely defined, or undefined altogether [3]. For example, Pac-Man has no end state--only two conditions to maintain: survive, and gain points [7].
 
 MCTS became the hot new thing after its proposal by Rémi Coulomb in 2006, in his creation of an AI designed to become the next top speedrunner of the hot new Chinese computer game, Go (~1000-2000BC) [3]. It is distinguishable from other algorithms in that it is non-deterministic, can be stopped at any time, and uses random decisions to determine an efficient path [2].
