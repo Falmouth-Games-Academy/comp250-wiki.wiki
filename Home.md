@@ -8,7 +8,7 @@ Welcome to the research wiki for COMP250!
 
 # Contents
 ## Cellular Automata
-[[Cellular Automata]]
+* [[Cellular Automata]]
 ## [[Tree Search]]  
 * [[Uninformed Searches]]
 * [[Monte Carlo Tree Search]] 
