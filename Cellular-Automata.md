@@ -13,7 +13,12 @@ A **Cellular Automaton** is an agent based model characterised by it's environme
 
 ## Overview 
 
-The basic principle of a cellular Automaton Model it is it's ** Spacial Structure**
+The basic principle of a cellular Automaton Model it is it's **Spacial Structure**.
+
+| Cell grid, also known as **"Cellular Wolrd"** |
+|:----------------------------------------------------------------------------------------:|
+| ![](https://www.researchgate.net/publication/326665499/figure/fig3/AS:653195516837889@1532745355875/Neighboring-type-in-cellular-automata-A-von-Neumann-configuration-B-Moor.png) |
+|There are many neigh borough patterns for CA, but the more famous ones are the [Von Neumann](https://en.wikipedia.org/wiki/Von_Neumann_cellular_automaton) and the [Moore](https://en.wikipedia.org/wiki/Moore_neighborhood) models  |
 
 This cell owns a finite number of states, such as **On** and **Off**. 
 
