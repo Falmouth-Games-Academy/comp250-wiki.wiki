@@ -1,4 +1,8 @@
 # Overview
+*On a dusty plain,  
+A many-armed bandit faces,   
+Their choices guns drawn*
+
 The K-armed bandit problem is described in [1]. It is a problem wherein the agent must make one of several choices. Upon making a choice, a numerical reward is given based on a stationary probability distribution. The goal is to maximise the total reward gained over a certain period. This requires an awareness of the probabilities at play, which may initially seem random. Development of this awareness can be achieved through [[machine learning]] [citation needed].
 
 # Applications in Monte-Carlo
