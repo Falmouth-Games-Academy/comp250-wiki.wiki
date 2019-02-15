@@ -7,10 +7,10 @@ Machine learning is the ability for artificial intelligence to learn and improve
 
 # How does machine learning for PCG works
 
-machine learning for PCG works by using techniques like Markov chain generation and non-negative matrix.[2]
+Machine learning for PCG works by using techniques like markov chain generation and non-negative matrix. While these methods do learn from existing levels they are unable to change common design decisions like length of a level and difficulty[2]
 
 
- Another method is to use the kernel methods such as Gaussian processes which are popular in approaches for nonlinear regression and classification [3] 
+Another method is to use the kernel methods such as gaussian processes which is popular in approaches for nonlinear regression and classification, a major issue with gaussian processes is that without human intervention they are unable to perform pattern discovery and extrapolation[3] 
 
 
 # References
