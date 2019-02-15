@@ -1,4 +1,8 @@
 # Overview
+Uninformed searches,  
+Traverse the tree without,  
+Specific knowledge
+
 Uninformed searches generate the search tree without specific information relating to the task.
 
 ## Breadth-First
