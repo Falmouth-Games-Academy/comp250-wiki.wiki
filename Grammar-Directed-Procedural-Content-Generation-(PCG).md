@@ -9,7 +9,9 @@ Grammar-directed procedural content generation works by having certain specific 
 
 # References
 author= A.B.Moghadam and M. K. Rafsanjani 
+
 title= A genetic approach in procedural content generation for platformer games level creation
 
 author= J. A. Hall and B. Williams and C. J. Headleand
+
 title= Artificial Folklore for Simulated Religions
