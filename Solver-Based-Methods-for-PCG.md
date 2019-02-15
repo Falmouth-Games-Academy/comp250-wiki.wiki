@@ -24,9 +24,8 @@ Level generation can use constraint solvers for good number of reasons such as p
 
 # References
 [1] G. N. Yannakakis and J. Togelius, "Artificial Intelligence and Games". Springer, 2018.  
-
-[2] [Kate Compton - Practical Procedural Generation for Everyone](https://youtu.be/WumyfLEa6bU?t=1436)  
-[3] http://pcgbook.com/wp-content/uploads/chapter08.pdf  
-[4] Tanagra: A Mixed-Initiative Level Design Tool  
-[5] http://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator   
-[6] http://www.constraintsolving.com/ 
+[2] K. Compton, "Practical Procedural Generation for Everyone", YouTube, 2019. [Online]. Available: https://www.youtube.com/watch?v=WumyfLEa6bU&feature=youtu.be&t=1436. [Accessed: 15- Feb- 2019].  
+[3] A. Smith, M. Nelson and M. Mateas, "LUDOCORE: A logical game engine for modeling videogames", Proceedings of the 2010 IEEE Conference on Computational Intelligence and Games, p. Chapter 8, 2010. Available: 10.1109/itw.2010.5593368 [Accessed 15 February 2019].    
+[4] G. Smith, J. Whitehead and M. Mateas, "Tanagra", Proceedings of the Fifth International Conference on the Foundations of Digital Games - FDG '10, 2010. Available: 10.1145/1822348.1822376 [Accessed 15 February 2019].  
+[5] K. Compton, "Tumblr", Galaxykate0.tumblr.com, 2019. [Online]. Available: http://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator. [Accessed: 15- Feb- 2019].  
+[6] "Constraint Solving", Constraintsolving.com, 2019. [Online]. Available: http://www.constraintsolving.com/. [Accessed: 15- Feb- 2019].   
