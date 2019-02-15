@@ -16,9 +16,13 @@ hill climbing is a optimization technique belonging to the local search family. 
 
 The objective in a Tabu Search is to constrain the search from returning to recently visited areas of the search space, the intention of this procedure is to produce a short term memory of recent moves in the search space and prevent future moves from undoing these changes.
 
-
+![Psuedocode for Tabu Search](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp250-wiki/master/TabuSearch.JPG)
 
 # Bibliography
 [1] [G.N. Yannakakis and J. Togelius, Artificial Intelligence and Games, Springer, 2018.](http://gameaibook.org/book.pdf)
 
 [2] [Skiena, Steven. The Algorithm Design Manual. (2nd ed.). Springer, 2010.](http://mimoza.marmara.edu.tr/~msakalli/cse706_12/SkienaTheAlgorithmDesignManual.pdf)
+
+[3] J. Brownlee. Tabu Search [Online]. Available:
+http://www.cleveralgorithms.com/nature-inspired/stochastic/tabu_search.html
+
