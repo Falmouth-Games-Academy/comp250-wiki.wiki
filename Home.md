@@ -34,6 +34,9 @@ Welcome to the research wiki for COMP250!
 * [[Behaviour Trees]]
 * [[Finite State Machines]]
 
+## Evolutionary Computation
+* [[Evolutionary Algorithms]]
+
 ## Discussion Topics
 * [[Future of game AI]]  
 * [[Why Use AI to Play Games?]]
