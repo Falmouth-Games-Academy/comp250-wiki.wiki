@@ -1,4 +1,8 @@
 # Overview
+Evolution of,
+The machine and the mind will,
+Uplift or destroy
+
 Neuroevolution is a way of artificially simulating biological neural networks and artificial intelligence through the use of evolutionary algorithms such as NEAT and machine learning.[3][4]
 
 Neuroevolution is most commonly used for creating AI that simulates artificial life, evolutionary robotics such as autonomous cars and robots that can learn by interacting with their environment and [AI that plays games](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Why-Use-AI-to-Play-Games%3F).[2]
