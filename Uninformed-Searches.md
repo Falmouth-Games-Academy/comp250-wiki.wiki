@@ -1,6 +1,6 @@
 # Overview
 Uninformed searches,  
-Traverse the tree without,  
+Traverse through the tree without,  
 Specific knowledge
 
 Uninformed searches generate the search tree without specific information relating to the task.
