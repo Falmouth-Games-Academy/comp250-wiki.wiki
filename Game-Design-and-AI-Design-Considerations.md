@@ -19,7 +19,7 @@ Another characteristic that needs to be taken into account when choosing an AI d
 # References
 <a name="1">1</a> C. Browne, E. Powley, D. Whitehouse, S. Lucas, P. I. Cowling, P. Rohlfshagen, S. Tavener, D. Perez, S. Samothrakis, S. Colton, "A Survey of Monte Carlo Tree Search Methods", IEEE Transactions on Computational Intelligence and AI in Games, vol. 4, no. 1, 2012.
 
-<a name="2">2</a> I. Millington and J. Funge, Artificial Intelligence for Games. London: CRC Press, 2016, pp. 98. [Online]. Available: http://gameaibook.org/book.pdf#page=120 [Accessed: 13- Feb- 2019]
+<a name="2">2</a> G. Yannakakis and J. Togelius, Artificial intelligence and games. Cham: Springer International Publishing, 2018. Available: http://gameaibook.org/book.pdf#page=120 [Accessed: 13- Feb- 2019]
 
 <a name="3">3</a> D. Perez et al., "Solving the Physical Traveling Salesman Problem: Tree Search and Macro Actions", IEEE Transactions on Computational Intelligence and AI in Games, vol. 6, no. 1, pp. 31-45, 2014. Available: 10.1109/tciaig.2013.2263884.
 
