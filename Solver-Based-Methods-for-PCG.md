@@ -1,4 +1,9 @@
 # Overview
+
+*Bound by set constraints,  
+Of logic and of value,  
+Sworn to solve the goal*
+
 Solver-based methods are a method of using algorithms to solve specific problems using constraints solvers, to help generate a set of solutions or a single best solution to a problem.[1]
 
 Solver based methods can be implemented in many different ways, such as mathematically or logically using logic based languages, such as [ASP (Answer Set Programming)](https://en.wikipedia.org/wiki/Answer_set_programming).[1][2]
