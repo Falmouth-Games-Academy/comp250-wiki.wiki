@@ -1,7 +1,7 @@
 # Overview
-Uninformed searches,  
+*Uninformed searches,  
 Traverse through the tree without,  
-Specific knowledge
+Specific knowledge*
 
 Uninformed searches generate the search tree without specific information relating to the task.
 
