@@ -15,8 +15,8 @@ A search strategy is deemed complete if it is guaranteed to find a solution if o
 * [[Best First Search]]  
 
 # References  
-[1] G. Yannakakis and J. Togelius, "Artificial intelligence and games.", Springer International Publishing, 2018.
-[2]"Tree Search", How2examples.com, 2019. [Online]. Available: http://how2examples.com/artificial-intelligence/tree-search. [Accessed: 15- Feb- 2019].
+[1] G. Yannakakis and J. Togelius, "Artificial intelligence and games.", Springer International Publishing, 2018.  
+[2]"Tree Search", How2examples.com, 2019. [Online]. Available: http://how2examples.com/artificial-intelligence/tree-search. [Accessed: 15- Feb- 2019].  
 
 
 
