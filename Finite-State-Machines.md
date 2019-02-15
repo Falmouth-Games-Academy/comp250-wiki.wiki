@@ -19,8 +19,8 @@ This example also illustrates a disadvantage of state machines. For example, a p
 
 # References
 * [1] G. N. Yannakakis and J. Togelius, Artificial Intelligence and Games. Springer, 2018.
-* [2] Available: http://publications.lib.chalmers.se/records/fulltext/245348/245348.pdf [Accessed: 15-Feb-2019]
-* [3] Available: http://gameprogrammingpatterns.com/state.html [Accessed: 15-Feb-2019]
-* [4] Available: https://docs.unity3d.com/Manual/StateMachineBasics.html [Accessed: 15-Feb-2019]
-* [5] Available: https://www.uml-diagrams.org/state-machine-diagrams.html [Accessed: 15-Feb-2019]
-* [6] Available: http://ai-depot.com/FiniteStateMachines/FSM-Background.html [Accessed: 15-Feb-2019]
+* [2] G. G. Pihlgren, M. Nilsson, M. Larsson, O. Olsson, T. Foughman, and V. Gustafsson, "Realistic NPCs in video games using different AI approaches," 2016. Available: http://publications.lib.chalmers.se/records/fulltext/245348/245348.pdf [Accessed: 15-Feb-2019]
+* [3]  R. Nystrom, "Game Programming Patterns." Genever Benning, 2014. Available: http://gameprogrammingpatterns.com/state.html [Accessed: 15-Feb-2019]
+* [4] Unknown author, "Unity - Manual: State Machine Basics", unknown date. Available: https://docs.unity3d.com/Manual/StateMachineBasics.html [Accessed: 15-Feb-2019]
+* [5] Unknown author, "UML State Machine Diagrams - Overview of Graphical Notation", unknown date. Available: https://www.uml-diagrams.org/state-machine-diagrams.html [Accessed: 15-Feb-2019]
+* [6] J. Brownlee, "Finite State Machines", unknown date. Available: http://ai-depot.com/FiniteStateMachines/FSM-Background.html [Accessed: 15-Feb-2019]
