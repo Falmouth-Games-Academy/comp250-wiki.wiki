@@ -87,6 +87,9 @@ def max_utility(state, player):
         return max_u </pre></code>
 *Shows a base example of the Minimax structure. Code is from http://cse3521.artifice.cc [1]*
 
+# Negamax
+Negamax is a variant of Minimax that works only for zero-sum two player games. It uses the fact that the value of a position to player A in these games is the negation of the value to player B. For example player A having a value of 10 in a state, will mean that to player B that state is a value of -10. Because of this it is possible to use a single procedure to value the state for both positions.
+
 # Example of Negamax with Alpha-Beta pruning in C#
 https://github.com/TMGilchrist/connect4/blob/master/MiniMaxScript.cs
 
