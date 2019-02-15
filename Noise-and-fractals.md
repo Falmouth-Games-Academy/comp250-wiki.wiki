@@ -10,7 +10,7 @@ Yannakakis and Togelius say "It should be noted that in the case of terrains, ot
 
 Fractals such as midpoint displacement algorithms are in common use for real-time map generation. midpoint displacement is explained as a simple algorithm for generating two-dimensional landscapes by repeatedly sub-dividing a line, the procedure is as follows start with a horizontal line find the mid point of the line and move the line up or down by a random amount, this results in breaking the line in two, this can be repeated for both of new lines and so on until the resolution is reached. Below is the midpoint algorithm visualized
 
-(https://raw.githubusercontent.com/Falmouth-Games-Academy/comp250-wiki/master/Midpoint Displacement.PNG)
+(https://raw.githubusercontent.com/Falmouth-Games-Academy/comp250-wiki/master/MidpointDisplacement.PNG)
 
 
 
