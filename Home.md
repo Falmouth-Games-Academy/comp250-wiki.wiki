@@ -21,6 +21,7 @@ Welcome to the research wiki for COMP250!
 * [[Solver Based Methods for PCG]]
 * [[Roles of PCG in Games]]
 * [[Grammar Directed Procedural Content Generation (PCG)]]
+* [[Machine learning for PCG]]
 
 ## Learning Techniques
 * [[Reinforcement learning]]
