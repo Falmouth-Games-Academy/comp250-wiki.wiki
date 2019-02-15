@@ -24,7 +24,7 @@ each of these cells.
 
 after following these steps this method can be called recursively for each of the four subsquares of the matrix, until you reach the resolution limit of the matrix (3*3 sub-squares), everytime this method is called reduce the range of the random values somewhat. this is shown in the following figure.
 
-![](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp250-wiki/master/MidpointDisplacement.PNG)
+![](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp250-wiki/master/Diamondstep.PNG)
 
 There are many more advanced methods for generating fractal noise such as Perlin noise which has some benefits over the Diamond square algorithm.
 
