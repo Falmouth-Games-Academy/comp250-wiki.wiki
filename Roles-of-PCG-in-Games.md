@@ -1,4 +1,3 @@
-_WIP article_
 # Overview
 *Unique every time,  
 Procedural content gen,  
