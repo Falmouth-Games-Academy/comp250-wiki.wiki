@@ -1,8 +1,8 @@
 # Overview
 
-When Machines are not,  
-Truly individuals,  
-How can they create?  
+*When Machines are not,   
+Truly individuals,   
+How can they create?*
 
 
 When games include AI and procedurally generated aspects to the game it can create a strong sense of individuality and uniqueness as it creates a system with the potential to always be different and new. However, AI still lacks the clarity of thought that occurs when someone creates an idea for a game or when an artist has a specific image for how they want something to look such as in map creation. One reason for this could be that these sorts of thoughts and the imagery that occurs with it is highly influenced by the creators past life experiences mixed in with the creator’s own imagination whereas when AI is used for procedural generation it must work within its own confines.
