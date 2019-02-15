@@ -1,6 +1,10 @@
 ![](https://www.outthere.fr/wp-content/uploads/2017/11/Deep_Mind_Atari_AI_algorithm.jpg)
 
 # Overview
+*Choose wisely the tool,  
+For each has its role, and each,  
+Can help or hinder*
+
 Choosing effective AI methods for a game is largely determined by the characteristics of the game and the characteristics of the AI algorithms you wish to design<sup>[2](#2)</sup>. These two aspects need to be considered independently of one another. 
 
 # Game Characteristics
