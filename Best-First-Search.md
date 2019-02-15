@@ -16,7 +16,6 @@ The most well-known best-first search algorithm is [[A* Algorithm]]. It is used 
 
 However, it can also be used for planning rather than simply navigating through the world [1]. This can be much more effective and it's been evidenced in 2009 Mario AI Competition [1]. 
 
-
 # References
-<br> [1] Georgios N. Yannakakis and Julian Togelius - Artificial Intelligence and Games </br>
-<br> [2] Xiao Cui and Hao Shi - A*-based Pathfinding in Modern Computer Games (http://paper.ijcsns.org/07_book/201101/20110119.pdf) </br>
+* [1] G. N. Yannakakis and J. Togelius, "Artificial Intelligence and Games". Springer, 2018
+* [2] X. Cui and H. Shi, "A*-based pathfinding in modern computer games," International Journal of Computer Science and Network Security, vol. 11, no. 1, pp. 125–130, 2011. Available: http://paper.ijcsns.org/07_book/201101/20110119.pdf [Accessed: 15-Feb-2019]
