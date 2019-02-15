@@ -2,7 +2,7 @@
 Minimise the loss,  
 Maximise the gain, then start,  
 All over again  
-
+  
 Minimax is a basic adversarial search algorithm, therefore, in its base form it requires two or more players [2]. This algorithm searches through all possible game states assuming both players play optimally. One player looks to minimise the maximum score of the opponent, while the opponent looks to maximise its own score. This is where the name Minimax comes from.  
   
 With more complicated games it becomes infeasible to search all possible games states for example, tic-tac-toe has a game tree size of 9! = 362,880 states which is feasible to traverse through; however, the Chess game tree has approximately 10<sup>154</sup> nodes which is infeasible to search through with modern computers [2]. When used for more complicated games Minimax is required to cut off its search at a given depth and evaluate the current game state returning the desirability of that state, the state with the best desirability for the Min player is then chosen.  
@@ -24,11 +24,12 @@ The algorithm moves down the tree checking the value of the deepest nodes it is 
 ### Advantages;
 * One of the best search types for two person perfect information games [4]
 * Can be enhanced with additions such as [[Alpha–Beta Pruning]]
+* Robust at modeling uncertainties [5]
 
 ### Disadvantages;
-* Depth of search must be restricted for more complex games
-* It's base form is restricted to adversarial games
-* Assumes all players play optimally
+* Depth of search must be restricted for more complex games [2]
+* Base form is restricted to adversarial games
+* Assumes all players play optimally [3]
 
 # Example Code in Python
 <pre><code> def minimax(state):
@@ -91,3 +92,4 @@ def max_utility(state, player):
 [2] G. Yannakakis and J. Togelius, "Artificial intelligence and games.", Springer International Publishing, 2018.   
 [3] "Minimax Algorithm in Game Theory | Set 1 (Introduction) - GeeksforGeeks", GeeksforGeeks, 2019. [Online]. Available: https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-1-introduction/. [Accessed: 14- Feb- 2019].   
 [4] A. Scheucher, "The Reason for the Benefits of Minimax Search.", Citeseer.  
+[5] S. Verdu and H. Poor, "On minimax robustness: A general approach and applications", IEEE Transactions on Information Theory, vol. 30, no. 2, pp. 328-340, 1984. Available: 10.1109/tit.1984.1056876.
