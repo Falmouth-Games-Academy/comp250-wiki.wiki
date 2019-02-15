@@ -3,12 +3,12 @@
 Determines the new routes forth,  
 Traverse till goals found*  
 
-While an Uninformed Search essentially searches a tree blindly, a Best-First Search selects new nodes to explore based on a measure of the node's value in finding the goal. A function of some sort is used to determine the value of nodes and the algorithm usually explores the highest value (closest to goal) node first. While this form of search can be vastly more efficient than Uninformed searches, the reliability of Best-First Searches is largely determined by the heuristic used to determine cost of nodes.
+While an Uninformed Search essentially searches a tree blindly, a Best-First Search selects new nodes to explore based on a measure of the node's value in finding the goal. A function of some sort is used to determine the value of nodes and the algorithm usually explores the highest value (closest to goal) node first. While this form of search can be vastly more efficient than Uninformed searches, the reliability of Best-First Searches is largely determined by the heuristic used to determine the cost of nodes.
 
 ## Greedy Best-First Search
-The most basic implementation of a best-first search is a greedy search. This algorithm always chooses the node with the best value, without considering the total value of previous nodes explored [3]. The value is often the distance to the destination. This means that while at first the search will head in the direction that appears to be the best, it may have missed much better paths that could only be reached by a node with a low value.
+The most basic implementation of a best-first search is a greedy search. This algorithm always chooses the node with the best value, without considering the total value of previous nodes explored [3]. The value is often the distance to the destination. This means that while at first, the search will head in the direction that appears to be the best, it may have missed much better paths that could only be reached by a node with a low value.
 
-Because of this, it can be a very unreliable algorithm especially in complex trees. However, in cases where situation causes the heuristic values to present a clear and unobstructed route to the goal, a best-first search can be a very fast algorithm.
+Because of this, it can be a very unreliable algorithm, especially in complex trees. However, in cases where situation causes the heuristic values to present a clear and unobstructed route to the goal, a best-first search can be a very fast algorithm.
 
 ## A* Search 
 
