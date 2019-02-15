@@ -3,12 +3,17 @@
 While each alone are static,  
 Together they teach...*
 
-A **Cellular Automaton** is an environment constituted by grids of cells. This cell owns a finite number of states, such as **On** and **Off**. 
-|Bill Gosper                                                                                                 |
-|:----------------------------------------------------------------------------------------------------------:|
-| ![](https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif)                            |
+A **Cellular Automaton** is an agent based model characterised by it's environment, which is constituted by grids of cells, which comunicate with eachother creating a **quasi-homogenous pattern**.
+
+| [Bill Gosper](https://en.wikipedia.org/wiki/Bill_Gosper)'s Glider Gun |
+|:----------------------------------------------------------------------------------------:|
+| ![](https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif) |
+|Gosper's Glider gun is one of the most famous representations of Cellular Automata which can be found in the "[Game of Life](https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif)"|
 
 
+##Overview 
+
+ This cell owns a finite number of states, such as **On** and **Off**. 
 
 The **Cells** surrounding a single cell is known as **neighborough**. All change their state in base of the state of their neighbouring cells using a **mathematical algorithim** given by the creator. 
 Such Mathematical Algorithim can be represented as: 
