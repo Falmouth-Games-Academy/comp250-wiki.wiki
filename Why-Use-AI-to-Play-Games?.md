@@ -3,7 +3,7 @@
 For victory over death,  
 Why do we teach this?*
 
-There are several different reasons as to why you would want to create AI to play games but the 2 main reasons are:
+There are several different reasons as to why you would want to create AI to play games but the 3 main reasons are:
 
 ## Creating AI to act as a opponent or an NPC
 Creating AI agents that act as an opponent or a NPC in a game, these AI agents don't need to be complex and most of the time aren't but they bring important gameplay value often rendering a game world feeling more "alive" by populating a world with NPCs.
