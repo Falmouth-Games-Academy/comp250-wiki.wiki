@@ -38,6 +38,8 @@ To conclude everything, I'll show an example of an evolutionary algorithm. Basic
 
 ![eaexample](https://user-images.githubusercontent.com/24192506/52864865-d2294280-3143-11e9-98ad-51395c13b5cb.gif)
 
+To get some grip of *genetic programming*, one could use a freely downloadable introduction to it [[here|http://www.gp-field-guide.org.uk/]].
+
 
 # References
 <br> [1] Devin Soni, "Introduction to Evolutionary Algorithms", Feb 18, 2018. Available: https://towardsdatascience.com/introduction-to-evolutionary-algorithms-a8594b484ac [Accessed: 12-Feb-2019] </br>
