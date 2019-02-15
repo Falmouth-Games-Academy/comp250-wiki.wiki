@@ -13,13 +13,13 @@ Clustering is the unsupervised learning task of grouping unlabeled data points i
 Valid clustering depends only on the data attributes used in the algorithm since this is how it assesses similarities in the data. Good clustering is judged based on two core properties: 1) High cluster density and 2) High cluster to cluster separation space.
 
 ![K-means Clustering](https://www.iotforall.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-17-at-8.10.14-PM.png)  
-*K-means Clustering<sup>[6](#6</sup>*
+*K-means Clustering*<sup>[6](#6</sup>
 
 ## K-means Clustering
 A K-means<sup>[7](#7)</sup> clustering algorithm iteratively updates the number of clusters (K) and the assignment of data points to centroids<sup>[8](#8)</sup>. Each centroid defines a cluster. Data points are assigned to a centroid based on its squared Euclidean distance to that centroid. The centroids are continuously recomputed using the mean of all data points assigned to each centroid's cluster. This algorithm works for a predetermined K value (number of clusters). To find the most accurate estimate for K, the user must run the algorithm with a range of different values for K and compare the results. A way to determine the most accurate k value is to take the average distance of the data points (within each cluster) to the centroid point of that cluster and measure this against the different K value options. Often described as Distortion vs a number of K values. You can use this to see where the elbow point is (a steep climb in the distortion) as shown in the graph below. This should lead to a final result of clusters with the two core properties mentioned earlier.
 
 
-![Elbow Point](https://pythonprogramminglanguage.com/wp-content/uploads/2017/07/elbow-method.png) 
+![Elbow Point](https://pythonprogramminglanguage.com/wp-content/uploads/2017/07/elbow-method.png)<br/>
 *The graph indicates an Elbow Point at a K value of 3*
 
 
