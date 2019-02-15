@@ -37,8 +37,8 @@ An alternative method exists which is based on calculating the [3] "density of t
 
 Here is a picture which represents the differences between Supervised Learning and Unsupervised Learning: ![](https://2s7gjr373w3x22jf92z99mgm5w-wpengine.netdna-ssl.com/wp-content/uploads/2018/09/WD_2.jpg)
 
-[1] Georgios N. Yannakakis and Julian Togelius. Artificial Intelligence and Games. 2018.
-[2] https://en.wikipedia.org/wiki/Supervised_learning
-[3] Zoubin Ghahramani and Michael I. Jordan. Supervised learning from incomplete data via an EM approach. 1994.
-[4] Pattern Recognition and Machine Learning.Christopher M. Bishop.  2006.
+[1] Georgios N. Yannakakis and Julian Togelius. Artificial Intelligence and Games. 2018. <br/>
+[2] https://en.wikipedia.org/wiki/Supervised_learning <br/>
+[3] Zoubin Ghahramani and Michael I. Jordan. Supervised learning from incomplete data via an EM approach. 1994. <br/>
+[4] Pattern Recognition and Machine Learning.Christopher M. Bishop.  2006. <br/>
 
