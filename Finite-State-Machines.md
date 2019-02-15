@@ -1,4 +1,8 @@
 # Overview
+*Each state a being,  
+Back and forth the ebb and flow,  
+We are all cycles*
+
 A finite state machine or *FSM* is a construct of states, actions within the states, and transitions between them. FSMs were a common feature in game AI up to the early 2000's [1]. In this application, the state can reflect the action of the agent, such "chasing player". The transitions are the conditions that make them change to a different action, such as "player picks up death ray", wherein the state will subsequently change to a different one, such as "run away".
 
 A finite state machine can be implemented in a multitude of ways. Hand-programming using function delegates or enums as state descriptors is possible; however, some game engines provide visually-oriented approaches alternatives. Unity, for example, utilises state machines for its animation system [4].
