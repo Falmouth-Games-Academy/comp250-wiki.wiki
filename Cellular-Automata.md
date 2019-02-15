@@ -1,4 +1,4 @@
-# Introduction 
+## Introduction 
 *The simplest systems,  
 While each alone are static,  
 Together they teach...*
@@ -11,9 +11,11 @@ A **Cellular Automaton** is an agent based model characterised by it's environme
 |Gosper's Glider gun is one of the most famous representations of Cellular Automata which can be found in the "[Game of Life](https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif)"|
 
 
-##Overview 
+## Overview 
 
- This cell owns a finite number of states, such as **On** and **Off**. 
+The basic principle of a cellular Automaton Model it is it's ** Spacial Structure**
+
+This cell owns a finite number of states, such as **On** and **Off**. 
 
 The **Cells** surrounding a single cell is known as **neighborough**. All change their state in base of the state of their neighbouring cells using a **mathematical algorithim** given by the creator. 
 Such Mathematical Algorithim can be represented as: 
