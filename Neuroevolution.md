@@ -1,7 +1,7 @@
 # Overview
-Evolution of,
-The machine and the mind will,
-Uplift or destroy
+Evolution of,  
+The machine and the mind will,  
+Uplift or destroy  
 
 Neuroevolution is a way of artificially simulating biological neural networks and artificial intelligence through the use of evolutionary algorithms such as NEAT and machine learning.[3][4]
 
