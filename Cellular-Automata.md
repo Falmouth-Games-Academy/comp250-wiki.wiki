@@ -12,26 +12,38 @@ A **Cellular Automaton** is an agent based model characterised by it's environme
 
 
 ## Overview 
+There are **3** basic principles to Cellular Automata.
 
-The basic principle of a cellular Automaton Model it is it's **Spacial Structure**.
+The first principle of a cellular Automaton Model it is it's **Spacial Structure**. The spacial grid is where all the 
+cells lies, which might be represented as a checkerboard.
 
 | Cell grid, also known as **"Cellular Wolrd"** |
 |:----------------------------------------------------------------------------------------:|
 | ![](https://www.researchgate.net/publication/326665499/figure/fig3/AS:653195516837889@1532745355875/Neighboring-type-in-cellular-automata-A-von-Neumann-configuration-B-Moor.png) |
 |There are many neighborough patterns for CA, but the more famous ones are the [Von Neumann](https://en.wikipedia.org/wiki/Von_Neumann_cellular_automaton) and the [Moore](https://en.wikipedia.org/wiki/Moore_neighborhood) models  |
 
+The second principle of cellular automaton model is the **local interaction**. 
+
 The neighbouring composition defines the behaviour in which the states are going to change in regards to the cell. The larger the influence of a single cell the wider the change of pattern generated.
 
+The way you can model the pattern is by modify the model interaction it's trought it's princples:
 
-This cell owns a finite number of states, such as **On** and **Off**. 
+1. This cell owns a finite number of states, which can be data such as **On** and **Off*. 
+2. The agents can change their state in base of the neighbouring states. 
+
+The states might be affected in 2 main dynamics:
+### 1: Influence Dynamics
+_In influence dynamic, the agent never changes its position, but it can change it's state following the state of the surrounding neighbours_
+### 2: Mirgration Dynamics 
+_In Migration Dynamics, the agent might change it's position following the position of it's neighbours_
 
 The **Cells** surrounding a single cell is known as **neighborough**. All change their state in base of the state of their neighbouring cells using a **mathematical algorithim** given by the creator. 
-Such Mathematical Algorithim can be represented as: 
+Such Mathematical Algorithm can be represented as: 
 
 ![](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp250-wiki/master/Alessio's%20Images/Capture.PNG)
 
 
-The formula describes the relationship between the *singular cell state over time in function of it's neighbouring cell*s.
+The formula describes the relationship between the *singular cell state over time in function of its neighbouring cell*s.
 
 notes: 
 Notorious Example: 
