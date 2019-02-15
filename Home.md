@@ -26,6 +26,7 @@ Welcome to the research wiki for COMP250!
 * [[Reinforcement learning]]
 * [[Unsupervised Learning]]
 * [[Neuroevolution]]
+* [[Supervised Learning]]
 
 ## Decision techniques
 * [[Utility based AI]]
