@@ -1,7 +1,7 @@
 # Overview
-Minimise the loss,  
+*Minimise the loss,  
 Maximise the gain, then start,  
-All over again  
+All over again*  
   
 Minimax is a basic adversarial search algorithm, therefore, in its base form it requires two or more players [2]. This algorithm searches through all possible game states assuming both players play optimally. One player looks to minimise the maximum score of the opponent, while the opponent looks to maximise its own score. This is where the name Minimax comes from.  
   
