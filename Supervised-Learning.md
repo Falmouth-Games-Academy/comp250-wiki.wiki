@@ -1,4 +1,7 @@
-# Introduction
+# Overview
+*Learning to discern,  
+The data from the darkness,  
+Eyes in the forest*
 
 [1] "Supervised learning is the algorithmic process of approximating the underlying function between labeled data and their corresponding attributes or features".
 
