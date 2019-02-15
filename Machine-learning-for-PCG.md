@@ -5,14 +5,14 @@ How shall they now fare?*
 
 Machine learning is the ability for artificial intelligence to learn and improve from experience without being reprogrammed. Its’ use in Procedural content generation (PCG) is to use models trained on existing content [1]
 
-# How does machine learning for pcg works
+# How does machine learning for PCG works
 
-machine learning for pcg works by using techniques like markov chain generation and non-negative matrix.[2]
-
-
- A another method is to use the kernel methods such as gaussian processes which is popular in approaches for nonlinear regression and classification [3] 
+machine learning for PCG works by using techniques like Markov chain generation and non-negative matrix.[2]
 
 
-[1]https://books.google.co.uk/books?id=HK1MDwAAQBAJ&pg=PA171&lpg=PA171&dq#v=onepage&q&f=false
-[2]https://pdfs.semanticscholar.org/5c31/cc6d908b261dbc794d55a3bdae9a216522b4.pdf
-[3]https://papers.nips.cc/paper/5372-fast-kernel-learning-for-multidimensional-pattern-extrapolation.pdf
+ Another method is to use the kernel methods such as Gaussian processes which are popular in approaches for nonlinear regression and classification [3] 
+
+
+[1] Georgios N. Yannakakis and Julian Togelius. Artificial Intelligence and Games. 2018.  
+[2] Summerville, Adam J., et al. "The learning of zelda: Data-driven learning of level topology." Proceedings of the FDG workshop on Procedural Content Generation in Games. 2015.  
+[3] Wilson, Andrew G., et al. "Fast kernel learning for multidimensional pattern extrapolation." Advances in Neural Information Processing Systems. 2014.
