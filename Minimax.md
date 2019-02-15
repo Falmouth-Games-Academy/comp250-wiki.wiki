@@ -5,26 +5,26 @@ All over again*
   
 Minimax is a basic adversarial search algorithm, therefore, in its base form it requires two or more players [2]. This algorithm searches through all possible game states assuming both players play optimally. One player looks to minimise the maximum score of the opponent, while the opponent looks to maximise its own score. This is where the name Minimax comes from.  
   
-With more complicated games it becomes infeasible to search all possible games states for example, tic-tac-toe has a game tree size of 9! = 362,880 states which is feasible to traverse through; however, the Chess game tree has approximately 10<sup>154</sup> nodes which is infeasible to search through with modern computers [2]. When used for more complicated games Minimax is required to cut off its search at a given depth and evaluate the current game state returning the desirability of that state, the state with the best desirability for the Min player is then chosen.  
+With more complicated games it becomes infeasible to search all possible games states, for example, tic-tac-toe has a game tree size of 9! = 362,880 states which is feasible to traverse through; however, the Chess game tree has approximately 10<sup>154</sup> nodes which are infeasible to search through with modern computers [2]. When used for more complicated games Minimax is required to cut off its search at a given depth and evaluate the current game state returning the desirability of that state, the state with the best desirability for the Min player is then chosen.  
   
-A very similar algorithm to Minimax is coined Maximin, its is the exact same premise but instead of looking to minimise the opponents maximum it tries to maximise its own score while the opponent is trying to minimise the first players score. This requires the same rules for the search it just changes what states are picked for the players.  
+A very similar algorithm to Minimax is coined Maximin, it is the exact same premise but instead of looking to minimise the opponents maximum it tries to maximise its own score while the opponent is trying to minimise the first player's score. This requires the same rules for the search it just changes what states are picked for the players.  
   
-Minimax has seen great success in use with perfect information two player games such as tic-tac-toe and chess. In a zero-sum game minimax solution is the same as the Nash equilibrium.
+Minimax has seen great success in use with perfect information two-player games such as tic-tac-toe and chess. In a zero-sum game minimax solution is the same as the Nash equilibrium.
 
 # Method
-Every board state in the tree has a value associated with it, these values are gathered by performing a static evaluation on the leaf nodes [6]. If the maximum player has the upper hand in a state the value will be positive and if the minimum player has the upper hand a negative value will be given to the state [3]. For example in a chess game a state where white has more pieces left on the board will have a high value if the maximum player is white. 
+Every board state in the tree has a value associated with it, these values are gathered by performing a static evaluation on the leaf nodes [6]. If the maximum player has the upper hand in a state the value will be positive and if the minimum player has the upper hand a negative value will be given to the state [3]. For example, in a chess game, a state where white has more pieces left on the board will have a high value if the maximum player is white. 
 
-The algorithm moves down the tree checking the value of the deepest nodes it is allowed to reach, recording that value and then applying it to the previous node depending on if the value is best for the player who's turn it is. Once all options have been explored in the tree the optimal plays for each player on their turn will be known. 
+The algorithm moves down the tree checking the value of the deepest nodes it is allowed to reach, recording that value and then applying it to the previous node depending on if the value is best for the player whose turn it is. Once all options have been explored in the tree the optimal plays for each player on their turn will be known. 
 
 ## Visual Example
 ![Minimax Example](https://upload.wikimedia.org/wikipedia/commons/e/e1/Plminmax.gif)  
-*Animated Example for the Minimax search algorithm in action, working through a two player game with two moves for each player. From: https://upload.wikimedia.org/wikipedia/commons/e/e1/Plminmax.gif.*
+*Animated Example for the Minimax search algorithm in action, working through a two-player game with two moves for each player. From: https://upload.wikimedia.org/wikipedia/commons/e/e1/Plminmax.gif.*
 
 # Advantages and disadvantages
 ### Advantages;
 * One of the best search types for two person perfect information games [4]
 * Can be enhanced with additions such as Alpha–Beta Pruning
-* Robust at modeling uncertainties [5]
+* Robust at modelling uncertainties [5]
 
 ### Disadvantages;
 * Depth of search must be restricted for more complex games [2]
@@ -88,7 +88,7 @@ def max_utility(state, player):
 *Shows a base example of the Minimax structure. Code is from http://cse3521.artifice.cc [1]*
 
 # Negamax
-Negamax is a variant of Minimax that works only for zero-sum two player games. It uses the fact that the value of a position to player A in these games is the negation of the value to player B. For example player A having a value of 10 in a state, will mean that to player B that state is a value of -10. Because of this it is possible to use a single procedure to value the state for both positions.
+Negamax is a variant of Minimax that works only for zero-sum two-player games. It uses the fact that the value of a position to player A in these games is the negation of the value to player B. For example player A having a value of 10 in a state, will mean that to player B that state is a value of -10. Because of this, it is possible to use a single procedure to value the state for both positions.
 
 # Example of Negamax with Alpha-Beta pruning in C#
 https://github.com/TMGilchrist/connect4/blob/master/MiniMaxScript.cs
