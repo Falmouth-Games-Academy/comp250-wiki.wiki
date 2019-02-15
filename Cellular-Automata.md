@@ -1,3 +1,8 @@
+# Overview
+*The simplest systems,  
+While each alone are static,  
+Together they teach*
+
 notes: 
 Notorious Example: 
 
