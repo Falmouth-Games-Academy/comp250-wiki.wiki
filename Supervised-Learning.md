@@ -3,7 +3,7 @@
 [1] "Supervised learning is the algorithmic process of approximating the underlying function between labeled data and their corresponding attributes or features".
 
 
-This process has many uses within applications as listed by Christopher M. Bishop[1]:
+This process has many uses within applications as listed by Georgios N. Yannakakis and Julian Togelius [1]:
 * Finanical services
 * Medical diagnosis
 * Fraud detection
@@ -11,7 +11,9 @@ This process has many uses within applications as listed by Christopher M. Bisho
 * Image and speech recognition
 * User modelling
 
-As said by Christopher M. Bishop [1] "The ultimate goal of supervised learning is not to merely learn from the input-output pairs but to derive a function that approximates (better, imitates) their relationship." Which means that the function should still be useful when used with completely new data examples as it expands beyond simple spot the difference algorithm into a machine that can recognize any item and its attributes almost instantly. In contrast, [Unsupervised Learning](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Unsupervised-Learning), searches for groups or clusters within the unidentified input data to find its structure instead of looking at the features of the output to identify a set of data.  
+As said by Georgios N. Yannakakis [1] "The ultimate goal of supervised learning is not to merely learn from the input-output pairs but to derive a function that approximates (better, imitates) their relationship." Which means that the function should still be useful when used with completely new data examples as it expands beyond simple spot the difference algorithm into a machine that can recognize any item and its attributes almost instantly. In contrast, [Unsupervised Learning](https://github.com/Falmouth-Games-Academy/comp250-wiki/wiki/Unsupervised-Learning), searches for groups or clusters within the unidentified input data to find its structure instead of looking at the features of the output to identify a set of data.  
+
+An example of a **classification** problem being [4]" Cases such as the digit recognition example, in which the aim is to assign each input vector to one of a finite number of discrete categories, are called **classification** problems." However, [4] "If the desired output consists of one or more continuous variables, then the task is called **regression**. An example of a regression problem would be the prediction of the yield in a chemical manufacturing process in which the inputs consist of the concentrations of reactants, the temperature, and the pressure." 
 
 # Method
 
@@ -32,7 +34,8 @@ An alternative method exists which is based on calculating the [3] "density of t
 
 Here is a picture which represents the differences between Supervised Learning and Unsupervised Learning: ![](https://2s7gjr373w3x22jf92z99mgm5w-wpengine.netdna-ssl.com/wp-content/uploads/2018/09/WD_2.jpg)
 
-[1] Christopher M. Bishop. Pattern Recognition and Machine Learning. 2006.
+[1] Georgios N. Yannakakis and Julian Togelius. Artificial Intelligence and Games. 2018.
 [2] https://en.wikipedia.org/wiki/Supervised_learning
-[3] Zoubin Ghahramani and Michael I. Jordan. Supervised learning from incomplete data via an EM approach. 1994
+[3] Zoubin Ghahramani and Michael I. Jordan. Supervised learning from incomplete data via an EM approach. 1994.
+[4] Pattern Recognition and Machine Learning.Christopher M. Bishop.  2006.
 
