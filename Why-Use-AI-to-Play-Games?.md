@@ -20,5 +20,5 @@ examples of AI agents that player games to win:
 // Artificial neural networks
 
 # References
-[1] 3.1 Why Use AI to Play Games? - Artificial Intelligence and Games  
-[2] https://www.youtube.com/watch?v=qv6UVOQ0F44&feature=youtu.be&a=  
+[1] G. N. Yannakakis and J. Togelius, "Artificial Intelligence and Games". Springer, 2018.  
+[2] "MarI/O - Machine Learning for Video Games", YouTube, 2019. [Online]. Available: https://www.youtube.com/watch?v=qv6UVOQ0F44. [Accessed: 15- Feb- 2019].  
