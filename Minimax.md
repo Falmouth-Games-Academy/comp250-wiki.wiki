@@ -87,6 +87,9 @@ def max_utility(state, player):
         return max_u </pre></code>
 *Shows a base example of the Minimax structure. Code is from http://cse3521.artifice.cc [1]*
 
+# Example of Negamax with Alpha-Beta pruning in C#
+https://github.com/TMGilchrist/connect4/blob/master/MiniMaxScript.cs
+
 # References
 [1] "Adversarial search", Cse3521.artifice.cc, 2019. [Online]. Available: http://cse3521.artifice.cc/adversarial-search.html. [Accessed: 14- Feb- 2019].    
 [2] G. Yannakakis and J. Togelius, "Artificial intelligence and games.", Springer International Publishing, 2018.   
