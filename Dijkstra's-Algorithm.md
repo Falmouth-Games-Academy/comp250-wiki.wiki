@@ -1,7 +1,7 @@
 # Overview
 *Between the two points,  
 Consider each node for weight,  
-And find short path*
+And find the short path*
 
 Dijkstra's algorithm is a graph-traversal algorithm often used for pathfinding. It was first described by Dijkstra in 1959 [1] and formed the basis for the A* pathfinding algorithm [2].
 
