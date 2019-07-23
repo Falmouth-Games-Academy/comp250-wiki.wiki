@@ -45,8 +45,7 @@ There are two main methods of training artificial intelligence, machine learning
 In 2018 for the first time a computer won the imitation game and passed the Turing test. The computer in question is the Google Duplex <sup>[2](#2)</sup>. Duplex is a computer designed to take appointment calls for people to save on labour and allow people to not get stuck in call ques<sup>[2](#2)</sup>. Duplex is an incredibly advanced system that is able to pass for a human pausing and exclaiming like a real person during the call. To do this Duplex makes use of deep neural networks<sup>[2](#2)</sup><sup>[3](#3)</sup>.
 
 ![](https://1.bp.blogspot.com/-WdgRuOg6lwc/WvEZTDLYg_I/AAAAAAAACsM/QNLSl4Yid9wKij_2KNpCRiXjiyeptu9vgCLcBGAs/s1600/rnn_big.png)
-*figure 1: Incoming sound is processed through an ASR system. This produces text that is analyzed with context data and other inputs to produce a response text that is read aloud through the TTS system.
-*<sup>[2](#2)</sup>
+*figure 1: Incoming sound is processed through an ASR system. This produces text that is analyzed with context data and other inputs to produce a response text that is read aloud through the TTS system.*<sup>[2](#2)</sup>
 # Sources
 <a name="1">1</a> A.M. Turing, Computing Machinery and Intelligence. Mind, vol.59, no. 236, pp.433-460, 1950 
 
