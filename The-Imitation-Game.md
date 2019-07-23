@@ -26,12 +26,12 @@ repeated by an intermediary. The object of the game for the third
 player (B) is to help the interrogator. The best strategy for her
 is probably to give truthful answers. She can add such things
 as ' I am the woman, don't listen to him t' to her answers, but
-it will avail nothing as the man can make mmilar remarks.
+it will avail nothing as the man can make similar remarks.
 We now ask the question, ' What will happen when a machine
 takes the part of A in this game ?' Will the interrogator decide
 wrongly as often when the game is played like this as he does
 when the game is played between a man and a woman ? These
-questions replace our original,' Can machines think ? '"
+questions replace our original,' Can machines think ? '"<sup>[1](#1)</sup>
 
 # Sources
 <a name="1">1</a> A.M. Turing, Computing Machinery and Intelligence. Mind, vol.59, no. 236, pp.433-460, 1950 
