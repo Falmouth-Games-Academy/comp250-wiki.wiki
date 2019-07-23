@@ -33,11 +33,11 @@ wrongly as often when the game is played like this as he does
 when the game is played between a man and a woman ? These
 questions replace our original,' Can machines think ? '"<sup>[1](#1)</sup>
 
-# Machine Learning vs Neural Networks
-
+# Machine Learning vs Deep Learning
+There are two main methods of training artificial intelligence, machine learning which teaches the computer to complete a task to great efficiency, and deep learning which accomplishes the same aim with greater flexibility due to the use of neural nets so simulate the human brain. 
 ## Machine Learning
 
-## Neural Networks
+## Deep Learning
 
 # Sources
 <a name="1">1</a> A.M. Turing, Computing Machinery and Intelligence. Mind, vol.59, no. 236, pp.433-460, 1950 
