@@ -30,7 +30,7 @@ Welcome to the research wiki for COMP250!
 * [[Unsupervised Learning]]
 * [[Neuroevolution]]
 * [[Supervised Learning]]
-
+* [[Q Learning]]
 ## Optimisation Techniques
 * [[Local Search]]
 
