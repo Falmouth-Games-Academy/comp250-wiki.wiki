@@ -1,6 +1,6 @@
 # Overview
 
-In 1950 Alan Turing posed a question in his paper computing machinery and intelligence. The question "Can machines think?"<sup>[1](#1)</sup> while a very simple question even now almost 70 years later we still do not have an answer. 
+In 1950 Alan Turing posed a question in his paper computing machinery and intelligence. The question "Can machines think?"<sup>[1](#1)</sup> while a very simple question even now almost 70 years later we still do not have a definitive answer. 
 
 # The Game
 
