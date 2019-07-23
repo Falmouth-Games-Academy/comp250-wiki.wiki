@@ -17,9 +17,16 @@ Eventually the agent will perform the sequence of actions that generate the grea
 ##
 In this formula the Q-Value yielded from state(s) and performing action(a) is equal to the reward r(s,a) plus the highest Q-Value possible from the next state. Gamma in this instance is the factor that controls the contribution of rewards in the future.
 
-Q(s',a) depends on Q(s",a) which will then have a coefficient of gamma(the discount factor) squared. Therefore the Q-Value depends on q_values for future states as shown below:
+Q(s',a) depends on Q(s",a) which will then have a coefficient of gamma(the discount factor) squared. Therefore the Q-Value depends on Q-Values for future states as shown below:
 
 ![Q-Learning Formula 2](https://github.com/Falmouth-Games-Academy/comp250-wiki/blob/master/JL-Images/QLearning2.png?raw=true)
 > Source: Ankit Choudhary, https://www.analyticsvidhya.com/blog/2019/04/introduction-deep-q-learning-python/
 ##
+Adjusting the value of the discount factor(Gamma) will increase or diminish the contribution of future rewards.
 
+As this equation is recursive, we can begin by making arbitrary assumptions for all Q-Values. With time and iterations, it will,in theory, eventually converge to the optimal policy. This can be expressed as:
+
+![Q-Learning Formula 3](https://github.com/Falmouth-Games-Academy/comp250-wiki/blob/master/JL-Images/QLearning3.png?raw=true)
+> Source: Ankit Choudhary, https://www.analyticsvidhya.com/blog/2019/04/introduction-deep-q-learning-python/
+##
+Alpha is representative of the learning rate. This determines the extent to which new information overrides old information.
