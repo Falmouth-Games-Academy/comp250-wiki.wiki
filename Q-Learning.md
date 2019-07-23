@@ -1,5 +1,3 @@
-# Q-Learning Reinforcement Learning Algorithm
-
 ## What is Q-Learning
 Q-Learning is a learning algorithm centered around finding the best possible action based on the current state. It is considered off-policy due to the Q-Learning function learning from actions that are outside the current policy, more specifically the algorithm seeks to learn a policy that maximizes total reward.
 
@@ -13,4 +11,15 @@ When Q-Learning is executed a table or matrix is created following the shape of 
 Imagine when performing an action, we know the expected reward for each step. This could be considered a 'Cheat Sheet' for the agent, allowing the agent to select the most rewarding action to perform.
 
 Eventually the agent will perform the sequence of actions that generate the greatest possible reward, the strategy to achieve this is outlined as:
+
+![Q-Learning Formula 1](https://github.com/Falmouth-Games-Academy/comp250-wiki/blob/master/JL-Images/QLearning1.png?raw=true)
+> Source: Ankit Choudhary, https://www.analyticsvidhya.com/blog/2019/04/introduction-deep-q-learning-python/
+##
+In this formula the Q-Value yielded from state(s) and performing action(a) is equal to the reward r(s,a) plus the highest Q-Value possible from the next state. Gamma in this instance is the factor that controls the contribution of rewards in the future.
+
+Q(s',a) depends on Q(s",a) which will then have a coefficient of gamma(the discount factor) squared. Therefore the Q-Value depends on q_values for future states as shown below:
+
+![Q-Learning Formula 2](https://github.com/Falmouth-Games-Academy/comp250-wiki/blob/master/JL-Images/QLearning2.png?raw=true)
+> Source: Ankit Choudhary, https://www.analyticsvidhya.com/blog/2019/04/introduction-deep-q-learning-python/
+##
 
