@@ -1,5 +1,5 @@
 # Overview
-
+*A computer would deserve to be called intelligent if it could deceive a human into believing that it was human,* ~ A.M> Turing
 In 1950 Alan Turing posed a question in his paper computing machinery and intelligence. The question "Can machines think?"<sup>[1](#1)</sup> while a very simple question even now almost 70 years later we still do not have a definitive answer. 
 
 # The Game
