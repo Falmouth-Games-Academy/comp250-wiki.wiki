@@ -42,7 +42,8 @@ There are two main methods of training artificial intelligence, machine learning
 ## Deep Learning
 
 # A Computer Winning The Imitation Game
-In 2018 for the first time a computer won the imitation game and passed the Turing test. The computer in question is the Google Duplex
+In 2018 for the first time a computer won the imitation game and passed the Turing test. The computer in question is the Google Duplex <sup>[2](#2)</sup>
 # Sources
 <a name="1">1</a> A.M. Turing, Computing Machinery and Intelligence. Mind, vol.59, no. 236, pp.433-460, 1950 
+
 <a name ="2">2</a> Y. Leviathan, Google Duplex: An AI System for Accomplishing Real-World Tasks Over the Phone, Google AI Blog, 2018
