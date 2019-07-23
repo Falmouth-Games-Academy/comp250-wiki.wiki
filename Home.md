@@ -45,3 +45,4 @@ Welcome to the research wiki for COMP250!
 ## Discussion Topics
 * [[Future of game AI]]  
 * [[Why Use AI to Play Games?]]
+* [[The Imitation Game]]
