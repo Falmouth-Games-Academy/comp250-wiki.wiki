@@ -40,10 +40,10 @@ There are two main methods of training artificial intelligence, machine learning
 ## Machine Learning
 Machine learning can be defined as *"The capacity of a computer to learn from experience, i.e. to modify its processing on the basis of newly acquired information."*<sup>[2](#2)</sup>, what this means is that machine learning works by adapting as the system is presented with new information. The system then utilises this information as to 'learn' through completing the same task multiple times, attempting to increase it's score each time. Machine learning can be split into three main categories supervised learning, unsupervised learning and reinforcement learning <sup>[3](#3)</sup>.
 ## Deep Learning
-Deep learning makes use of deep neural nets to facilitate machine learning. It is often applied to research tasks looking more at general purpose AI over AI designed for a task<sup>[3](~3)</sup>. DNNs or Deep neural networks can be used to do things such as speech synthesis <sup>[4](4)</sup><sup>[5](5)</sup> as well as use in a large number of other fields.<sup>[6](~6)</sup>
+Deep learning makes use of deep neural nets to facilitate machine learning. It is often applied to research tasks looking more at general purpose AI over AI designed for a task<sup>[3](~3)</sup>. DNNs or Deep neural networks can be used to do things such as speech synthesis <sup>[4](4)</sup> <sup>[5](5)</sup> as well as use in a large number of other fields.<sup>[6](~6)</sup>
 
 # A Computer Winning The Imitation Game
-In 2018 for the first time a computer won the imitation game and passed the Turing test. The computer in question is the Google Duplex <sup>[5](#5)</sup>. Duplex is a computer designed to take appointment calls for people to save on labour and allow people to not get stuck in call ques<sup>[5](#5)</sup>. Duplex is an incredibly advanced system that is able to pass for a human pausing and exclaiming like a real person during the call. To do this Duplex makes use of deep neural networks<sup>[5](#5)</sup><sup>[7](#7)</sup>.
+In 2018 for the first time a computer won the imitation game and passed the Turing test. The computer in question is the Google Duplex <sup>[5](#5)</sup>. Duplex is a computer designed to take appointment calls for people to save on labour and allow people to not get stuck in call ques<sup>[5](#5)</sup>. Duplex is an incredibly advanced system that is able to pass for a human pausing and exclaiming like a real person during the call. To do this Duplex makes use of deep neural networks<sup>[5](#5)</sup> <sup>[7](#7)</sup>.
 
 ![](https://1.bp.blogspot.com/-WdgRuOg6lwc/WvEZTDLYg_I/AAAAAAAACsM/QNLSl4Yid9wKij_2KNpCRiXjiyeptu9vgCLcBGAs/s1600/rnn_big.png)
 *figure 1: Incoming sound is processed through an ASR system. This produces text that is analyzed with context data and other inputs to produce a response text that is read aloud through the TTS system.*<sup>[5](#5)</sup>
@@ -54,7 +54,7 @@ In 2018 for the first time a computer won the imitation game and passed the Turi
 
 <a name ="3">3</a> C.Rodgers, Research Journal Based On A.M. Turing, Computing Machinery and Intelligence, Falmouth University ,2018
 
-<a name ="4">4</a> ] Z. Ling, L. Deng, D. Yu, Modeling spectral envelopes using restricted
+<a name ="4">4</a> Z. Ling, L. Deng, D. Yu, Modeling spectral envelopes using restricted
 boltzmann machins and deep belief networks for statistical patametric
 speech sythesis, Audio, Speech, and Languange Processing, vol. 21(10),
 pp. 2129-2139, 2013. 
