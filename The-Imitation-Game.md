@@ -1,12 +1,12 @@
 # Overview
 *A computer would deserve to be called intelligent 
-if it could deceive a human into believing that it was human,* ~ A.M> Turing#
+if it could deceive a human into believing that it was human,* ~ A.M> Turing
 
 In 1950 Alan Turing posed a question in his paper computing machinery and intelligence. The question "Can machines think?"<sup>[1](#1)</sup> while a very simple question even now almost 70 years later we still do not have a definitive answer. 
 
 # The Game
 
-"The new form of the problem can be described in terms of
+*"The new form of the problem can be described in terms of
 a game which we call the ' imitation game '. It is played with
 three people, a man (A), a woman (B), and an interrogator (C) who
 may be of either sex. The interrogator stays in a room apart
@@ -33,7 +33,7 @@ We now ask the question, ' What will happen when a machine
 takes the part of A in this game ?' Will the interrogator decide
 wrongly as often when the game is played like this as he does
 when the game is played between a man and a woman ? These
-questions replace our original,' Can machines think ? '"<sup>[1](#1)</sup>
+questions replace our original,' Can machines think ? '"*<sup>[1](#1)</sup>
 
 # Machine Learning vs Deep Learning
 There are two main methods of training artificial intelligence, machine learning which teaches the computer to complete a task to great efficiency, and deep learning which accomplishes the same aim with greater flexibility due to the use of neural nets so simulate the human brain. 
